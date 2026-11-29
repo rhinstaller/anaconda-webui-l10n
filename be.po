@@ -22,8 +22,8 @@ msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-28 10:54+0000\n"
-"PO-Revision-Date: 2023-11-06 12:15+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-11-29 10:58+0000\n"
+"Last-Translator: Artyom Grabliuk <vidskix@gmail.com>\n"
 "Language-Team: Belarusian <https://translate.fedoraproject.org/projects/"
 "anaconda-webui/anaconda-webui/be/>\n"
 "Language: be\n"
@@ -32,7 +32,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.1.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: src/components/storage/installation-method/InstallationDestination.jsx:143
 #: src/components/storage/installation-method/InstallationDestination.jsx:280
@@ -47,12 +47,10 @@ msgstr ""
 
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
 #: src/components/storage/Common.jsx:58
-#, fuzzy
-#| msgid "Error"
 msgid "$0 error"
 msgid_plural "$0 errors"
 msgstr[0] "Памылка"
-msgstr[1] "Памылка"
+msgstr[1] "Памылкі"
 msgstr[2] "Памылка"
 
 #: src/components/app.jsx:96
@@ -61,7 +59,6 @@ msgid "$0 installation"
 msgstr "Інсталяцыя"
 
 #: src/components/HeaderKebab.jsx:47
-#, fuzzy
 msgid "$0 installer"
 msgstr "_Скончыць інсталятар"
 
@@ -70,30 +67,29 @@ msgid ""
 "$0 is an MBR extended partition that contains logical partitions. Removing "
 "all logical partitions will also automatically remove the extended partition."
 msgstr ""
+"$0 — гэта пашыраны раздзел MBR, які змяшчае лагічныя раздзелы. Выдаленне "
+"ўсіх лагічных раздзелаў таксама прывядзе да аўтаматычнага выдалення "
+"пашыранага раздзела."
 
 #: src/components/storage/installation-method/usePageComplete.jsx:114
 msgid "$0 is required, but only $1 is available."
-msgstr ""
+msgstr "Патрабуецца $0, але даступны толькі $1."
 
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
 #: src/components/storage/Common.jsx:74
 msgid "$0 warning"
 msgid_plural "$0 warnings"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "$0 папярэджанне"
+msgstr[1] "$0 папярэджанні"
+msgstr[2] "$0 папярэджанне"
 
 #: src/components/storage/StorageReview.jsx:290
-#, fuzzy
-#| msgid "No user will be created"
 msgid "$0 will be deleted"
-msgstr "Не будзе створана ніводнага карыстальніка"
+msgstr "$0 будзе выдалена"
 
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:190
-#, fuzzy
-#| msgid "%s cannot be on an encrypted block device."
 msgid "'$0' filesystem cannot be on an encrypted block device"
-msgstr "%s не можа быць на зашыфраванай блокавай прыладзе."
+msgstr "%s не можа быць на зашыфраванай блокавай прыладзе"
 
 #: src/helpers/storage.js:267
 #, fuzzy
@@ -111,32 +107,36 @@ msgid ""
 "filesystem, but is not marked as an ESP. Set the partition type to EFI "
 "System and enable the esp flag."
 msgstr ""
+"«$0» павінен знаходзіцца ў сістэмным раздзеле EFI. Выбраны раздзел "
+"выкарыстоўвае файлавую сістэму FAT, але не пазначаны як ESP. Устанавіце тып "
+"раздзела «Сістэмны раздзел EFI» (EFI System) і ўключыце сцяг esp."
 
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:280
 msgid ""
 "'$0' partition on MDRAID device $1 found. Bootloader partitions on MDRAID "
 "devices are not supported."
 msgstr ""
+"На прыладзе MDRAID $1 знойдзены раздзел «$0». Раздзелы для загрузчыка на "
+"прыладах MDRAID не падтрымліваюцца."
 
 #: src/components/users/Accounts.jsx:256
 msgid ""
 "A standard user account with admin access for making system-wide changes."
 msgstr ""
+"Стандартны ўліковы запіс карыстальніка з доступам адміністратара для "
+"ўнясення змен, якія закранаюць усю сістэму."
 
 #: src/components/installation/InstallationNonCriticalErrorDialog.jsx:50
-#, fuzzy
 msgid "Abort installation"
-msgstr "Інсталяцыя"
+msgstr "Перарваць усталёўку"
 
 #: src/components/HeaderKebab.jsx:105
 msgid "About"
-msgstr ""
+msgstr "Пра нас"
 
 #: src/components/review/ReviewConfiguration.jsx:281
-#, fuzzy
-#| msgid "Lock root account"
 msgid "Account"
-msgstr "Заблакаваць карыстальніка root"
+msgstr "Уліковы запіс"
 
 #: src/components/storage/StorageReview.jsx:248
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
@@ -146,10 +146,8 @@ msgid "Actions"
 msgstr "Дзеянне"
 
 #: src/components/datetime/CustomNTPModal.jsx:232
-#, fuzzy
-#| msgid "Add NTP server"
 msgid "Add another server..."
-msgstr "Дадаць NTP сервер"
+msgstr "Дадаць другі сервер..."
 
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:644
 #, fuzzy
@@ -157,20 +155,16 @@ msgid "Add mount"
 msgstr "Дадаць расклад"
 
 #: src/components/software/SoftwareSelection.jsx:113
-#, fuzzy
-#| msgid "Additional software for selected environment"
 msgid "Add-ons for your chosen environment"
-msgstr "Дадатковыя праграмы для выбранага асяроддзя"
+msgstr "Дапаўненні для абранага вамі асяроддзя"
 
 #: src/components/software/SoftwareSelection.jsx:122
 msgid "Add-ons not specific to your environment"
-msgstr ""
+msgstr "Дапаўненні, не прывязаныя да вашага асяроддзя"
 
 #: src/components/localization/InstallationLanguage.jsx:148
-#, fuzzy
-#| msgid "Available languages"
 msgid "Additional languages"
-msgstr "Магчымыя мовы"
+msgstr "Дадатковыя мовы"
 
 #: src/components/software/SoftwareSelection.jsx:147
 #, fuzzy
@@ -179,10 +173,8 @@ msgid "Additional software for the selected environment"
 msgstr "Дадатковыя праграмы для выбранага асяроддзя"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:53
-#, fuzzy
-#| msgid "LVM Thin Provisioning"
 msgid "Advanced LVM with thin provisioning"
-msgstr "LVM Thin Provisioning"
+msgstr "Пашыраны LVM з тонкім выдзяленнем рэсурсаў"
 
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:55
 msgid "All changes made in the storage editor take effect immediately."
