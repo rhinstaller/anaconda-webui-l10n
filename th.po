@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 10:58+0000\n"
-"PO-Revision-Date: 2026-09-01 07:59+0000\n"
+"PO-Revision-Date: 2026-11-30 12:20+0000\n"
 "Last-Translator: Aefgh Threenine <aefgh39622@gmail.com>\n"
 "Language-Team: Thai <https://translate.fedoraproject.org/projects/anaconda-"
 "webui/anaconda-webui/th/>\n"
@@ -26,7 +26,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: src/components/storage/installation-method/InstallationDestination.jsx:143
 #: src/components/storage/installation-method/InstallationDestination.jsx:280
@@ -151,10 +151,8 @@ msgid "Additional software for the selected environment"
 msgstr "ซอฟต์แวร์เพิ่มเติมสำหรับสภาพแวดล้อมที่เลือก"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:53
-#, fuzzy
-#| msgid "LVM Thin Provisioning"
 msgid "Advanced LVM with thin provisioning"
-msgstr "LVM Thin Provisioning"
+msgstr "LVM ขั้นสูงพร้อมการจัดสรรพื้นที่เก็บข้อมูลตามการใช้งาน"
 
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:55
 msgid "All changes made in the storage editor take effect immediately."
@@ -231,7 +229,7 @@ msgstr "รายละเอียดรายงานบั๊ก"
 #: src/components/error/GenericReport.jsx:31
 #: src/components/error/GenericReport.jsx:76
 msgid "Bug reporting is not configured for this distribution."
-msgstr ""
+msgstr "การรายงานบักไม่ได้กำหนดค่าสำหรับชุดจัดแจกนี้"
 
 #: src/components/error/BugzillaReport.jsx:187
 msgid "Bugzilla API key"
@@ -260,16 +258,12 @@ msgid "Cancel"
 msgstr "ยกเลิก"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:354
-#, fuzzy
-#| msgid "Detected valid storage layout:"
 msgid "Cannot apply this storage layout"
-msgstr "ตรวจพบโครงสร้างการจัดเก็บข้อมูลที่ถูกต้อง:"
+msgstr "ไม่สามารถเริ่มใช้โครงสร้างการจัดเก็บข้อมูลนี้"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:189
-#, fuzzy
-#| msgid "Not enough free space on the selected disks."
 msgid "Cannot create this layout on the selected disks"
-msgstr "พื้นที่ว่างไม่เพียงพอบนดิสก์ที่เลือก"
+msgstr "ไม่สามารถสร้างโครงสร้างนี้บนดิสก์ที่เลือก"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:422
 #: src/components/review/Hostname.jsx:125
@@ -333,10 +327,8 @@ msgid "Closest mirror"
 msgstr "แหล่งที่อยู่ใกล้ที่สุด"
 
 #: src/components/source/InstallationSource.jsx:286
-#, fuzzy
-#| msgid "Closest mirror"
 msgid "Closest public mirror"
-msgstr "แหล่งที่อยู่ใกล้ที่สุด"
+msgstr "แหล่งสาธารณะที่อยู่ใกล้ที่สุด"
 
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:336
 msgid ""
@@ -372,16 +364,12 @@ msgid "Configure storage again"
 msgstr "กำหนดค่าพื้นที่จัดเก็บข้อมูลอีกครั้ง"
 
 #: src/components/source/InstallationSource.jsx:140
-#, fuzzy
-#| msgid "Installation source"
 msgid "Configuring installation source"
-msgstr "แหล่งที่มาสำหรับการติดตั้ง"
+msgstr "กำลังกำหนดค่าแหล่งที่มาสำหรับการติดตั้ง"
 
 #: src/components/source/InstallationSource.jsx:141
-#, fuzzy
-#| msgid "Installation source"
 msgid "Configuring installation source..."
-msgstr "แหล่งที่มาสำหรับการติดตั้ง"
+msgstr "กำลังกำหนดค่าแหล่งที่มาสำหรับการติดตั้ง..."
 
 #: src/components/storage/storage-configuration/DiskEncryption.jsx:96
 #: src/components/users/Accounts.jsx:208 src/components/users/Accounts.jsx:411
@@ -414,16 +402,12 @@ msgid "Create Account"
 msgstr "สร้างบัญชี"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:83
-#, fuzzy
-#| msgid "Delete partition"
 msgid "Create a separate $0 partition"
-msgstr "ลบพาร์ทิชัน"
+msgstr "สร้างพาร์ทิชัน $0 แยกต่างหาก"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:82
-#, fuzzy
-#| msgid "Delete partition"
 msgid "Create a swap partition"
-msgstr "ลบพาร์ทิชัน"
+msgstr "สร้างพาร์ทิชันสวอป"
 
 #: src/components/users/Accounts.jsx:318
 msgid "Create account"
@@ -481,7 +465,7 @@ msgstr "อุปกรณ์"
 
 #: src/components/source/InstallationSource.jsx:186
 msgid "Disabled"
-msgstr ""
+msgstr "ปิดใช้"
 
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:388
 msgid "Duplicate device."
@@ -545,10 +529,8 @@ msgid "Extended partition"
 msgstr "พาร์ทิชันแบบขยาย"
 
 #: src/components/source/InstallationSource.jsx:222
-#, fuzzy
-#| msgid "Preparing transaction from installation source"
 msgid "Failed to configure installation source"
-msgstr "กำลังเตรียมการส่งข้อมูลจากแหล่งติดตั้ง..."
+msgstr "กำหนดค่าแหล่งติดตั้งไม่สำเร็จ"
 
 #: src/components/error/BugzillaReport.jsx:573
 msgid "Failed to report issue"
@@ -563,10 +545,8 @@ msgid "Fedora linux requires at least $0 of disk space."
 msgstr "Fedora Linux ต้องการพื้นที่ว่างบนดิสก์อย่างน้อย $0"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:315
-#, fuzzy
-#| msgid "Reboot system?"
 msgid "File system"
-msgstr "รีบูตระบบหรือไม่?"
+msgstr "ระบบไฟล์"
 
 #: src/components/installation/InstallationProgress.jsx:247
 msgid "Finalization"
@@ -699,10 +679,8 @@ msgid "Install"
 msgstr "ติดตั้ง"
 
 #: src/components/app.jsx:40
-#, fuzzy
-#| msgid "Installation method"
 msgid "Installation completed"
-msgstr "วิธีการติดตั้ง"
+msgstr "การติดตั้งเสร็จสมบูรณ์"
 
 #: src/components/error/Error.jsx:151
 #: src/components/installation/InstallationProgress.jsx:223
@@ -782,10 +760,8 @@ msgid "LVM"
 msgstr "LVM"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:54
-#, fuzzy
-#| msgid "LVM Thin Provisioning"
 msgid "LVM thin provisioning"
-msgstr "LVM Thin Provisioning"
+msgstr "การจัดสรรพื้นที่เก็บข้อมูลตามการใช้งานของ LVM"
 
 #: src/components/localization/InstallationLanguage.jsx:240
 #: src/components/review/ReviewConfiguration.jsx:246
@@ -843,7 +819,7 @@ msgstr "ปานกลาง"
 
 #: src/components/source/InstallationSource.jsx:49
 msgid "Metalink"
-msgstr ""
+msgstr "เมตาลิงก์"
 
 #: src/components/storage/installation-method/InstallationDestination.jsx:314
 msgid "Minimum of $0 required"
@@ -851,7 +827,7 @@ msgstr "ต้องการขั้นต่ำ $0"
 
 #: src/components/source/InstallationSource.jsx:48
 msgid "Mirrorlist"
-msgstr ""
+msgstr "รายชื่อแหล่ง"
 
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:137
 msgid "Mismatch between parent device and child device reformat selection."
@@ -859,7 +835,7 @@ msgstr "การเลือกรูปแบบการฟอร์แมต
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:61
 msgid "Modern storage pooling"
-msgstr ""
+msgstr "การรวมกลุ่มจัดเก็บข้อมูลแบบสมัยใหม่"
 
 #: src/components/storage/StorageReview.jsx:250
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:212
@@ -979,7 +955,7 @@ msgstr "พื้นที่ว่างไม่เพียงพอบนด
 
 #: src/components/subscription/SubscriptionEmbed.jsx:26
 msgid "Not registered"
-msgstr ""
+msgstr "ไม่ได้ลงทะเบียน"
 
 #: src/components/AnacondaHeader.jsx:70
 msgid ""
@@ -1007,10 +983,8 @@ msgid "Other keyboards"
 msgstr "แป้นพิมพ์อื่น ๆ"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:307
-#, fuzzy
-#| msgid "Partitions (advanced)"
 msgid "Partitioning scheme"
-msgstr "พาร์ทิชัน (ขั้นสูง)"
+msgstr "รูปแบบการแบ่งพาร์ทิชัน"
 
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegrationSidebar.jsx:88
 msgid "Partitions (advanced)"
@@ -1044,10 +1018,8 @@ msgid "Please enter a PIN"
 msgstr "โปรดป้อน PIN"
 
 #: src/components/error/GenericReport.jsx:67
-#, fuzzy
-#| msgid "report the issue manually"
 msgid "Please report this issue at $0."
-msgstr "รายงานปัญหาด้วยตนเอง"
+msgstr "โปรดรายงานปัญหานี้ที่ $0"
 
 #: src/components/storage/installation-method/InstallationDestination.jsx:326
 msgid "Please select at least one disk to continue"
@@ -1075,7 +1047,7 @@ msgstr "ต้องการรายงานด้วยตนเองหร
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:345
 msgid "Preview"
-msgstr ""
+msgstr "ตัวอย่าง"
 
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:694
 msgid "Proceed with installation"
@@ -1083,7 +1055,7 @@ msgstr "ดำเนินการติดตั้งต่อไป"
 
 #: src/components/source/InstallationSource.jsx:182
 msgid "Proxy"
-msgstr ""
+msgstr "พร็อกซี"
 
 #: src/components/error/Error.jsx:140
 #: src/components/AnacondaWizardFooter.jsx:84
@@ -1171,7 +1143,7 @@ msgstr "ฟอร์แมตใหม่"
 
 #: src/components/subscription/SubscriptionEmbed.jsx:24
 msgid "Registered"
-msgstr ""
+msgstr "ลงทะเบียนแล้ว"
 
 #: src/components/storage/scenarios/reinstall-fedora/index.js:21
 #: src/components/storage/scenarios/reinstall-fedora/index.js:23
@@ -1219,12 +1191,8 @@ msgid "Report Issue"
 msgstr "รายงานปัญหา"
 
 #: src/components/error/GenericReport.jsx:39
-#, fuzzy
-#| msgid ""
-#| "Report an issue or provide feedback by opening the Bugzilla bug entry "
-#| "form $0."
 msgid "Report an issue or provide feedback at $0."
-msgstr "รายงานปัญหาหรือให้คำติชมโดยการเปิดแบบฟอร์มบันทึกข้อมูลบั๊กของ Bugzilla $0"
+msgstr "รายงานปัญหาหรือให้คำติชมที่ $0"
 
 #: src/components/error/BugzillaReport.jsx:141
 msgid ""
@@ -1242,10 +1210,8 @@ msgid "Reporting issue..."
 msgstr "กำลังรายงานปัญหา..."
 
 #: src/components/source/InstallationSource.jsx:47
-#, fuzzy
-#| msgid "Repo URL"
 msgid "Repository URL"
-msgstr "Repo URL"
+msgstr "URL คลังเก็บ"
 
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:229
 msgid "Required"
@@ -1265,7 +1231,7 @@ msgstr "การสแกนดิสก์ใหม่ล้มเหลว"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:339
 msgid "Reset to defaults"
-msgstr ""
+msgstr "กลับค่าเริ่มต้น"
 
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:557
 msgid "Resize"
@@ -1317,15 +1283,15 @@ msgstr "ตั้งค่ารหัสผ่าน Root แล้ว"
 
 #: src/components/source/InstallationSource.jsx:188
 msgid "SSL CA certificate"
-msgstr ""
+msgstr "ใบรับรอง SSL ของ CA"
 
 #: src/components/source/InstallationSource.jsx:189
 msgid "SSL client certificate"
-msgstr ""
+msgstr "ใบรับรอง SSL ของ ไคลเอนต์"
 
 #: src/components/source/InstallationSource.jsx:185
 msgid "SSL verification"
-msgstr ""
+msgstr "การตรวจสอบ SSL"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:369
 #: src/components/localization/Keyboard.jsx:279
@@ -1405,6 +1371,8 @@ msgid ""
 "Set by the kickstart file. Remove source selection from kickstart to be able "
 "to configure interactively."
 msgstr ""
+"กำหนดโดยไฟล์ kickstart ให้ลบการเลือกแหล่งออกจาก kickstart เพื่อให้สามารถกำหนดค่าแบบโต้"
+"ตอบได้"
 
 #: src/components/review/Hostname.jsx:87
 msgid "Set custom hostname"
@@ -1443,10 +1411,8 @@ msgid "Show password"
 msgstr "แสดงรหัสผ่าน"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:57
-#, fuzzy
-#| msgid "Change partition layout"
 msgid "Simple and traditional layout"
-msgstr "เปลี่ยนโครงสร้างพาร์ทิชัน"
+msgstr "โครงสร้างแบบง่ายและแบบดั้งเดิม"
 
 #: src/components/storage/StorageReview.jsx:247
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:213
@@ -1455,7 +1421,7 @@ msgstr "ขนาด"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:45
 msgid "Snapshots and compression, with volumes sharing one pool"
-msgstr ""
+msgstr "สแนปชอตและการบีบอัด โดยที่วอลุ่มต่าง ๆ ใช้กลุ่มร่วมกัน"
 
 #: src/components/installation/InstallationProgress.jsx:237
 msgid "Software installation"
@@ -1492,10 +1458,8 @@ msgid "Stacktrace"
 msgstr "Stacktrace"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:58
-#, fuzzy
-#| msgid "Extended partition"
 msgid "Standard partitions"
-msgstr "พาร์ทิชันแบบขยาย"
+msgstr "พาร์ทิชันมาตรฐาน"
 
 #: src/components/review/ReviewConfiguration.jsx:303
 msgid "Storage"
@@ -1521,8 +1485,6 @@ msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr "พื้นที่จัดเก็บข้อมูลจะขึ้นอยู่กับการกำหนดค่าจาก 'แก้ไขพื้นที่จัดเก็บข้อมูล'"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:410
-#, fuzzy
-#| msgid "Storage"
 msgid "Storage layout"
 msgstr "พื้นที่จัดเก็บข้อมูล"
 
@@ -1535,10 +1497,8 @@ msgstr ""
 "คุณสามารถตรวจสอบโครงสร้างการแบ่งพาร์ทิชันที่วางแผนไว้ได้ในขั้นตอนสรุป"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:210
-#, fuzzy
-#| msgid "Storage plugin failed"
 msgid "Storage layout preview"
-msgstr "ปลั๊กอินพื้นที่จัดเก็บข้อมูลล้มเหลว"
+msgstr "ตัวอย่างพื้นที่จัดเก็บข้อมูล"
 
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:94
 msgid "Storage plugin failed"
@@ -1550,11 +1510,11 @@ msgstr "พื้นที่เก็บข้อมูลไม่ตรงต
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:414
 msgid "Storage will be automatically configured using $0."
-msgstr ""
+msgstr "ที่เก็บข้อมูลจะกำหนดค่าโดยอัตโนมัติด้วย $0"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:62
 msgid "Stratis"
-msgstr ""
+msgstr "Stratis"
 
 #: src/components/Password.jsx:67
 msgid "Strong"
@@ -1562,10 +1522,8 @@ msgstr "ปลอดภัยมาก"
 
 #: src/components/subscription/index.js:21
 #: src/components/review/ReviewConfiguration.jsx:261
-#, fuzzy
-#| msgid "Description"
 msgid "Subscription"
-msgstr "คำอธิบาย"
+msgstr "การสมัครสมาชิก"
 
 #: src/components/installation/InstallationProgress.jsx:220
 msgid "Successfully installed"
@@ -1632,6 +1590,7 @@ msgid ""
 "The keyboard layout has changed since the disk encryption passphrase was "
 "set. Please re-enter the passphrase."
 msgstr ""
+"ผังแป้นพิมพ์เปลี่ยนไปตั้งแต่กำหนดวลีรหัสผ่านสำหรับการเข้ารหัสลับดิสก์ โปรดป้อนวลีรหัสผ่านอีกครั้ง"
 
 #: src/components/storage/storage-configuration/DiskEncryption.jsx:35
 msgid ""
@@ -1716,11 +1675,11 @@ msgstr "ชนิด"
 
 #: src/components/source/InstallationSource.jsx:263
 msgid "URL"
-msgstr ""
+msgstr "URL"
 
 #: src/components/source/InstallationSource.jsx:293
 msgid "URL type"
-msgstr ""
+msgstr "ชนิด URL"
 
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:89
 msgid "Unable to schedule deletion of $0"
@@ -1799,11 +1758,8 @@ msgid "Validating..."
 msgstr "กำลังตรวจสอบ..."
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:49
-#, fuzzy
-#| msgid ""
-#| "You need to configure the network to use a network installation source."
 msgid "Volumes that can be resized after installation"
-msgstr "กรุณาตั้งค่าเครือข่ายก่อน"
+msgstr "วอลุ่มที่ปรับขนาดได้หลังจากติดตั้งแล้ว"
 
 #: src/components/Password.jsx:45
 msgid "Weak"
@@ -1833,7 +1789,7 @@ msgstr "พาร์ทิชัน Windows ที่มีการเข้า
 
 #: src/components/app.jsx:41
 msgid "You can close this browser window now."
-msgstr ""
+msgstr "ตอนนี้คุณสามารถปิดหน้าต่างเบราว์เซอร์นี้ได้แล้ว"
 
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegrationSidebar.jsx:83
 msgid ""
@@ -1893,7 +1849,7 @@ msgstr "พาร์ทิชันแบบขยาย"
 
 #: src/components/storage/StorageReview.jsx:104
 msgid "format as $0"
-msgstr "จัดรูปแบบเป็น $0"
+msgstr "ฟอร์แมตเป็น $0"
 
 #: src/components/error/BugzillaReport.jsx:143
 #: src/components/error/BugzillaReport.jsx:216
@@ -1931,7 +1887,7 @@ msgstr "ย่อเป็น $0"
 
 #: src/components/review/Hostname.jsx:154
 msgid "transient, will use DHCP"
-msgstr ""
+msgstr "เป็นแบบชั่วคราว จะใช้ DHCP"
 
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:393
 msgid "undo"
