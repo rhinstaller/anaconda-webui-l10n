@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 12:20+0000\n"
+"POT-Creation-Date: 2026-12-01 19:56+0000\n"
 "PO-Revision-Date: 2026-07-10 05:44+0000\n"
 "Last-Translator: \"Марко Костић (Marko Kostić)\" <marko.m.kostic@gmail.com>\n"
 "Language-Team: Serbian <https://translate.fedoraproject.org/projects/"
@@ -33,14 +33,14 @@ msgstr ""
 msgid "$0 $1"
 msgstr "$0 $1"
 
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:349
 #: src/components/storage/installation-method/InstallationDestination.jsx:163
 #: src/components/storage/installation-method/InstallationDestination.jsx:273
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:349
 msgid "$0 ($1)"
 msgstr "$0 ($1)"
 
-#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
 #: src/components/storage/Common.jsx:58
+#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
 msgid "$0 error"
 msgid_plural "$0 errors"
 msgstr[0] "$0 грешка"
@@ -67,8 +67,8 @@ msgstr ""
 msgid "$0 is required, but only $1 is available."
 msgstr "$0 је потребно, али је доступно само $1."
 
-#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
 #: src/components/storage/Common.jsx:74
+#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
 msgid "$0 warning"
 msgid_plural "$0 warnings"
 msgstr[0] "$0 упозорење"
@@ -175,7 +175,7 @@ msgstr "Сви уређаји који користе ову лозинку би
 msgid "Anaconda"
 msgstr "Анаконда"
 
-#: src/login.html:8 src/index.html:20
+#: src/index.html:20 src/login.html:8
 msgid "Anaconda Web UI"
 msgstr "Веб прочеље Анаконде"
 
@@ -258,30 +258,29 @@ msgstr ""
 "развоја и да сте вољни да пријавите све грешке или проблеме како бисте "
 "побољшали овај рад."
 
-#: src/components/error/Error.jsx:163
-#: src/components/localization/Keyboard.jsx:282
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:72
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:377
 #: src/components/storage/installation-method/InstallationDestination.jsx:379
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
+#: src/components/localization/Keyboard.jsx:282
+#: src/components/error/Error.jsx:163 src/components/review/Hostname.jsx:127
 #: src/components/datetime/CustomNTPModal.jsx:252
-#: src/components/review/Hostname.jsx:127
 msgid "Cancel"
 msgstr "Одустани"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:354
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:359
 #, fuzzy
 #| msgid "Detected valid storage layout:"
 msgid "Cannot apply this storage layout"
 msgstr "Откривен је исправан распоред складишта:"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:189
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:199
 #, fuzzy
 #| msgid "Not enough free space on the selected disks."
 msgid "Cannot create this layout on the selected disks"
 msgstr "Нема довољно слободног простора на изабраним дисковима."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:422
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:427
 #: src/components/review/Hostname.jsx:125
 msgid "Change"
 msgstr "Промени"
@@ -313,9 +312,9 @@ msgstr "Измене направљене овде ће одмах утицат�
 msgid "Checking installation configuration..."
 msgstr "Проверавам подешавања инсталације..."
 
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:481
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:487
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 msgid "Checking storage configuration"
 msgstr "Провера подешавања складишта"
 
@@ -327,9 +326,9 @@ msgstr "Очисти претрагу"
 msgid "Click 'Next' again to proceed despite these warnings."
 msgstr "Кликните поново на „Следеће“ да наставите упркос овим упозорењима."
 
-#: src/components/network/CockpitNetworkConfiguration.jsx:64
-#: src/components/storage/installation-method/EncryptedDevices.jsx:181
 #: src/components/storage/installation-method/InstallationDestination.jsx:384
+#: src/components/storage/installation-method/EncryptedDevices.jsx:181
+#: src/components/network/CockpitNetworkConfiguration.jsx:64
 msgid "Close"
 msgstr "Затвори"
 
@@ -403,8 +402,8 @@ msgstr "Потврди лозинку"
 msgid "Continue"
 msgstr "Настави"
 
-#: src/components/AnacondaWizardFooter.jsx:126
 #: src/components/installation/InstallationNonCriticalErrorDialog.jsx:43
+#: src/components/AnacondaWizardFooter.jsx:126
 msgid "Continue installation"
 msgstr "Настави инсталацију"
 
@@ -452,8 +451,8 @@ msgstr "Прилагођено"
 msgid "Date"
 msgstr "Датум"
 
-#: src/components/datetime/index.js:21
 #: src/components/datetime/DateAndTime.jsx:151
+#: src/components/datetime/index.js:21
 msgid "Date and time"
 msgstr "Датум и време"
 
@@ -574,7 +573,7 @@ msgstr "Није успело чување распореда"
 msgid "Fedora linux requires at least $0 of disk space."
 msgstr "Федора Линукс захтева најмање $0 простора на диску."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:315
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:320
 #, fuzzy
 #| msgctxt "GUI|Custom Partitioning|Configure"
 #| msgid "File S_ystem:"
@@ -710,9 +709,9 @@ msgstr "У току"
 msgid "Initializing..."
 msgstr "Покрећем..."
 
+#: src/components/storage/scenarios/use-free-space/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:25
 #: src/components/storage/scenarios/use-configured-storage/index.js:39
-#: src/components/storage/scenarios/use-free-space/index.js:27
 msgid "Install"
 msgstr "Инсталирај"
 
@@ -739,8 +738,8 @@ msgstr "Инсталација система није успела"
 msgid "Installation of the system failed: $0"
 msgstr "Инсталација система није успела: $0"
 
-#: src/components/source/index.js:24 src/components/source/index.js:25
 #: src/components/review/ReviewConfiguration.jsx:268
+#: src/components/source/index.js:24 src/components/source/index.js:25
 msgid "Installation source"
 msgstr "Инсталациони извор"
 
@@ -888,14 +887,14 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "_Променити распоред складишта"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:212
 #: src/components/storage/StorageReview.jsx:250
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:619
 msgid "Mount point"
 msgstr "Тачка качења"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:617
 #: src/components/storage/scenarios/mount-point-mapping/index.js:23
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:617
 msgid "Mount point assignment"
 msgstr "Додела тачке качења"
 
@@ -937,8 +936,8 @@ msgstr "Потребно је најмање $0"
 msgid "Network"
 msgstr "Мрежа"
 
-#: src/components/network/CockpitNetworkConfiguration.jsx:46
 #: src/components/network/index.js:20
+#: src/components/network/CockpitNetworkConfiguration.jsx:46
 msgid "Network Configuration"
 msgstr "Подешавање мреже"
 
@@ -963,8 +962,8 @@ msgstr "Прикључак за мрежу није успео"
 msgid "Next"
 msgstr "Следећа"
 
-#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:162
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:624
+#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:162
 msgid "No devices"
 msgstr "Нема уређаја"
 
@@ -1042,7 +1041,7 @@ msgstr "Опције"
 msgid "Other keyboards"
 msgstr "Друге тастатуре"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:307
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:312
 #, fuzzy
 #| msgid "Partitioning Options"
 msgid "Partitioning scheme"
@@ -1113,7 +1112,7 @@ msgstr "Пред-издање"
 msgid "Prefer to report manually? $0"
 msgstr "Желите ли да пријавите ручно? $0"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:345
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:350
 #, fuzzy
 #| msgctxt "GUI|Keyboard Layout"
 #| msgid "_Preview layout"
@@ -1170,9 +1169,9 @@ msgid "Real hostname must be 64 characters or less"
 msgstr "Право име домаћина мора имати 64 знака или мање"
 
 #: src/components/error/Error.jsx:140
+#: src/components/installation/InstallationProgress.jsx:252
 #: src/components/AnacondaWizardFooter.jsx:84
 #: src/components/AnacondaWizardFooter.jsx:119
-#: src/components/installation/InstallationProgress.jsx:252
 msgid "Reboot"
 msgstr "Поново покрени"
 
@@ -1226,10 +1225,10 @@ msgstr "Повезивање неуспешно"
 msgid "Reinstall Fedora"
 msgstr "Поново инсталирај Федору"
 
-#: src/components/localization/Keyboard.jsx:157
-#: src/components/localization/Keyboard.jsx:161
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:435
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:622
+#: src/components/localization/Keyboard.jsx:157
+#: src/components/localization/Keyboard.jsx:161
 msgid "Remove"
 msgstr "Уклони"
 
@@ -1320,7 +1319,7 @@ msgstr "Поново претражи уређаје"
 msgid "Rescanning of the disks failed."
 msgstr "Поновно претраживање дискова није успело."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:339
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:344
 msgid "Reset to defaults"
 msgstr ""
 
@@ -1386,10 +1385,10 @@ msgstr ""
 msgid "SSL verification"
 msgstr ""
 
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
 #: src/components/localization/Keyboard.jsx:279
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:369
-#: src/components/datetime/CustomNTPModal.jsx:245
 #: src/components/review/Hostname.jsx:125
+#: src/components/datetime/CustomNTPModal.jsx:245
 msgid "Save"
 msgstr "Сачувај"
 
@@ -1511,8 +1510,8 @@ msgstr "Прикажи лозинку"
 msgid "Simple and traditional layout"
 msgstr "Промени распоред партиција"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:213
 #: src/components/storage/StorageReview.jsx:247
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
 msgid "Size"
 msgstr "Величина"
 
@@ -1532,8 +1531,8 @@ msgstr ""
 "Инсталација софтвера: Подешавање складишта је завршено. Софтвер се сада "
 "инсталира на ваш уређај."
 
-#: src/components/review/ReviewConfiguration.jsx:274
 #: src/components/software/index.js:22 src/components/software/index.js:23
+#: src/components/review/ReviewConfiguration.jsx:274
 msgid "Software selection"
 msgstr "Избор програма"
 
@@ -1564,9 +1563,9 @@ msgstr "Проширена партиција"
 msgid "Storage"
 msgstr "Складиште"
 
-#: src/components/steps.js:39
 #: src/components/storage/storage-configuration/index.js:21
 #: src/components/storage/storage-configuration/index.js:22
+#: src/components/steps.js:39
 #: src/components/installation/InstallationProgress.jsx:232
 msgid "Storage configuration"
 msgstr "Подешавање складишта"
@@ -1583,7 +1582,7 @@ msgstr "Уређивач складишта"
 msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr "Складиште је засновано на подешавању из „Измени складиште“."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:410
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:415
 #, fuzzy
 #| msgctxt "GUI|Storage|Error Dialog"
 #| msgid "_Modify Storage Layout"
@@ -1598,7 +1597,7 @@ msgstr ""
 "Распоред складишта је дефинисан kickstart датотеком. Планирани распоред "
 "партиционисања се може прегледати у кораку сажетка."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:210
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:220
 #, fuzzy
 #| msgid "Storage plugin failed"
 msgid "Storage layout preview"
@@ -1612,7 +1611,7 @@ msgstr "Прикључак за складиште није успео"
 msgid "Storage requirements not met"
 msgstr "Захтеви складишта нису испуњени"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:414
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
 msgid "Storage will be automatically configured using $0."
 msgstr ""
 
@@ -1761,8 +1760,8 @@ msgstr "Ово ће потрајати неколико тренутака"
 msgid "Time"
 msgstr "Време"
 
-#: src/components/datetime/Timezone.jsx:139
 #: src/components/review/ReviewConfiguration.jsx:253
+#: src/components/datetime/Timezone.jsx:139
 msgid "Timezone"
 msgstr "Временска зона"
 
@@ -1786,7 +1785,7 @@ msgstr ""
 "Да бисте користили ову опцију, промените величину или уклоните постојеће "
 "партиције како бисте ослободили барем $0."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:214
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 msgid "Type"
 msgstr "Врста"

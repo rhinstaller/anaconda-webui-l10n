@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 12:20+0000\n"
+"POT-Creation-Date: 2026-12-01 19:56+0000\n"
 "PO-Revision-Date: 2025-03-03 23:11+0000\n"
 "Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
 "memory@weblate.org>\n"
@@ -42,14 +42,14 @@ msgstr ""
 msgid "$0 $1"
 msgstr "$0 $1"
 
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:349
 #: src/components/storage/installation-method/InstallationDestination.jsx:163
 #: src/components/storage/installation-method/InstallationDestination.jsx:273
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:349
 msgid "$0 ($1)"
 msgstr "$0 ($1)"
 
-#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
 #: src/components/storage/Common.jsx:58
+#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
 #, fuzzy
 #| msgid "Error"
 msgid "$0 error"
@@ -79,8 +79,8 @@ msgstr ""
 msgid "$0 is required, but only $1 is available."
 msgstr ""
 
-#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
 #: src/components/storage/Common.jsx:74
+#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
 msgid "$0 warning"
 msgid_plural "$0 warnings"
 msgstr[0] ""
@@ -190,7 +190,7 @@ msgstr "Visi įrenginiai, naudojantys šią slaptafrazę, bus atrakinti"
 msgid "Anaconda"
 msgstr "„Anaconda“"
 
-#: src/login.html:8 src/index.html:20
+#: src/index.html:20 src/login.html:8
 msgid "Anaconda Web UI"
 msgstr "„Anaconda“ žiniatinklio sąsaja"
 
@@ -281,30 +281,29 @@ msgstr ""
 "reikmėms ir pageidaujate pranešti apie bet kokias klaidas ar problemas, taip "
 "pagerinant šį darbą."
 
-#: src/components/error/Error.jsx:163
-#: src/components/localization/Keyboard.jsx:282
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:72
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:377
 #: src/components/storage/installation-method/InstallationDestination.jsx:379
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
+#: src/components/localization/Keyboard.jsx:282
+#: src/components/error/Error.jsx:163 src/components/review/Hostname.jsx:127
 #: src/components/datetime/CustomNTPModal.jsx:252
-#: src/components/review/Hostname.jsx:127
 msgid "Cancel"
 msgstr "Atsisakyti"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:354
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:359
 #, fuzzy
 #| msgid "Detected valid storage layout:"
 msgid "Cannot apply this storage layout"
 msgstr "Aptiktas tinkamas saugyklos išdėstymas:"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:189
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:199
 #, fuzzy
 #| msgid "Not enough free space on the selected disks."
 msgid "Cannot create this layout on the selected disks"
 msgstr "Pasirinktuose diskuose nepakanka vietos."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:422
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:427
 #: src/components/review/Hostname.jsx:125
 msgid "Change"
 msgstr "Pakeisti"
@@ -340,9 +339,9 @@ msgstr "Čia atlikti pakeitimai iš karto paveiks sistemą. Nėra „anuliuoti�
 msgid "Checking installation configuration..."
 msgstr "Tikrinama saugyklos konfigūracija..."
 
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:481
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:487
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 msgid "Checking storage configuration"
 msgstr "Tikrinama saugyklos konfigūracija"
 
@@ -356,9 +355,9 @@ msgstr "Išvalyti paieškos įvestį"
 msgid "Click 'Next' again to proceed despite these warnings."
 msgstr ""
 
-#: src/components/network/CockpitNetworkConfiguration.jsx:64
-#: src/components/storage/installation-method/EncryptedDevices.jsx:181
 #: src/components/storage/installation-method/InstallationDestination.jsx:384
+#: src/components/storage/installation-method/EncryptedDevices.jsx:181
+#: src/components/network/CockpitNetworkConfiguration.jsx:64
 msgid "Close"
 msgstr "Užverti"
 
@@ -440,8 +439,8 @@ msgstr "Patvirtinti slaptafrazę"
 msgid "Continue"
 msgstr "Pratęsti"
 
-#: src/components/AnacondaWizardFooter.jsx:126
 #: src/components/installation/InstallationNonCriticalErrorDialog.jsx:43
+#: src/components/AnacondaWizardFooter.jsx:126
 msgid "Continue installation"
 msgstr "Tęsti diegimą"
 
@@ -493,8 +492,8 @@ msgstr "Pasirinktinis"
 msgid "Date"
 msgstr ""
 
-#: src/components/datetime/index.js:21
 #: src/components/datetime/DateAndTime.jsx:151
+#: src/components/datetime/index.js:21
 #, fuzzy
 #| msgid "Set Date & Time"
 msgid "Date and time"
@@ -624,7 +623,7 @@ msgstr "Nepavyko įrašyti saugyklos konfigūracijos"
 msgid "Fedora linux requires at least $0 of disk space."
 msgstr "„Fedora Linux“ reikalauja mažiausiai $0 vietos diske."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:315
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:320
 #, fuzzy
 #| msgctxt "GUI|Custom Partitioning|Configure"
 #| msgid "File S_ystem:"
@@ -756,9 +755,9 @@ msgstr "Vyksta"
 msgid "Initializing..."
 msgstr "Inicijuojama..."
 
+#: src/components/storage/scenarios/use-free-space/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:25
 #: src/components/storage/scenarios/use-configured-storage/index.js:39
-#: src/components/storage/scenarios/use-free-space/index.js:27
 msgid "Install"
 msgstr "Diegti"
 
@@ -787,8 +786,8 @@ msgstr "Nepavyko įdiegti sistemos: $0"
 msgid "Installation of the system failed: $0"
 msgstr "Nepavyko įdiegti sistemos: $0"
 
-#: src/components/source/index.js:24 src/components/source/index.js:25
 #: src/components/review/ReviewConfiguration.jsx:268
+#: src/components/source/index.js:24 src/components/source/index.js:25
 msgid "Installation source"
 msgstr "Diegimo šaltinis"
 
@@ -943,14 +942,14 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "Pakeista saugykla"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:212
 #: src/components/storage/StorageReview.jsx:250
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:619
 msgid "Mount point"
 msgstr "Prijungimo taškas"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:617
 #: src/components/storage/scenarios/mount-point-mapping/index.js:23
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:617
 msgid "Mount point assignment"
 msgstr "Prijungimo taškų priskyrimas"
 
@@ -996,8 +995,8 @@ msgstr ""
 msgid "Network"
 msgstr "Tinklas"
 
-#: src/components/network/CockpitNetworkConfiguration.jsx:46
 #: src/components/network/index.js:20
+#: src/components/network/CockpitNetworkConfiguration.jsx:46
 #, fuzzy
 #| msgid "Network configuration"
 msgid "Network Configuration"
@@ -1028,8 +1027,8 @@ msgstr "Saugyklos papildiniui nepavyko"
 msgid "Next"
 msgstr "Kitas"
 
-#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:162
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:624
+#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:162
 msgid "No devices"
 msgstr "Nėra įrenginių"
 
@@ -1114,7 +1113,7 @@ msgstr "Parametrai"
 msgid "Other keyboards"
 msgstr "_Klaviatūra"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:307
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:312
 #, fuzzy
 #| msgid "Partitioning Options"
 msgid "Partitioning scheme"
@@ -1185,7 +1184,7 @@ msgstr "Išankstinis leidimas"
 msgid "Prefer to report manually? $0"
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:345
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:350
 #, fuzzy
 #| msgctxt "GUI|Keyboard Layout"
 #| msgid "_Preview layout"
@@ -1243,9 +1242,9 @@ msgstr ""
 "Tikrasis kompiuterio pavadinimas turi būti ne ilgesnis nei 64 simboliai"
 
 #: src/components/error/Error.jsx:140
+#: src/components/installation/InstallationProgress.jsx:252
 #: src/components/AnacondaWizardFooter.jsx:84
 #: src/components/AnacondaWizardFooter.jsx:119
-#: src/components/installation/InstallationProgress.jsx:252
 msgid "Reboot"
 msgstr "Perleisti"
 
@@ -1301,10 +1300,10 @@ msgstr "Prisiregistruota."
 msgid "Reinstall Fedora"
 msgstr "Iš naujo įdiekite „Fedora“"
 
-#: src/components/localization/Keyboard.jsx:157
-#: src/components/localization/Keyboard.jsx:161
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:435
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:622
+#: src/components/localization/Keyboard.jsx:157
+#: src/components/localization/Keyboard.jsx:161
 msgid "Remove"
 msgstr "Pašalinti"
 
@@ -1385,7 +1384,7 @@ msgstr "Iš naujo nuskaityti įrenginius"
 msgid "Rescanning of the disks failed."
 msgstr "Nepavyko perskaityti diskų."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:339
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:344
 msgid "Reset to defaults"
 msgstr ""
 
@@ -1455,10 +1454,10 @@ msgstr ""
 msgid "SSL verification"
 msgstr ""
 
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
 #: src/components/localization/Keyboard.jsx:279
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:369
-#: src/components/datetime/CustomNTPModal.jsx:245
 #: src/components/review/Hostname.jsx:125
+#: src/components/datetime/CustomNTPModal.jsx:245
 msgid "Save"
 msgstr "Išsaugoti"
 
@@ -1606,8 +1605,8 @@ msgstr "Rodyti slaptažodį"
 msgid "Simple and traditional layout"
 msgstr "Pakeiskite paskirties vietą"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:213
 #: src/components/storage/StorageReview.jsx:247
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
 msgid "Size"
 msgstr "Dydis"
 
@@ -1627,8 +1626,8 @@ msgstr ""
 "Programinės įrangos diegimas: saugyklos konfigūracija baigta. Programinė "
 "įranga dabar yra diegiama jūsų įrenginyje."
 
-#: src/components/review/ReviewConfiguration.jsx:274
 #: src/components/software/index.js:22 src/components/software/index.js:23
+#: src/components/review/ReviewConfiguration.jsx:274
 msgid "Software selection"
 msgstr "Programinės įrangos pasirinkimas"
 
@@ -1659,9 +1658,9 @@ msgstr "Išplėstinis skirsnis"
 msgid "Storage"
 msgstr "Saugykla"
 
-#: src/components/steps.js:39
 #: src/components/storage/storage-configuration/index.js:21
 #: src/components/storage/storage-configuration/index.js:22
+#: src/components/steps.js:39
 #: src/components/installation/InstallationProgress.jsx:232
 msgid "Storage configuration"
 msgstr "Saugyklos konfigūracija"
@@ -1678,7 +1677,7 @@ msgstr "Saugyklos redaktorius"
 msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr "Saugykla pagrįsta konfigūracija iš „Keisti saugyklą“."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:410
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:415
 #, fuzzy
 #| msgctxt "GUI|Storage|Error Dialog"
 #| msgid "_Modify Storage Layout"
@@ -1691,7 +1690,7 @@ msgid ""
 "layout can be reviewed in the summary step."
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:210
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:220
 #, fuzzy
 #| msgid "Storage plugin failed"
 msgid "Storage layout preview"
@@ -1705,7 +1704,7 @@ msgstr "Saugyklos papildiniui nepavyko"
 msgid "Storage requirements not met"
 msgstr "Saugyklos reikalavimai nepatenkinti"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:414
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
 msgid "Storage will be automatically configured using $0."
 msgstr ""
 
@@ -1852,8 +1851,8 @@ msgstr "Tai užtruks keletą akimirkų"
 msgid "Time"
 msgstr "Laiko juosta: %s\n"
 
-#: src/components/datetime/Timezone.jsx:139
 #: src/components/review/ReviewConfiguration.jsx:253
+#: src/components/datetime/Timezone.jsx:139
 #, fuzzy
 #| msgid "Timezone: %s\n"
 msgid "Timezone"
@@ -1879,7 +1878,7 @@ msgstr ""
 "Norėdami naudoti šią parinktį, pakeiskite esamų skaidinių dydį arba "
 "pašalinkite jas, kad atlaisvintumėte bent $0."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:214
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 msgid "Type"
 msgstr "Tipas"

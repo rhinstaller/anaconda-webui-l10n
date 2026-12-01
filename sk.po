@@ -25,7 +25,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 12:20+0000\n"
+"POT-Creation-Date: 2026-12-01 19:56+0000\n"
 "PO-Revision-Date: 2026-09-30 18:10+0000\n"
 "Last-Translator: Ondrej Sulek <feonsu@gmail.com>\n"
 "Language-Team: Slovak <https://translate.fedoraproject.org/projects/anaconda-"
@@ -42,14 +42,14 @@ msgstr ""
 msgid "$0 $1"
 msgstr "$0 $1"
 
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:349
 #: src/components/storage/installation-method/InstallationDestination.jsx:163
 #: src/components/storage/installation-method/InstallationDestination.jsx:273
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:349
 msgid "$0 ($1)"
 msgstr "$0 ($1)"
 
-#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
 #: src/components/storage/Common.jsx:58
+#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
 msgid "$0 error"
 msgid_plural "$0 errors"
 msgstr[0] "$0 chyba"
@@ -76,8 +76,8 @@ msgstr ""
 msgid "$0 is required, but only $1 is available."
 msgstr "Vyžaduje sa $0, ale k dispozícii je iba $1."
 
-#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
 #: src/components/storage/Common.jsx:74
+#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
 msgid "$0 warning"
 msgid_plural "$0 warnings"
 msgstr[0] "$0 upozornenie"
@@ -184,7 +184,7 @@ msgstr "Všetky zariadenia používajúce toto heslo budú odomknuté"
 msgid "Anaconda"
 msgstr "Anaconda"
 
-#: src/login.html:8 src/index.html:20
+#: src/index.html:20 src/login.html:8
 msgid "Anaconda Web UI"
 msgstr "Anaconda Web UI"
 
@@ -266,30 +266,29 @@ msgstr ""
 "vydaným softvérom, ktorý máte v úmysle používať iba na testovacie a vývojové "
 "účely, a ste ochotní hlásiť akékoľvek chyby za účelom zlepšenia tejto práce."
 
-#: src/components/error/Error.jsx:163
-#: src/components/localization/Keyboard.jsx:282
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:72
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:377
 #: src/components/storage/installation-method/InstallationDestination.jsx:379
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
+#: src/components/localization/Keyboard.jsx:282
+#: src/components/error/Error.jsx:163 src/components/review/Hostname.jsx:127
 #: src/components/datetime/CustomNTPModal.jsx:252
-#: src/components/review/Hostname.jsx:127
 msgid "Cancel"
 msgstr "Zrušiť"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:354
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:359
 #, fuzzy
 #| msgid "Detected valid storage layout:"
 msgid "Cannot apply this storage layout"
 msgstr "Zistené platné rozloženie úložiska:"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:189
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:199
 #, fuzzy
 #| msgid "Not enough free space on the selected disks."
 msgid "Cannot create this layout on the selected disks"
 msgstr "Nedostatok voľného miesta na vybraných diskoch."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:422
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:427
 #: src/components/review/Hostname.jsx:125
 msgid "Change"
 msgstr "Zmeniť"
@@ -322,9 +321,9 @@ msgstr ""
 msgid "Checking installation configuration..."
 msgstr "Kontroluje sa konfigurácia inštalácie..."
 
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:481
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:487
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 msgid "Checking storage configuration"
 msgstr "Kontroluje sa konfigurácia úložiska"
 
@@ -336,9 +335,9 @@ msgstr "Vymazať vyhľadávanie"
 msgid "Click 'Next' again to proceed despite these warnings."
 msgstr "Kliknite znova na 'Ďalej' na pokračovanie napriek týmto upozorneniam."
 
-#: src/components/network/CockpitNetworkConfiguration.jsx:64
-#: src/components/storage/installation-method/EncryptedDevices.jsx:181
 #: src/components/storage/installation-method/InstallationDestination.jsx:384
+#: src/components/storage/installation-method/EncryptedDevices.jsx:181
+#: src/components/network/CockpitNetworkConfiguration.jsx:64
 msgid "Close"
 msgstr "Zavrieť"
 
@@ -412,8 +411,8 @@ msgstr "Potvrdenie hesla"
 msgid "Continue"
 msgstr "Pokračovať"
 
-#: src/components/AnacondaWizardFooter.jsx:126
 #: src/components/installation/InstallationNonCriticalErrorDialog.jsx:43
+#: src/components/AnacondaWizardFooter.jsx:126
 msgid "Continue installation"
 msgstr "Pokračovať v inštalácii"
 
@@ -461,8 +460,8 @@ msgstr "Vlastné"
 msgid "Date"
 msgstr "Dátum"
 
-#: src/components/datetime/index.js:21
 #: src/components/datetime/DateAndTime.jsx:151
+#: src/components/datetime/index.js:21
 msgid "Date and time"
 msgstr "Dátum a čas"
 
@@ -582,7 +581,7 @@ msgstr "Nepodarilo sa uložiť rozloženia"
 msgid "Fedora linux requires at least $0 of disk space."
 msgstr "Fedora linux vyžaduje aspoň $0 miesta na disku"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:315
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:320
 #, fuzzy
 #| msgctxt "GUI|Custom Partitioning|Configure"
 #| msgid "File S_ystem:"
@@ -721,9 +720,9 @@ msgstr "Prebieha"
 msgid "Initializing..."
 msgstr "Inicializácia..."
 
+#: src/components/storage/scenarios/use-free-space/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:25
 #: src/components/storage/scenarios/use-configured-storage/index.js:39
-#: src/components/storage/scenarios/use-free-space/index.js:27
 msgid "Install"
 msgstr "Inštalácia"
 
@@ -748,8 +747,8 @@ msgstr "Inštalácia systému zlyhala"
 msgid "Installation of the system failed: $0"
 msgstr "Inštalácia systému zlyhala: $0"
 
-#: src/components/source/index.js:24 src/components/source/index.js:25
 #: src/components/review/ReviewConfiguration.jsx:268
+#: src/components/source/index.js:24 src/components/source/index.js:25
 msgid "Installation source"
 msgstr "Zdroj inštalácie"
 
@@ -893,14 +892,14 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "_Upraviť rozloženie úložiska"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:212
 #: src/components/storage/StorageReview.jsx:250
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:619
 msgid "Mount point"
 msgstr "Bod pripojenia"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:617
 #: src/components/storage/scenarios/mount-point-mapping/index.js:23
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:617
 msgid "Mount point assignment"
 msgstr "Priradenie bodov pripojenia"
 
@@ -942,8 +941,8 @@ msgstr "Potrebuje minimálne $0"
 msgid "Network"
 msgstr "Sieť"
 
-#: src/components/network/CockpitNetworkConfiguration.jsx:46
 #: src/components/network/index.js:20
+#: src/components/network/CockpitNetworkConfiguration.jsx:46
 msgid "Network Configuration"
 msgstr "Sieťová konfigurácia"
 
@@ -969,8 +968,8 @@ msgstr "Zlyhal plugin siete"
 msgid "Next"
 msgstr "Ďalej"
 
-#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:162
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:624
+#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:162
 msgid "No devices"
 msgstr "Žiadne zariadenia"
 
@@ -1046,7 +1045,7 @@ msgstr "Voľby"
 msgid "Other keyboards"
 msgstr "Ďalšie klávesnice"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:307
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:312
 #, fuzzy
 #| msgid "Partitioning Options"
 msgid "Partitioning scheme"
@@ -1113,7 +1112,7 @@ msgstr "Predčasné vydanie"
 msgid "Prefer to report manually? $0"
 msgstr "Preferujete manuálne nahlásenie? $0"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:345
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:350
 #, fuzzy
 #| msgctxt "GUI|Keyboard Layout"
 #| msgid "_Preview layout"
@@ -1170,9 +1169,9 @@ msgid "Real hostname must be 64 characters or less"
 msgstr "Názov počítača musí mať 64 znakov alebo menej"
 
 #: src/components/error/Error.jsx:140
+#: src/components/installation/InstallationProgress.jsx:252
 #: src/components/AnacondaWizardFooter.jsx:84
 #: src/components/AnacondaWizardFooter.jsx:119
-#: src/components/installation/InstallationProgress.jsx:252
 msgid "Reboot"
 msgstr "Reštartovať"
 
@@ -1226,10 +1225,10 @@ msgstr "Zaregistrované."
 msgid "Reinstall Fedora"
 msgstr "Preinštalovať Fedoru"
 
-#: src/components/localization/Keyboard.jsx:157
-#: src/components/localization/Keyboard.jsx:161
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:435
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:622
+#: src/components/localization/Keyboard.jsx:157
+#: src/components/localization/Keyboard.jsx:161
 msgid "Remove"
 msgstr "Odstrániť"
 
@@ -1319,7 +1318,7 @@ msgstr "Znovu preskúmať zariadenia"
 msgid "Rescanning of the disks failed."
 msgstr "Opätovné preskúmanie diskov zlyhalo."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:339
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:344
 msgid "Reset to defaults"
 msgstr ""
 
@@ -1384,10 +1383,10 @@ msgstr ""
 msgid "SSL verification"
 msgstr ""
 
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
 #: src/components/localization/Keyboard.jsx:279
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:369
-#: src/components/datetime/CustomNTPModal.jsx:245
 #: src/components/review/Hostname.jsx:125
+#: src/components/datetime/CustomNTPModal.jsx:245
 msgid "Save"
 msgstr "Uložiť"
 
@@ -1506,8 +1505,8 @@ msgstr "Zobraziť heslo"
 msgid "Simple and traditional layout"
 msgstr "Zmeniť rozloženie oddielov"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:213
 #: src/components/storage/StorageReview.jsx:247
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
 msgid "Size"
 msgstr "Veľkosť"
 
@@ -1527,8 +1526,8 @@ msgstr ""
 "Inštalácia softvéru: Konfigurácia úložiska je dokončená. Momentálne prebieha "
 "inštalácia softvéru do vášho zariadenia."
 
-#: src/components/review/ReviewConfiguration.jsx:274
 #: src/components/software/index.js:22 src/components/software/index.js:23
+#: src/components/review/ReviewConfiguration.jsx:274
 msgid "Software selection"
 msgstr "Výber softvéru"
 
@@ -1559,9 +1558,9 @@ msgstr "Rozšírený oddiel"
 msgid "Storage"
 msgstr "Úložisko"
 
-#: src/components/steps.js:39
 #: src/components/storage/storage-configuration/index.js:21
 #: src/components/storage/storage-configuration/index.js:22
+#: src/components/steps.js:39
 #: src/components/installation/InstallationProgress.jsx:232
 msgid "Storage configuration"
 msgstr "Konfigurácia úložiska"
@@ -1578,7 +1577,7 @@ msgstr "Editor úložiska"
 msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr "Úložisko je založené na konfigurácii z 'Upraviť úložisko'."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:410
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:415
 #, fuzzy
 #| msgctxt "GUI|Storage|Error Dialog"
 #| msgid "_Modify Storage Layout"
@@ -1593,7 +1592,7 @@ msgstr ""
 "Rozloženie úložiska je definované súborom kickstart. Plánované rozloženie "
 "oddielov si môžete prezrieť v kroku s prehľadom."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:210
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:220
 #, fuzzy
 #| msgid "Storage plugin failed"
 msgid "Storage layout preview"
@@ -1607,7 +1606,7 @@ msgstr "Zlyhal plugin úložiska"
 msgid "Storage requirements not met"
 msgstr "Požiadavky na úložisko neboli splnené"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:414
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
 msgid "Storage will be automatically configured using $0."
 msgstr ""
 
@@ -1758,8 +1757,8 @@ msgstr "Chvíľu to potrvá"
 msgid "Time"
 msgstr "Čas"
 
-#: src/components/datetime/Timezone.jsx:139
 #: src/components/review/ReviewConfiguration.jsx:253
+#: src/components/datetime/Timezone.jsx:139
 msgid "Timezone"
 msgstr "Časové pásmo"
 
@@ -1783,7 +1782,7 @@ msgstr ""
 "Aby ste mohli použiť túto možnosť, zmeňte veľkosť alebo odstráňte existujúce "
 "oddiely, aby ste uvoľnili aspoň $0."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:214
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 msgid "Type"
 msgstr "Typ"

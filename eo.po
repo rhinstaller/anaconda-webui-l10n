@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 12:20+0000\n"
+"POT-Creation-Date: 2026-12-01 19:56+0000\n"
 "PO-Revision-Date: 2023-11-06 12:16+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Esperanto <https://translate.fedoraproject.org/projects/"
@@ -26,14 +26,14 @@ msgstr ""
 msgid "$0 $1"
 msgstr ""
 
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:349
 #: src/components/storage/installation-method/InstallationDestination.jsx:163
 #: src/components/storage/installation-method/InstallationDestination.jsx:273
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:349
 msgid "$0 ($1)"
 msgstr ""
 
-#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
 #: src/components/storage/Common.jsx:58
+#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
 #, fuzzy
 #| msgid "Error"
 msgid "$0 error"
@@ -61,8 +61,8 @@ msgstr ""
 msgid "$0 is required, but only $1 is available."
 msgstr ""
 
-#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
 #: src/components/storage/Common.jsx:74
+#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
 msgid "$0 warning"
 msgid_plural "$0 warnings"
 msgstr[0] ""
@@ -179,7 +179,7 @@ msgstr ""
 msgid "Anaconda"
 msgstr "Anaconda instalilo"
 
-#: src/login.html:8 src/index.html:20
+#: src/index.html:20 src/login.html:8
 #, fuzzy
 msgid "Anaconda Web UI"
 msgstr "Anaconda instalilo"
@@ -272,28 +272,27 @@ msgstr ""
 "Se vi ne komprenas aŭ akceptas la riskojn, tiam bonvolu ĉesigi ĉi tiun "
 "programon per elekti \"Mi volas ĉesigi\", kiu restartigos vian sistemon."
 
-#: src/components/error/Error.jsx:163
-#: src/components/localization/Keyboard.jsx:282
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:72
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:377
 #: src/components/storage/installation-method/InstallationDestination.jsx:379
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
+#: src/components/localization/Keyboard.jsx:282
+#: src/components/error/Error.jsx:163 src/components/review/Hostname.jsx:127
 #: src/components/datetime/CustomNTPModal.jsx:252
-#: src/components/review/Hostname.jsx:127
 #, fuzzy
 msgid "Cancel"
 msgstr "_Nuligi"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:354
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:359
 msgid "Cannot apply this storage layout"
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:189
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:199
 #, fuzzy
 msgid "Cannot create this layout on the selected disks"
 msgstr "Nesufiĉe libera spaco sur elektitaj diskoj."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:422
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:427
 #: src/components/review/Hostname.jsx:125
 #, fuzzy
 #| msgctxt "GUI|Advanced User"
@@ -334,9 +333,9 @@ msgstr ""
 msgid "Checking installation configuration..."
 msgstr "Kontrolante konservejan agordadon..."
 
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:481
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:487
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 #, fuzzy
 msgid "Checking storage configuration"
 msgstr "Kontrolante konservejan agordadon..."
@@ -349,9 +348,9 @@ msgstr ""
 msgid "Click 'Next' again to proceed despite these warnings."
 msgstr ""
 
-#: src/components/network/CockpitNetworkConfiguration.jsx:64
-#: src/components/storage/installation-method/EncryptedDevices.jsx:181
 #: src/components/storage/installation-method/InstallationDestination.jsx:384
+#: src/components/storage/installation-method/EncryptedDevices.jsx:181
+#: src/components/network/CockpitNetworkConfiguration.jsx:64
 msgid "Close"
 msgstr "Fermi"
 
@@ -437,8 +436,8 @@ msgstr "_Konfirmi pasvorton"
 msgid "Continue"
 msgstr "Daŭrigi"
 
-#: src/components/AnacondaWizardFooter.jsx:126
 #: src/components/installation/InstallationNonCriticalErrorDialog.jsx:43
+#: src/components/AnacondaWizardFooter.jsx:126
 #, fuzzy
 msgid "Continue installation"
 msgstr "Rulante antaŭ-instaladajn taskojn"
@@ -496,8 +495,8 @@ msgstr "_Propre"
 msgid "Date"
 msgstr ""
 
-#: src/components/datetime/index.js:21
 #: src/components/datetime/DateAndTime.jsx:151
+#: src/components/datetime/index.js:21
 #, fuzzy
 #| msgid "Set Date & Time"
 msgid "Date and time"
@@ -641,7 +640,7 @@ msgstr "Malsukcesis konservi konservejan agordadon..."
 msgid "Fedora linux requires at least $0 of disk space."
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:315
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:320
 #, fuzzy
 #| msgctxt "GUI|Custom Partitioning|Configure"
 #| msgid "File S_ystem:"
@@ -778,9 +777,9 @@ msgstr "Progreso"
 msgid "Initializing..."
 msgstr "Instalante."
 
+#: src/components/storage/scenarios/use-free-space/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:25
 #: src/components/storage/scenarios/use-configured-storage/index.js:39
-#: src/components/storage/scenarios/use-free-space/index.js:27
 msgid "Install"
 msgstr "Instali"
 
@@ -811,8 +810,8 @@ msgstr "Instalo"
 msgid "Installation of the system failed: $0"
 msgstr "Instalo"
 
-#: src/components/source/index.js:24 src/components/source/index.js:25
 #: src/components/review/ReviewConfiguration.jsx:268
+#: src/components/source/index.js:24 src/components/source/index.js:25
 msgid "Installation source"
 msgstr "Fonto de instalo"
 
@@ -966,14 +965,14 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "_Aliigi konservejan aranĝon"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:212
 #: src/components/storage/StorageReview.jsx:250
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:619
 msgid "Mount point"
 msgstr "Surmetingo"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:617
 #: src/components/storage/scenarios/mount-point-mapping/index.js:23
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:617
 #, fuzzy
 msgid "Mount point assignment"
 msgstr "Surmetingo"
@@ -1021,8 +1020,8 @@ msgstr ""
 msgid "Network"
 msgstr "Reto"
 
-#: src/components/network/CockpitNetworkConfiguration.jsx:46
 #: src/components/network/index.js:20
+#: src/components/network/CockpitNetworkConfiguration.jsx:46
 #, fuzzy
 #| msgid "Network configuration"
 msgid "Network Configuration"
@@ -1048,8 +1047,8 @@ msgstr "“<node/>”"
 msgid "Next"
 msgstr ""
 
-#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:162
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:624
+#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:162
 #, fuzzy
 msgid "No devices"
 msgstr "Aldoni aparaton"
@@ -1138,7 +1137,7 @@ msgstr "_Agordoj"
 msgid "Other keyboards"
 msgstr "_Klavaro"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:307
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:312
 #, fuzzy
 #| msgid "Partitioning Options"
 msgid "Partitioning scheme"
@@ -1212,7 +1211,7 @@ msgstr ""
 msgid "Prefer to report manually? $0"
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:345
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:350
 #, fuzzy
 #| msgctxt "GUI|Keyboard Layout"
 #| msgid "_Preview layout"
@@ -1275,9 +1274,9 @@ msgid "Real hostname must be 64 characters or less"
 msgstr "Gastignomo devas enhavi malpli ol 256 signoj."
 
 #: src/components/error/Error.jsx:140
+#: src/components/installation/InstallationProgress.jsx:252
 #: src/components/AnacondaWizardFooter.jsx:84
 #: src/components/AnacondaWizardFooter.jsx:119
-#: src/components/installation/InstallationProgress.jsx:252
 #, fuzzy
 msgid "Reboot"
 msgstr "Restartigante."
@@ -1342,10 +1341,10 @@ msgstr "Konektado malsukcesis"
 msgid "Reinstall Fedora"
 msgstr "Instali"
 
-#: src/components/localization/Keyboard.jsx:157
-#: src/components/localization/Keyboard.jsx:161
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:435
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:622
+#: src/components/localization/Keyboard.jsx:157
+#: src/components/localization/Keyboard.jsx:161
 #, fuzzy
 msgid "Remove"
 msgstr "Forigi"
@@ -1431,7 +1430,7 @@ msgstr "reskani aparatojn"
 msgid "Rescanning of the disks failed."
 msgstr "Reskanado de diskoj finita."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:339
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:344
 msgid "Reset to defaults"
 msgstr ""
 
@@ -1507,10 +1506,10 @@ msgstr ""
 msgid "SSL verification"
 msgstr ""
 
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
 #: src/components/localization/Keyboard.jsx:279
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:369
-#: src/components/datetime/CustomNTPModal.jsx:245
 #: src/components/review/Hostname.jsx:125
+#: src/components/datetime/CustomNTPModal.jsx:245
 #, fuzzy
 #| msgctxt "GUI|Custom Partitioning|Container Dialog"
 #| msgid "_Save"
@@ -1665,8 +1664,8 @@ msgstr "Montri pasvorton."
 msgid "Simple and traditional layout"
 msgstr "Priskribo"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:213
 #: src/components/storage/StorageReview.jsx:247
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
 msgid "Size"
 msgstr ""
 
@@ -1685,8 +1684,8 @@ msgid ""
 "being installed onto your device."
 msgstr ""
 
-#: src/components/review/ReviewConfiguration.jsx:274
 #: src/components/software/index.js:22 src/components/software/index.js:23
+#: src/components/review/ReviewConfiguration.jsx:274
 msgid "Software selection"
 msgstr "Programara elekto"
 
@@ -1720,9 +1719,9 @@ msgstr "Norma subdisko"
 msgid "Storage"
 msgstr "Konservejaj agordoj"
 
-#: src/components/steps.js:39
 #: src/components/storage/storage-configuration/index.js:21
 #: src/components/storage/storage-configuration/index.js:22
+#: src/components/steps.js:39
 #: src/components/installation/InstallationProgress.jsx:232
 #, fuzzy
 msgid "Storage configuration"
@@ -1743,7 +1742,7 @@ msgstr "Instalo"
 msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr "Reŝargi konservejan agordadon el disko."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:410
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:415
 #, fuzzy
 #| msgctxt "GUI|Storage|Error Dialog"
 #| msgid "_Modify Storage Layout"
@@ -1756,7 +1755,7 @@ msgid ""
 "layout can be reviewed in the summary step."
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:210
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:220
 #, fuzzy
 msgid "Storage layout preview"
 msgstr "“<node/>”"
@@ -1770,7 +1769,7 @@ msgstr "“<node/>”"
 msgid "Storage requirements not met"
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:414
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
 msgid "Storage will be automatically configured using $0."
 msgstr ""
 
@@ -1922,8 +1921,8 @@ msgstr "Ĉi tio povus daŭri momenton."
 msgid "Time"
 msgstr "Horzono: %s\n"
 
-#: src/components/datetime/Timezone.jsx:139
 #: src/components/review/ReviewConfiguration.jsx:253
+#: src/components/datetime/Timezone.jsx:139
 #, fuzzy
 #| msgid "Timezone: %s\n"
 msgid "Timezone"
@@ -1953,7 +1952,7 @@ msgid ""
 "$0."
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:214
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 msgid "Type"
 msgstr "Tipo"
