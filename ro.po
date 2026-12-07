@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 12:06+0000\n"
-"PO-Revision-Date: 2026-10-28 08:59+0000\n"
+"PO-Revision-Date: 2026-12-08 13:18+0000\n"
 "Last-Translator: Petru Rebeja <petru@rebeja.eu>\n"
 "Language-Team: Romanian <https://translate.fedoraproject.org/projects/"
 "anaconda-webui/anaconda-webui/ro/>\n"
@@ -29,7 +29,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src/components/storage/installation-method/InstallationDestination.jsx:138
 #: src/components/storage/installation-method/InstallationDestination.jsx:272
@@ -305,16 +305,12 @@ msgid "Cancel"
 msgstr "Renunță"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:359
-#, fuzzy
-#| msgid "Detected valid storage layout:"
 msgid "Cannot apply this storage layout"
-msgstr "Aranjamentul de stocare valid detectat:"
+msgstr "Nu se poate aplica acest aranjament de stocare"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:199
-#, fuzzy
-#| msgid "Not enough free space on the selected disks."
 msgid "Cannot create this layout on the selected disks"
-msgstr "Spațiu liber insuficient pe disk-urile selectate."
+msgstr "Acest aranjament nu poate fi creat pe disk-urile selectate"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:427
 #: src/components/review/Hostname.jsx:125
@@ -464,16 +460,12 @@ msgid "Create Account"
 msgstr "Creează cont"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:83
-#, fuzzy
-#| msgid "%s must be on a primary partition."
 msgid "Create a separate $0 partition"
-msgstr "%s trebuie să fie o partiție primară."
+msgstr "Creează o partiție $0 separată"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:82
-#, fuzzy
-#| msgid "Delete partition"
 msgid "Create a swap partition"
-msgstr "Eliminare partiție"
+msgstr "Creează o partiție swap"
 
 #: src/components/users/Accounts.jsx:318
 msgid "Create account"
@@ -618,11 +610,8 @@ msgid "Fedora linux requires at least $0 of disk space."
 msgstr "Fedora linux necesită cel puțin $0 spațiu disk."
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:320
-#, fuzzy
-#| msgctxt "GUI|Custom Partitioning|Configure"
-#| msgid "File S_ystem:"
 msgid "File system"
-msgstr "S_istem fișiere:"
+msgstr "Sistem de fișiere"
 
 #: src/components/installation/InstallationProgress.jsx:247
 msgid "Finalization"
@@ -934,9 +923,8 @@ msgstr ""
 "reformatare."
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:61
-#, fuzzy
 msgid "Modern storage pooling"
-msgstr "_Modifică configurația de stocare"
+msgstr "Pooling de stocare modern"
 
 #: src/components/storage/StorageReview.jsx:250
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
@@ -1092,10 +1080,8 @@ msgid "Other keyboards"
 msgstr "Alte tastaturi"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:312
-#, fuzzy
-#| msgid "Partitioning Options"
 msgid "Partitioning scheme"
-msgstr "Opțiuni de partiționare"
+msgstr "Schemă de partiționare"
 
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegrationSidebar.jsx:88
 msgid "Partitions (advanced)"
@@ -1360,7 +1346,7 @@ msgstr "Se re-scanează discurile finalizate."
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:344
 msgid "Reset to defaults"
-msgstr ""
+msgstr "Revenire la setările implicite"
 
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:557
 msgid "Resize"
@@ -1543,10 +1529,8 @@ msgid "Show password"
 msgstr "Arată parola"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:57
-#, fuzzy
-#| msgid "Change partition layout"
 msgid "Simple and traditional layout"
-msgstr "Modifică aranjamentul partițiilor"
+msgstr "Aranjament simplu și tradițional"
 
 #: src/components/storage/StorageReview.jsx:247
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
@@ -1556,6 +1540,8 @@ msgstr "Dimensiune"
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:45
 msgid "Snapshots and compression, with volumes sharing one pool"
 msgstr ""
+"Copii instantanee și compresie, cu volume care împart un singur pool de "
+"stocare"
 
 #: src/components/installation/InstallationProgress.jsx:237
 msgid "Software installation"
@@ -1594,10 +1580,8 @@ msgid "Stacktrace"
 msgstr "Desfășurător de stivă"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:58
-#, fuzzy
-#| msgid "Extended partition"
 msgid "Standard partitions"
-msgstr "Partiție extinsă"
+msgstr "Partiții standard"
 
 #: src/components/storage/installation-method/ISCSITarget.jsx:200
 #, fuzzy
@@ -1629,11 +1613,8 @@ msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr "Stocarea se bazează pe configurarea din „Modificare stocare”."
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:415
-#, fuzzy
-#| msgctxt "GUI|Storage|Error Dialog"
-#| msgid "_Modify Storage Layout"
 msgid "Storage layout"
-msgstr "_Modifică configurația de stocare"
+msgstr "Aranjament de stocare"
 
 #: src/components/storage/scenarios/use-configured-storage/index.js:40
 msgid ""
@@ -1644,10 +1625,8 @@ msgstr ""
 "planificat al partițiilor poate fi revizuit în etapa rezumat."
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:220
-#, fuzzy
-#| msgid "Storage plugin failed"
 msgid "Storage layout preview"
-msgstr "Plugin-ul pentru stocare a eșuat"
+msgstr "Previzualizare aranjament de stocare"
 
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:94
 msgid "Storage plugin failed"
@@ -1659,11 +1638,11 @@ msgstr "Cerințele pentru stocare nu sunt satisfăcute"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
 msgid "Storage will be automatically configured using $0."
-msgstr ""
+msgstr "Stocarea va fi configurată automat cu ajutorul $0."
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:62
 msgid "Stratis"
-msgstr ""
+msgstr "Stratis"
 
 #: src/components/Password.jsx:67
 msgid "Strong"
@@ -1937,13 +1916,8 @@ msgid "Validating..."
 msgstr "În curs de validare..."
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:49
-#, fuzzy
-#| msgid ""
-#| "You need to configure the network to use a network installation source."
 msgid "Volumes that can be resized after installation"
-msgstr ""
-"Trebuie să configurați rețeaua pentru a putea folosi o nouă sursă de "
-"instalare."
+msgstr "Volumele care pot fi redimensionate după instalare"
 
 #: src/components/Password.jsx:45
 msgid "Weak"
