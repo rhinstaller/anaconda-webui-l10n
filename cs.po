@@ -46,7 +46,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 17:59+0000\n"
+"POT-Creation-Date: 2026-12-15 22:08+0000\n"
 "PO-Revision-Date: 2026-12-10 21:45+0000\n"
 "Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
 "memory@weblate.org>\n"
@@ -64,14 +64,14 @@ msgstr ""
 msgid "$0 $1"
 msgstr "$0 $1"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:343
 #: src/components/storage/installation-method/InstallationDestination.jsx:158
 #: src/components/storage/installation-method/InstallationDestination.jsx:265
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:343
 msgid "$0 ($1)"
 msgstr "$0 ($1)"
 
-#: src/components/storage/Common.jsx:58
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
+#: src/components/storage/Common.jsx:58
 msgid "$0 error"
 msgid_plural "$0 errors"
 msgstr[0] "$0 chyba"
@@ -99,8 +99,8 @@ msgstr ""
 msgid "$0 is required, but only $1 is available."
 msgstr "Je zapotřebí $0, ale k dispozici je pouze $1."
 
-#: src/components/storage/Common.jsx:74
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
+#: src/components/storage/Common.jsx:74
 msgid "$0 warning"
 msgid_plural "$0 warnings"
 msgstr[0] "$0 varování"
@@ -160,10 +160,24 @@ msgstr "O aplikaci"
 msgid "Account"
 msgstr "Účet"
 
-#: src/components/storage/StorageReview.jsx:248
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
+#: src/components/storage/StorageReview.jsx:248
 msgid "Actions"
 msgstr "Akce"
+
+#: src/components/storage/installation-method/FCOETarget.jsx:187
+#, fuzzy
+#| msgctxt "GUI|Advanced Storage|FCoE"
+#| msgid "_Add FCoE Disk(s)"
+msgid "Add FCoE disk(s)"
+msgstr "Přid_at FCoE jednotky"
+
+#: src/components/storage/installation-method/FCOETarget.jsx:86
+#: src/components/storage/installation-method/FCOETarget.jsx:151
+#, fuzzy
+#| msgid "Add iSCSI target"
+msgid "Add FCoE target"
+msgstr "Přidat iSCSI cíl"
 
 #: src/components/datetime/CustomNTPModal.jsx:232
 msgid "Add another server..."
@@ -210,7 +224,7 @@ msgstr "Budou odemknuta veškerá zařízení používající tuto heslovou frá
 msgid "Anaconda"
 msgstr "Anaconda"
 
-#: src/login.html:8 src/index.html:20
+#: src/index.html:20 src/login.html:8
 msgid "Anaconda Web UI"
 msgstr "Anaconda Web UI"
 
@@ -305,15 +319,16 @@ msgstr "CHAP přihlašovací údaje pro ověřování se vůči iniciátoru podl
 msgid "CHAP discovery authentication"
 msgstr "Ověřování se při CHAP vyhledávání"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
-#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:72
-#: src/components/storage/installation-method/InstallationDestination.jsx:371
-#: src/components/storage/installation-method/ISCSITarget.jsx:208
-#: src/components/storage/installation-method/ISCSITarget.jsx:314
-#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
 #: src/components/localization/Keyboard.jsx:282
 #: src/components/error/Error.jsx:163 src/components/review/Hostname.jsx:127
 #: src/components/datetime/CustomNTPModal.jsx:252
+#: src/components/storage/installation-method/ISCSITarget.jsx:208
+#: src/components/storage/installation-method/ISCSITarget.jsx:314
+#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
+#: src/components/storage/installation-method/FCOETarget.jsx:195
+#: src/components/storage/installation-method/InstallationDestination.jsx:371
+#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:72
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
 msgid "Cancel"
 msgstr "Zrušit"
 
@@ -325,8 +340,8 @@ msgstr "Nebylo možné uplatnit toto rozvržení úložiště"
 msgid "Cannot create this layout on the selected disks"
 msgstr "Na vybraných jednotkách není možné vytvořit toto rozvržení"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:427
 #: src/components/review/Hostname.jsx:125
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:427
 msgid "Change"
 msgstr "Změnit"
 
@@ -358,9 +373,9 @@ msgstr ""
 msgid "Checking installation configuration..."
 msgstr "Kontrola konfigurace instalace…"
 
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:481
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:487
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 msgid "Checking storage configuration"
 msgstr "Zjišťuje se uspořádání úložiště"
 
@@ -383,8 +398,8 @@ msgstr "Zavřít"
 msgid "Close storage editor"
 msgstr "Zavřít editor úložiště"
 
-#: src/components/source/InstallationSource.jsx:41
 #: src/components/source/SourceReviewDescription.jsx:34
+#: src/components/source/InstallationSource.jsx:41
 msgid "Closest mirror"
 msgstr "Nejbližší zrcadlo"
 
@@ -419,7 +434,7 @@ msgstr "Nastavit uživatelsky určené NTP servery"
 msgid "Configure network"
 msgstr "Nastavení sítě"
 
-#: src/components/storage/installation-method/SpecializedDisksSelect.jsx:35
+#: src/components/storage/installation-method/SpecializedDisksSelect.jsx:37
 msgid "Configure specialized & network disks"
 msgstr "Nastavit specializované a síťové jednotky"
 
@@ -439,8 +454,8 @@ msgstr "Nastavování instalačního zdroje"
 msgid "Configuring installation source..."
 msgstr "Nastavování instalačního zdroje…"
 
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:96
 #: src/components/users/Accounts.jsx:208 src/components/users/Accounts.jsx:411
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:96
 msgid "Confirm passphrase"
 msgstr "Zopakování heslové fráze"
 
@@ -448,8 +463,8 @@ msgstr "Zopakování heslové fráze"
 msgid "Continue"
 msgstr "Pokračovat"
 
-#: src/components/installation/InstallationNonCriticalErrorDialog.jsx:43
 #: src/components/AnacondaWizardFooter.jsx:126
+#: src/components/installation/InstallationNonCriticalErrorDialog.jsx:43
 msgid "Continue installation"
 msgstr "Pokračovat v instalaci"
 
@@ -526,8 +541,8 @@ msgstr "Podrobný popis problému"
 msgid "Detected valid storage layout:"
 msgstr "Nalezeno platné rozvržení úložiště:"
 
-#: src/components/storage/StorageReview.jsx:246
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
+#: src/components/storage/StorageReview.jsx:246
 msgid "Device"
 msgstr "Zařízení"
 
@@ -756,9 +771,9 @@ msgstr "Inicializace…"
 msgid "Initiator name"
 msgstr "Název iniciátoru"
 
-#: src/components/storage/scenarios/use-free-space/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:25
 #: src/components/storage/scenarios/use-configured-storage/index.js:39
+#: src/components/storage/scenarios/use-free-space/index.js:27
 msgid "Install"
 msgstr "Nainstalovat"
 
@@ -922,14 +937,14 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "Moderní správa úložiště ve fondu"
 
-#: src/components/storage/StorageReview.jsx:250
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
+#: src/components/storage/StorageReview.jsx:250
 msgid "Mount point"
 msgstr "Přípojný bod"
 
-#: src/components/storage/scenarios/mount-point-mapping/index.js:23
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:611
+#: src/components/storage/scenarios/mount-point-mapping/index.js:23
 msgid "Mount point assignment"
 msgstr "Přiřazení přípojného bodu"
 
@@ -971,10 +986,16 @@ msgstr "Vyžaduje alespoň $0"
 msgid "Network"
 msgstr "Síť"
 
-#: src/components/network/index.js:20
 #: src/components/network/CockpitNetworkConfiguration.jsx:46
+#: src/components/network/index.js:20
 msgid "Network Configuration"
 msgstr "Nastavení sítě"
+
+#: src/components/storage/installation-method/FCOETarget.jsx:159
+#, fuzzy
+#| msgid "Network Name"
+msgid "Network interface"
+msgstr "Název sítě"
 
 #: src/components/error/Error.jsx:59
 msgid ""
@@ -997,8 +1018,8 @@ msgstr "Zásuvný modul sítě selhal"
 msgid "Next"
 msgstr "Další"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:618
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:162
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:618
 msgid "No devices"
 msgstr "Žádná zařízení"
 
@@ -1080,10 +1101,10 @@ msgstr "Schéma rozdělení jednotek"
 msgid "Partitions (advanced)"
 msgstr "Rozdělení disku (pokročilé)"
 
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:93
+#: src/components/users/Accounts.jsx:205 src/components/users/Accounts.jsx:407
 #: src/components/storage/installation-method/EncryptedDevices.jsx:161
 #: src/components/storage/installation-method/EncryptedDevices.jsx:169
-#: src/components/users/Accounts.jsx:205 src/components/users/Accounts.jsx:407
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:93
 msgid "Passphrase"
 msgstr "Heslová fráze"
 
@@ -1119,6 +1140,13 @@ msgstr "Prosíme nahlaste tento problém na $0."
 #: src/components/storage/installation-method/InstallationDestination.jsx:318
 msgid "Please select at least one disk to continue"
 msgstr "Aby bylo možné pokračovat, vyberte alespoň jeden disk"
+
+#: src/components/storage/installation-method/FCOETarget.jsx:155
+msgid ""
+"Please select the network interface which is connected to your FCoE switch."
+msgstr ""
+"Vyberte síťové rozhraní, které je připojené k vámi využívanému FCoE "
+"přepínači."
 
 #: src/components/datetime/CustomNTPModal.jsx:198
 msgid "Pool"
@@ -1191,9 +1219,9 @@ msgid "Real hostname must be 64 characters or less"
 msgstr "Délka názvu stroje nemůže přesáhnout 64 znaků"
 
 #: src/components/error/Error.jsx:140
-#: src/components/installation/InstallationProgress.jsx:252
 #: src/components/AnacondaWizardFooter.jsx:84
 #: src/components/AnacondaWizardFooter.jsx:119
+#: src/components/installation/InstallationProgress.jsx:252
 msgid "Reboot"
 msgstr "Restartovat"
 
@@ -1245,10 +1273,10 @@ msgstr "Zaregistrováno"
 msgid "Reinstall Fedora"
 msgstr "Přeinstalovat Fedoru"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:429
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:616
 #: src/components/localization/Keyboard.jsx:157
 #: src/components/localization/Keyboard.jsx:161
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:429
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:616
 msgid "Remove"
 msgstr "Odstranit"
 
@@ -1394,10 +1422,10 @@ msgstr "SSL klientský certifikát"
 msgid "SSL verification"
 msgstr "Ověřování SSL"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
 #: src/components/localization/Keyboard.jsx:279
 #: src/components/review/Hostname.jsx:125
 #: src/components/datetime/CustomNTPModal.jsx:245
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
 msgid "Save"
 msgstr "Uložit"
 
@@ -1516,8 +1544,8 @@ msgstr "Zobrazit heslo"
 msgid "Simple and traditional layout"
 msgstr "Jednoduché a tradiční rozvržení"
 
-#: src/components/storage/StorageReview.jsx:247
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
+#: src/components/storage/StorageReview.jsx:247
 msgid "Size"
 msgstr "Velikost"
 
@@ -1537,8 +1565,8 @@ msgstr ""
 "Instalace softwaru: Nastavování úložiště dokončeno. Software se nyní "
 "instaluje do vašeho zařízení."
 
-#: src/components/software/index.js:22 src/components/software/index.js:23
 #: src/components/review/ReviewConfiguration.jsx:274
+#: src/components/software/index.js:22 src/components/software/index.js:23
 msgid "Software selection"
 msgstr "Výběr softwaru"
 
@@ -1625,8 +1653,8 @@ msgstr "Stratis"
 msgid "Strong"
 msgstr "Odolné"
 
-#: src/components/subscription/index.js:21
 #: src/components/review/ReviewConfiguration.jsx:261
+#: src/components/subscription/index.js:21
 msgid "Subscription"
 msgstr "Předplatné"
 
@@ -1792,8 +1820,8 @@ msgstr ""
 "Aby bylo možné tuto volbu použít, uvolněte alespoň $0 změnou velikosti nebo "
 "přesunem existujících oddílů."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
 msgid "Type"
 msgstr "Typ"
 
@@ -1834,6 +1862,20 @@ msgstr ""
 "Odemkněte šifrované oddíly pro ponechání existujících dat a zobrazení "
 "dalších metod instalace."
 
+#: src/components/storage/installation-method/FCOETarget.jsx:168
+#, fuzzy
+#| msgctxt "GUI|Advanced Storage|FCoE"
+#| msgid "Use _DCB"
+msgid "Use DCB"
+msgstr "Použít _DCB"
+
+#: src/components/storage/installation-method/FCOETarget.jsx:175
+#, fuzzy
+#| msgctxt "GUI|Advanced Storage|FCoE"
+#| msgid "Use auto _VLAN"
+msgid "Use auto VLAN"
+msgstr "Použít automatické _VLAN"
+
 #: src/components/storage/scenarios/use-configured-storage/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:41
 msgid "Use configured storage"
@@ -1859,9 +1901,9 @@ msgstr "Použít RAID zařízení pro automatické rozdělení"
 msgid "User creation"
 msgstr "Vytvoření uživatele"
 
+#: src/components/users/Accounts.jsx:289
 #: src/components/storage/installation-method/ISCSITarget.jsx:144
 #: src/components/storage/installation-method/ISCSITarget.jsx:279
-#: src/components/users/Accounts.jsx:289
 msgid "User name"
 msgstr "Uživatelské jméno"
 
@@ -1961,9 +2003,9 @@ msgstr "dokončený krok"
 msgid "current step"
 msgstr "stávající krok"
 
-#: src/components/storage/StorageReview.jsx:168
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:401
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:415
+#: src/components/storage/StorageReview.jsx:168
 msgid "delete"
 msgstr "smazat"
 
@@ -4411,9 +4453,6 @@ msgstr "zpět"
 #~ msgid "Network Config Box"
 #~ msgstr "Dialog nastavení sítě"
 
-#~ msgid "Network Name"
-#~ msgstr "Název sítě"
-
 #~ msgid "Network configuration is not available."
 #~ msgstr "Nastavení sítě není k dispozici."
 
@@ -4783,13 +4822,6 @@ msgstr "zpět"
 #~ msgstr ""
 #~ "Zadejte nové heslo pro uživatele root. Aby bylo jisté, že jste zadali, co "
 #~ "zamýšleli, bude třeba ho zadat dvakrát."
-
-#~ msgid ""
-#~ "Please select the network interface which is connected to your FCoE "
-#~ "switch."
-#~ msgstr ""
-#~ "Vyberte síťové rozhraní, které je připojené k vámi využívanému FCoE "
-#~ "přepínači."
 
 #~ msgid "Please select the timezone. Use numbers or type names directly"
 #~ msgstr "Vyberte časové pásmo. Použijte čísla nebo zadejte přímo názvy"
@@ -6290,14 +6322,6 @@ msgstr "zpět"
 #~ msgid "Use Network Time"
 #~ msgstr "Použít čas ze sítě"
 
-#~ msgctxt "GUI|Advanced Storage|FCoE"
-#~ msgid "Use _DCB"
-#~ msgstr "Použít _DCB"
-
-#~ msgctxt "GUI|Advanced Storage|FCoE"
-#~ msgid "Use auto _VLAN"
-#~ msgstr "Použít automatické _VLAN"
-
 #, python-format
 #~ msgid "Use of this product is subject to the license agreement found at %s"
 #~ msgstr ""
@@ -6896,10 +6920,6 @@ msgstr "zpět"
 #~ msgctxt "GUI|Network|Add Device Dialog"
 #~ msgid "_Add"
 #~ msgstr "Přid_at"
-
-#~ msgctxt "GUI|Advanced Storage|FCoE"
-#~ msgid "_Add FCoE Disk(s)"
-#~ msgstr "Přid_at FCoE jednotky"
 
 #~ msgctxt "GUI|Storage"
 #~ msgid "_Add a disk..."

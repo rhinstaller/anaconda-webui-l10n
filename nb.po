@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 17:59+0000\n"
+"POT-Creation-Date: 2026-12-15 22:08+0000\n"
 "PO-Revision-Date: 2026-12-04 11:21+0000\n"
 "Last-Translator: Roy-Magne Mo <rmo@sunnmore.net>\n"
 "Language-Team: Norwegian Bokmål <https://translate.fedoraproject.org/"
@@ -35,14 +35,14 @@ msgstr ""
 msgid "$0 $1"
 msgstr "$0 $1"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:343
 #: src/components/storage/installation-method/InstallationDestination.jsx:158
 #: src/components/storage/installation-method/InstallationDestination.jsx:265
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:343
 msgid "$0 ($1)"
 msgstr "$0 ($1)"
 
-#: src/components/storage/Common.jsx:58
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
+#: src/components/storage/Common.jsx:58
 msgid "$0 error"
 msgid_plural "$0 errors"
 msgstr[0] "$0 feil"
@@ -69,8 +69,8 @@ msgstr ""
 msgid "$0 is required, but only $1 is available."
 msgstr "$0 kreves, men bare $1 er tilgjengelig."
 
-#: src/components/storage/Common.jsx:74
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
+#: src/components/storage/Common.jsx:74
 msgid "$0 warning"
 msgid_plural "$0 warnings"
 msgstr[0] "$0 advarsel"
@@ -129,10 +129,24 @@ msgstr "Om"
 msgid "Account"
 msgstr "Konto"
 
-#: src/components/storage/StorageReview.jsx:248
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
+#: src/components/storage/StorageReview.jsx:248
 msgid "Actions"
 msgstr "Handlinger"
+
+#: src/components/storage/installation-method/FCOETarget.jsx:187
+#, fuzzy
+#| msgctxt "GUI|Advanced Storage|FCoE"
+#| msgid "_Add FCoE Disk(s)"
+msgid "Add FCoE disk(s)"
+msgstr "_Legg til FCoE-disk(er)"
+
+#: src/components/storage/installation-method/FCOETarget.jsx:86
+#: src/components/storage/installation-method/FCOETarget.jsx:151
+#, fuzzy
+#| msgid "Add iSCSI target"
+msgid "Add FCoE target"
+msgstr "Legg til iSCSI-mål"
 
 #: src/components/datetime/CustomNTPModal.jsx:232
 msgid "Add another server..."
@@ -178,7 +192,7 @@ msgstr "Alle enheter som bruker denne passfrasen, vil bli opplåst"
 msgid "Anaconda"
 msgstr "Anaconda"
 
-#: src/login.html:8 src/index.html:20
+#: src/index.html:20 src/login.html:8
 msgid "Anaconda Web UI"
 msgstr "Nettbrukergrensesnitts-Anaconda"
 
@@ -273,15 +287,16 @@ msgstr "CHAP-påloggingsinformasjon for at målet skal autentisere initiatoren"
 msgid "CHAP discovery authentication"
 msgstr "CHAP-autentisering for oppdagelse"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
-#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:72
-#: src/components/storage/installation-method/InstallationDestination.jsx:371
-#: src/components/storage/installation-method/ISCSITarget.jsx:208
-#: src/components/storage/installation-method/ISCSITarget.jsx:314
-#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
 #: src/components/localization/Keyboard.jsx:282
 #: src/components/error/Error.jsx:163 src/components/review/Hostname.jsx:127
 #: src/components/datetime/CustomNTPModal.jsx:252
+#: src/components/storage/installation-method/ISCSITarget.jsx:208
+#: src/components/storage/installation-method/ISCSITarget.jsx:314
+#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
+#: src/components/storage/installation-method/FCOETarget.jsx:195
+#: src/components/storage/installation-method/InstallationDestination.jsx:371
+#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:72
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
 msgid "Cancel"
 msgstr "Avbryt"
 
@@ -293,8 +308,8 @@ msgstr "Kan ikke bruke dette lagringsoppsettet"
 msgid "Cannot create this layout on the selected disks"
 msgstr "Kan ikke lage dette oppsettet på de valgte diskene"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:427
 #: src/components/review/Hostname.jsx:125
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:427
 msgid "Change"
 msgstr "Endre"
 
@@ -327,9 +342,9 @@ msgstr ""
 msgid "Checking installation configuration..."
 msgstr "Sjekker konfigurasjon av installasjon …"
 
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:481
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:487
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 msgid "Checking storage configuration"
 msgstr "Sjekker lagringskonfigurasjon"
 
@@ -351,8 +366,8 @@ msgstr "Lukk"
 msgid "Close storage editor"
 msgstr "Lukk lagringsredigering"
 
-#: src/components/source/InstallationSource.jsx:41
 #: src/components/source/SourceReviewDescription.jsx:34
+#: src/components/source/InstallationSource.jsx:41
 msgid "Closest mirror"
 msgstr "Nærmeste speil."
 
@@ -387,7 +402,7 @@ msgstr "Konfigurer tilpassede NTP-tjenere"
 msgid "Configure network"
 msgstr "Konfigurer nettverk"
 
-#: src/components/storage/installation-method/SpecializedDisksSelect.jsx:35
+#: src/components/storage/installation-method/SpecializedDisksSelect.jsx:37
 msgid "Configure specialized & network disks"
 msgstr "Sett opp spesialiserte disker og nettverksdisker"
 
@@ -407,8 +422,8 @@ msgstr "Setter opp installasjonskilde"
 msgid "Configuring installation source..."
 msgstr "Setter opp installasjonskilde …"
 
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:96
 #: src/components/users/Accounts.jsx:208 src/components/users/Accounts.jsx:411
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:96
 msgid "Confirm passphrase"
 msgstr "Bekreft passfrase"
 
@@ -416,8 +431,8 @@ msgstr "Bekreft passfrase"
 msgid "Continue"
 msgstr "Fortsett"
 
-#: src/components/installation/InstallationNonCriticalErrorDialog.jsx:43
 #: src/components/AnacondaWizardFooter.jsx:126
+#: src/components/installation/InstallationNonCriticalErrorDialog.jsx:43
 msgid "Continue installation"
 msgstr "Fortsett med installasjonen"
 
@@ -494,8 +509,8 @@ msgstr "Detaljert beskrivelse av problemet"
 msgid "Detected valid storage layout:"
 msgstr "Oppdaget gyldig lagringsoppsett:"
 
-#: src/components/storage/StorageReview.jsx:246
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
+#: src/components/storage/StorageReview.jsx:246
 msgid "Device"
 msgstr "Enhet"
 
@@ -723,9 +738,9 @@ msgstr "Starter…"
 msgid "Initiator name"
 msgstr "Initiatornavn"
 
-#: src/components/storage/scenarios/use-free-space/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:25
 #: src/components/storage/scenarios/use-configured-storage/index.js:39
+#: src/components/storage/scenarios/use-free-space/index.js:27
 msgid "Install"
 msgstr "Installer"
 
@@ -890,14 +905,14 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "Moderne lagringspool"
 
-#: src/components/storage/StorageReview.jsx:250
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
+#: src/components/storage/StorageReview.jsx:250
 msgid "Mount point"
 msgstr "Monteringspunkt"
 
-#: src/components/storage/scenarios/mount-point-mapping/index.js:23
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:611
+#: src/components/storage/scenarios/mount-point-mapping/index.js:23
 msgid "Mount point assignment"
 msgstr "Monteringspunkttildeling"
 
@@ -939,10 +954,16 @@ msgstr "Trenger minst $0"
 msgid "Network"
 msgstr "Nettverk"
 
-#: src/components/network/index.js:20
 #: src/components/network/CockpitNetworkConfiguration.jsx:46
+#: src/components/network/index.js:20
 msgid "Network Configuration"
 msgstr "Nettverkskonfigurasjon"
+
+#: src/components/storage/installation-method/FCOETarget.jsx:159
+#, fuzzy
+#| msgid "Network Name"
+msgid "Network interface"
+msgstr "Nettverksnavn"
 
 #: src/components/error/Error.jsx:59
 msgid ""
@@ -967,8 +988,8 @@ msgstr "Nettverkstillegg mislyktes"
 msgid "Next"
 msgstr "Neste"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:618
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:162
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:618
 msgid "No devices"
 msgstr "Ingen enheter"
 
@@ -1050,10 +1071,10 @@ msgstr "Partisjoneringsskjema"
 msgid "Partitions (advanced)"
 msgstr "Partisjoner (avansert)"
 
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:93
+#: src/components/users/Accounts.jsx:205 src/components/users/Accounts.jsx:407
 #: src/components/storage/installation-method/EncryptedDevices.jsx:161
 #: src/components/storage/installation-method/EncryptedDevices.jsx:169
-#: src/components/users/Accounts.jsx:205 src/components/users/Accounts.jsx:407
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:93
 msgid "Passphrase"
 msgstr "Passfrase"
 
@@ -1089,6 +1110,12 @@ msgstr "Rapporter dette problemet på $0."
 #: src/components/storage/installation-method/InstallationDestination.jsx:318
 msgid "Please select at least one disk to continue"
 msgstr "Vennligst velg minst en disk for å fortsette"
+
+#: src/components/storage/installation-method/FCOETarget.jsx:155
+msgid ""
+"Please select the network interface which is connected to your FCoE switch."
+msgstr ""
+"Vennligst velg nettverkgrensesnittet som er koblet til din FCoE-svitsj."
 
 #: src/components/datetime/CustomNTPModal.jsx:198
 msgid "Pool"
@@ -1161,9 +1188,9 @@ msgid "Real hostname must be 64 characters or less"
 msgstr "Ekte vertsnavn må være 64 tegn lang eller mindre"
 
 #: src/components/error/Error.jsx:140
-#: src/components/installation/InstallationProgress.jsx:252
 #: src/components/AnacondaWizardFooter.jsx:84
 #: src/components/AnacondaWizardFooter.jsx:119
+#: src/components/installation/InstallationProgress.jsx:252
 msgid "Reboot"
 msgstr "Start på nytt"
 
@@ -1215,10 +1242,10 @@ msgstr "Registrert"
 msgid "Reinstall Fedora"
 msgstr "Installer Fedora på nytt"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:429
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:616
 #: src/components/localization/Keyboard.jsx:157
 #: src/components/localization/Keyboard.jsx:161
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:429
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:616
 msgid "Remove"
 msgstr "Slett"
 
@@ -1365,10 +1392,10 @@ msgstr "SSL-klientsertifikat"
 msgid "SSL verification"
 msgstr "SSL-verifisering"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
 #: src/components/localization/Keyboard.jsx:279
 #: src/components/review/Hostname.jsx:125
 #: src/components/datetime/CustomNTPModal.jsx:245
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
 msgid "Save"
 msgstr "Lagre"
 
@@ -1488,8 +1515,8 @@ msgstr "Vis passord"
 msgid "Simple and traditional layout"
 msgstr "Enkelt og tradisjonelt oppsett"
 
-#: src/components/storage/StorageReview.jsx:247
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
+#: src/components/storage/StorageReview.jsx:247
 msgid "Size"
 msgstr "Størrelse"
 
@@ -1509,8 +1536,8 @@ msgstr ""
 "Programvareinstallasjon: Lagringskonfigurasjon fullført. Programvaren blir "
 "nå installert på enheten din."
 
-#: src/components/software/index.js:22 src/components/software/index.js:23
 #: src/components/review/ReviewConfiguration.jsx:274
+#: src/components/software/index.js:22 src/components/software/index.js:23
 msgid "Software selection"
 msgstr "Valg av programvare"
 
@@ -1598,8 +1625,8 @@ msgstr "Stratis"
 msgid "Strong"
 msgstr "Sterkt"
 
-#: src/components/subscription/index.js:21
 #: src/components/review/ReviewConfiguration.jsx:261
+#: src/components/subscription/index.js:21
 msgid "Subscription"
 msgstr "Abonnement"
 
@@ -1765,8 +1792,8 @@ msgstr ""
 "Endre størrelsen på eller fjerne eksisterende partisjoner for å frigjøre $0 "
 "med lagringsplass for å bruke denne opsjonen."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
 msgid "Type"
 msgstr "Type"
 
@@ -1807,6 +1834,20 @@ msgstr ""
 "Lås opp krypterte partisjoner for å beholde nåværende data og for å vise "
 "flere installasjonsmetoder."
 
+#: src/components/storage/installation-method/FCOETarget.jsx:168
+#, fuzzy
+#| msgctxt "GUI|Advanced Storage|FCoE"
+#| msgid "Use _DCB"
+msgid "Use DCB"
+msgstr "Bruk _DCB"
+
+#: src/components/storage/installation-method/FCOETarget.jsx:175
+#, fuzzy
+#| msgctxt "GUI|Advanced Storage|FCoE"
+#| msgid "Use auto _VLAN"
+msgid "Use auto VLAN"
+msgstr "Bruk auto _VLAN"
+
 #: src/components/storage/scenarios/use-configured-storage/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:41
 msgid "Use configured storage"
@@ -1832,9 +1873,9 @@ msgstr "Bruk RAID-enheten for automatisk opprettelse av partisjoner"
 msgid "User creation"
 msgstr "Opprette bruker"
 
+#: src/components/users/Accounts.jsx:289
 #: src/components/storage/installation-method/ISCSITarget.jsx:144
 #: src/components/storage/installation-method/ISCSITarget.jsx:279
-#: src/components/users/Accounts.jsx:289
 msgid "User name"
 msgstr "Brukernavn"
 
@@ -1933,9 +1974,9 @@ msgstr "fullført trinn"
 msgid "current step"
 msgstr "nåværende trinn"
 
-#: src/components/storage/StorageReview.jsx:168
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:401
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:415
+#: src/components/storage/StorageReview.jsx:168
 msgid "delete"
 msgstr "slett"
 
@@ -3277,9 +3318,6 @@ msgstr "angre"
 #~ msgid "Nameservers (comma separated)"
 #~ msgstr "Navneservere (kommaseparert)"
 
-#~ msgid "Network Name"
-#~ msgstr "Nettverksnavn"
-
 #~ msgid "New Device"
 #~ msgstr "Ny enhet"
 
@@ -3442,12 +3480,6 @@ msgstr "angre"
 
 #~ msgid "Please select new root password. You will have to type it twice."
 #~ msgstr "Vennligst velge nytt passord for root. Du må skrive det to ganger."
-
-#~ msgid ""
-#~ "Please select the network interface which is connected to your FCoE "
-#~ "switch."
-#~ msgstr ""
-#~ "Vennligst velg nettverkgrensesnittet som er koblet til din FCoE-svitsj."
 
 #, python-format
 #~ msgid "Please ssh install@%s to begin the install."
@@ -4147,14 +4179,6 @@ msgstr "angre"
 #~ msgid "Use HTTP proxy"
 #~ msgstr "HTTP _Proxy"
 
-#~ msgctxt "GUI|Advanced Storage|FCoE"
-#~ msgid "Use _DCB"
-#~ msgstr "Bruk _DCB"
-
-#~ msgctxt "GUI|Advanced Storage|FCoE"
-#~ msgid "Use auto _VLAN"
-#~ msgstr "Bruk auto _VLAN"
-
 #~ msgid "Use text mode"
 #~ msgstr "Bruk tekstmodus"
 
@@ -4399,10 +4423,6 @@ msgstr "angre"
 #~ msgctxt "GUI|Network|Add Device Dialog"
 #~ msgid "_Add"
 #~ msgstr "_Legg til"
-
-#~ msgctxt "GUI|Advanced Storage|FCoE"
-#~ msgid "_Add FCoE Disk(s)"
-#~ msgstr "_Legg til FCoE-disk(er)"
 
 #~ msgctxt "GUI|Storage"
 #~ msgid "_Add a disk..."

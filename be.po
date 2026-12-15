@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 17:59+0000\n"
+"POT-Creation-Date: 2026-12-15 22:08+0000\n"
 "PO-Revision-Date: 2026-11-29 10:58+0000\n"
 "Last-Translator: Artyom Grabliuk <vidskix@gmail.com>\n"
 "Language-Team: Belarusian <https://translate.fedoraproject.org/projects/"
@@ -39,14 +39,14 @@ msgstr ""
 msgid "$0 $1"
 msgstr ""
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:343
 #: src/components/storage/installation-method/InstallationDestination.jsx:158
 #: src/components/storage/installation-method/InstallationDestination.jsx:265
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:343
 msgid "$0 ($1)"
 msgstr ""
 
-#: src/components/storage/Common.jsx:58
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
+#: src/components/storage/Common.jsx:58
 msgid "$0 error"
 msgid_plural "$0 errors"
 msgstr[0] "Памылка"
@@ -75,8 +75,8 @@ msgstr ""
 msgid "$0 is required, but only $1 is available."
 msgstr "Патрабуецца $0, але даступны толькі $1."
 
-#: src/components/storage/Common.jsx:74
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
+#: src/components/storage/Common.jsx:74
 msgid "$0 warning"
 msgid_plural "$0 warnings"
 msgstr[0] "$0 папярэджанне"
@@ -138,12 +138,27 @@ msgstr "Пра нас"
 msgid "Account"
 msgstr "Уліковы запіс"
 
-#: src/components/storage/StorageReview.jsx:248
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
+#: src/components/storage/StorageReview.jsx:248
 #, fuzzy
 #| msgid "Action"
 msgid "Actions"
 msgstr "Дзеянне"
+
+#: src/components/storage/installation-method/FCOETarget.jsx:187
+#, fuzzy
+#| msgctxt "GUI|Advanced Storage|FCoE"
+#| msgid "_Add FCoE Disk(s)"
+msgid "Add FCoE disk(s)"
+msgstr "_Дадаць дыск(і) FCoE"
+
+#: src/components/storage/installation-method/FCOETarget.jsx:86
+#: src/components/storage/installation-method/FCOETarget.jsx:151
+#, fuzzy
+#| msgctxt "GUI|Installation Destination|Filter"
+#| msgid "Add _iSCSI Target..."
+msgid "Add FCoE target"
+msgstr "Дадаць мэту _iSCSI..."
 
 #: src/components/datetime/CustomNTPModal.jsx:232
 msgid "Add another server..."
@@ -196,7 +211,7 @@ msgstr ""
 msgid "Anaconda"
 msgstr "Інсталятар Anaconda"
 
-#: src/login.html:8 src/index.html:20
+#: src/index.html:20 src/login.html:8
 #, fuzzy
 msgid "Anaconda Web UI"
 msgstr "Інсталятар Anaconda"
@@ -311,15 +326,16 @@ msgstr "Няма мандату (адключана аўтэнтыфікацыя
 msgid "CHAP discovery authentication"
 msgstr "Тып _аўтэнтыфікацыі пошуку:"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
-#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:72
-#: src/components/storage/installation-method/InstallationDestination.jsx:371
-#: src/components/storage/installation-method/ISCSITarget.jsx:208
-#: src/components/storage/installation-method/ISCSITarget.jsx:314
-#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
 #: src/components/localization/Keyboard.jsx:282
 #: src/components/error/Error.jsx:163 src/components/review/Hostname.jsx:127
 #: src/components/datetime/CustomNTPModal.jsx:252
+#: src/components/storage/installation-method/ISCSITarget.jsx:208
+#: src/components/storage/installation-method/ISCSITarget.jsx:314
+#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
+#: src/components/storage/installation-method/FCOETarget.jsx:195
+#: src/components/storage/installation-method/InstallationDestination.jsx:371
+#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:72
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
 #, fuzzy
 msgid "Cancel"
 msgstr "Адмена"
@@ -333,8 +349,8 @@ msgstr ""
 msgid "Cannot create this layout on the selected disks"
 msgstr "На пазначаных дысках недастаткова вольнага месца."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:427
 #: src/components/review/Hostname.jsx:125
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:427
 #, fuzzy
 #| msgctxt "GUI|Advanced User"
 #| msgid "_Save Changes"
@@ -374,9 +390,9 @@ msgstr ""
 msgid "Checking installation configuration..."
 msgstr "Правяраецца канфігурацыя сховішча..."
 
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:481
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:487
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 #, fuzzy
 msgid "Checking storage configuration"
 msgstr "Правяраецца канфігурацыя сховішча..."
@@ -400,8 +416,8 @@ msgstr "Закрыць"
 msgid "Close storage editor"
 msgstr "Інсталяцыя"
 
-#: src/components/source/InstallationSource.jsx:41
 #: src/components/source/SourceReviewDescription.jsx:34
+#: src/components/source/InstallationSource.jsx:41
 msgid "Closest mirror"
 msgstr "Найбліжэйшы люстраны сервер"
 
@@ -443,7 +459,7 @@ msgstr "Сканфігураваць серверы NTP"
 msgid "Configure network"
 msgstr "Канфігурацыя сховішча"
 
-#: src/components/storage/installation-method/SpecializedDisksSelect.jsx:35
+#: src/components/storage/installation-method/SpecializedDisksSelect.jsx:37
 #, fuzzy
 #| msgid "Specialized & Network Disks"
 msgid "Configure specialized & network disks"
@@ -473,8 +489,8 @@ msgstr "Канфігурацыя інсталяванай сістэмы"
 msgid "Configuring installation source..."
 msgstr "Усталёўваецца крыніца інсталяцыі..."
 
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:96
 #: src/components/users/Accounts.jsx:208 src/components/users/Accounts.jsx:411
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:96
 #, fuzzy
 msgid "Confirm passphrase"
 msgstr "Па_цвердзіць пароль"
@@ -483,8 +499,8 @@ msgstr "Па_цвердзіць пароль"
 msgid "Continue"
 msgstr "Працяг"
 
-#: src/components/installation/InstallationNonCriticalErrorDialog.jsx:43
 #: src/components/AnacondaWizardFooter.jsx:126
+#: src/components/installation/InstallationNonCriticalErrorDialog.jsx:43
 #, fuzzy
 msgid "Continue installation"
 msgstr "Запуск заданняў перад інсталяцыяй"
@@ -586,8 +602,8 @@ msgstr "Апісанне прылады"
 msgid "Detected valid storage layout:"
 msgstr ""
 
-#: src/components/storage/StorageReview.jsx:246
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
+#: src/components/storage/StorageReview.jsx:246
 msgid "Device"
 msgstr "Прылада"
 
@@ -841,9 +857,9 @@ msgstr "Інсталяцыя."
 msgid "Initiator name"
 msgstr "_Назва ініцыятара iSCSI:"
 
-#: src/components/storage/scenarios/use-free-space/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:25
 #: src/components/storage/scenarios/use-configured-storage/index.js:39
+#: src/components/storage/scenarios/use-free-space/index.js:27
 msgid "Install"
 msgstr "Інсталяцыя"
 
@@ -1030,14 +1046,14 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "_Змяніць размяшчэнне сховішча"
 
-#: src/components/storage/StorageReview.jsx:250
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
+#: src/components/storage/StorageReview.jsx:250
 msgid "Mount point"
 msgstr "Пункт мантавання"
 
-#: src/components/storage/scenarios/mount-point-mapping/index.js:23
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:611
+#: src/components/storage/scenarios/mount-point-mapping/index.js:23
 #, fuzzy
 msgid "Mount point assignment"
 msgstr "Пункт мантавання"
@@ -1085,12 +1101,18 @@ msgstr ""
 msgid "Network"
 msgstr "Сетка"
 
-#: src/components/network/index.js:20
 #: src/components/network/CockpitNetworkConfiguration.jsx:46
+#: src/components/network/index.js:20
 #, fuzzy
 #| msgid "Network configuration"
 msgid "Network Configuration"
 msgstr "Канфігурацыя сеткі"
+
+#: src/components/storage/installation-method/FCOETarget.jsx:159
+#, fuzzy
+#| msgid "Network Name"
+msgid "Network interface"
+msgstr "Назва сеткі"
 
 #: src/components/error/Error.jsx:59
 msgid ""
@@ -1113,8 +1135,8 @@ msgstr "Не ўдалася ўвайсці ў вузел"
 msgid "Next"
 msgstr ""
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:618
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:162
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:618
 #, fuzzy
 msgid "No devices"
 msgstr "Дадаць прыладу"
@@ -1213,10 +1235,10 @@ msgstr "Варыянты падзелу дыскаў"
 msgid "Partitions (advanced)"
 msgstr ""
 
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:93
+#: src/components/users/Accounts.jsx:205 src/components/users/Accounts.jsx:407
 #: src/components/storage/installation-method/EncryptedDevices.jsx:161
 #: src/components/storage/installation-method/EncryptedDevices.jsx:169
-#: src/components/users/Accounts.jsx:205 src/components/users/Accounts.jsx:407
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:93
 msgid "Passphrase"
 msgstr "Пароль"
 
@@ -1258,6 +1280,12 @@ msgstr ""
 msgid "Please select at least one disk to continue"
 msgstr ""
 "Не пазначана ніводнага дыску; пазначце прынамсі адзін дыск для інсталяцыі."
+
+#: src/components/storage/installation-method/FCOETarget.jsx:155
+msgid ""
+"Please select the network interface which is connected to your FCoE switch."
+msgstr ""
+"Калі ласка, пазначце сеткавы інтэрфейс, які падключаны да камутатара FCoE."
 
 #: src/components/datetime/CustomNTPModal.jsx:198
 msgid "Pool"
@@ -1344,9 +1372,9 @@ msgid "Real hostname must be 64 characters or less"
 msgstr "Назва кампутара мусіць быць даўжынёй не болей за 255 знакаў."
 
 #: src/components/error/Error.jsx:140
-#: src/components/installation/InstallationProgress.jsx:252
 #: src/components/AnacondaWizardFooter.jsx:84
 #: src/components/AnacondaWizardFooter.jsx:119
+#: src/components/installation/InstallationProgress.jsx:252
 #, fuzzy
 msgid "Reboot"
 msgstr "Перазапускаемся."
@@ -1411,10 +1439,10 @@ msgstr "Падлучэнне не атрымалася"
 msgid "Reinstall Fedora"
 msgstr "Інсталяцыя"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:429
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:616
 #: src/components/localization/Keyboard.jsx:157
 #: src/components/localization/Keyboard.jsx:161
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:429
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:616
 #, fuzzy
 msgid "Remove"
 msgstr "Выдаліць"
@@ -1576,10 +1604,10 @@ msgstr ""
 msgid "SSL verification"
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
 #: src/components/localization/Keyboard.jsx:279
 #: src/components/review/Hostname.jsx:125
 #: src/components/datetime/CustomNTPModal.jsx:245
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
 #, fuzzy
 #| msgctxt "GUI|Custom Partitioning|Container Dialog"
 #| msgid "_Save"
@@ -1734,8 +1762,8 @@ msgstr "Паказаць пароль."
 msgid "Simple and traditional layout"
 msgstr "Апісанне"
 
-#: src/components/storage/StorageReview.jsx:247
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
+#: src/components/storage/StorageReview.jsx:247
 msgid "Size"
 msgstr ""
 
@@ -1754,8 +1782,8 @@ msgid ""
 "being installed onto your device."
 msgstr ""
 
-#: src/components/software/index.js:22 src/components/software/index.js:23
 #: src/components/review/ReviewConfiguration.jsx:274
+#: src/components/software/index.js:22 src/components/software/index.js:23
 msgid "Software selection"
 msgstr "Выбар праграмаў"
 
@@ -1859,8 +1887,8 @@ msgstr ""
 msgid "Strong"
 msgstr "Моцны"
 
-#: src/components/subscription/index.js:21
 #: src/components/review/ReviewConfiguration.jsx:261
+#: src/components/subscription/index.js:21
 #, fuzzy
 #| msgid "Description"
 msgid "Subscription"
@@ -2038,8 +2066,8 @@ msgid ""
 "$0."
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
 msgid "Type"
 msgstr "Тып"
 
@@ -2089,6 +2117,20 @@ msgid ""
 "methods."
 msgstr ""
 
+#: src/components/storage/installation-method/FCOETarget.jsx:168
+#, fuzzy
+#| msgctxt "GUI|Advanced Storage|FCoE"
+#| msgid "Use _DCB"
+msgid "Use DCB"
+msgstr "Ужыць _DCB"
+
+#: src/components/storage/installation-method/FCOETarget.jsx:175
+#, fuzzy
+#| msgctxt "GUI|Advanced Storage|FCoE"
+#| msgid "Use auto _VLAN"
+msgid "Use auto VLAN"
+msgstr "Ужыць аўтаматычны _VLAN"
+
 #: src/components/storage/scenarios/use-configured-storage/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:41
 #, fuzzy
@@ -2125,9 +2167,9 @@ msgstr ""
 msgid "User creation"
 msgstr "Стварэнне карыстальніка"
 
+#: src/components/users/Accounts.jsx:289
 #: src/components/storage/installation-method/ISCSITarget.jsx:144
 #: src/components/storage/installation-method/ISCSITarget.jsx:279
-#: src/components/users/Accounts.jsx:289
 msgid "User name"
 msgstr "Імя карыстальніка"
 
@@ -2228,9 +2270,9 @@ msgstr "Скончана!"
 msgid "current step"
 msgstr "Цяпер імя кампутара:"
 
-#: src/components/storage/StorageReview.jsx:168
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:401
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:415
+#: src/components/storage/StorageReview.jsx:168
 #, fuzzy
 #| msgid "Delete"
 msgid "delete"
@@ -4453,9 +4495,6 @@ msgstr ""
 #~ msgid "Network Config Box"
 #~ msgstr "Вакно канфігурацыі сеткі"
 
-#~ msgid "Network Name"
-#~ msgstr "Назва сеткі"
-
 #~ msgid "Network configuration is not available."
 #~ msgstr "Канфігурацыя сеткі недаступная."
 
@@ -4805,12 +4844,6 @@ msgstr ""
 #~ msgstr ""
 #~ "Калі ласка, выберыце новы пароль карыстальніка root, Вам давядзецца "
 #~ "упісаць яго двойчы."
-
-#~ msgid ""
-#~ "Please select the network interface which is connected to your FCoE "
-#~ "switch."
-#~ msgstr ""
-#~ "Калі ласка, пазначце сеткавы інтэрфейс, які падключаны да камутатара FCoE."
 
 #~ msgid "Please select the timezone. Use numbers or type names directly"
 #~ msgstr "Пазначце часавы пояс. Выберыце па нумары альбо проста упішыце назву"
@@ -6216,14 +6249,6 @@ msgstr ""
 #~ msgid "Use Network Time"
 #~ msgstr "Карыстацца часам сеткі"
 
-#~ msgctxt "GUI|Advanced Storage|FCoE"
-#~ msgid "Use _DCB"
-#~ msgstr "Ужыць _DCB"
-
-#~ msgctxt "GUI|Advanced Storage|FCoE"
-#~ msgid "Use auto _VLAN"
-#~ msgstr "Ужыць аўтаматычны _VLAN"
-
 #, python-format
 #~ msgid "Use of this product is subject to the license agreement found at %s"
 #~ msgstr ""
@@ -6799,10 +6824,6 @@ msgstr ""
 #~ msgctxt "GUI|Network|Add Device Dialog"
 #~ msgid "_Add"
 #~ msgstr "Д_адаць"
-
-#~ msgctxt "GUI|Advanced Storage|FCoE"
-#~ msgid "_Add FCoE Disk(s)"
-#~ msgstr "_Дадаць дыск(і) FCoE"
 
 #~ msgctxt "GUI|Storage"
 #~ msgid "_Add a disk..."
