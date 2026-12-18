@@ -36,7 +36,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 08:53+0000\n"
+"POT-Creation-Date: 2026-12-18 08:46+0000\n"
 "PO-Revision-Date: 2026-12-17 08:54+0000\n"
 "Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
@@ -59,8 +59,8 @@ msgstr "$0 $1"
 msgid "$0 ($1)"
 msgstr "$0 ($1)"
 
-#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
 #: src/components/storage/Common.jsx:58
+#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
 msgid "$0 error"
 msgid_plural "$0 errors"
 msgstr[0] "$0 個錯誤"
@@ -85,8 +85,8 @@ msgstr ""
 msgid "$0 is required, but only $1 is available."
 msgstr "需要 $0，但只有 $1 可用。"
 
-#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
 #: src/components/storage/Common.jsx:74
+#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
 msgid "$0 warning"
 msgid_plural "$0 warnings"
 msgstr[0] "$0 個警告"
@@ -141,8 +141,8 @@ msgstr "關於"
 msgid "Account"
 msgstr "帳號"
 
-#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
 #: src/components/storage/StorageReview.jsx:248
+#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
 msgid "Actions"
 msgstr "動作"
 
@@ -199,7 +199,7 @@ msgstr "所有使用此密碼的設備都將被解鎖"
 msgid "Anaconda"
 msgstr "Anaconda"
 
-#: src/login.html:8 src/index.html:20
+#: src/index.html:20 src/login.html:8
 msgid "Anaconda Web UI"
 msgstr "Anaconda Web 介面"
 
@@ -293,16 +293,17 @@ msgstr "用於目標端對發起者進行驗證的 CHAP 憑證"
 msgid "CHAP discovery authentication"
 msgstr "探查用身份核對類型(_D)："
 
+#: src/components/error/Error.jsx:163
 #: src/components/localization/Keyboard.jsx:282
-#: src/components/error/Error.jsx:163 src/components/review/Hostname.jsx:127
 #: src/components/datetime/CustomNTPModal.jsx:252
+#: src/components/review/Hostname.jsx:127
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
 #: src/components/storage/installation-method/ISCSITarget.jsx:208
 #: src/components/storage/installation-method/ISCSITarget.jsx:314
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
-#: src/components/storage/installation-method/FCOETarget.jsx:195
 #: src/components/storage/installation-method/InstallationDestination.jsx:371
+#: src/components/storage/installation-method/FCOETarget.jsx:195
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:72
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
 msgid "Cancel"
 msgstr "取消"
 
@@ -319,7 +320,7 @@ msgid "Cannot create this layout on the selected disks"
 msgstr "所選取的磁碟上的可用空間不足。"
 
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:427
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:432
 msgid "Change"
 msgstr "改變"
 
@@ -341,7 +342,7 @@ msgstr "變更分割區配置"
 msgid "Change system keyboard layout"
 msgstr "變更系統鍵盤配置"
 
-#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:127
+#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:132
 msgid ""
 "Changes made here will immediately affect the system. There is no 'undo'."
 msgstr "在此進行的變更將立即對系統生效。 這沒有反悔的機會。"
@@ -350,9 +351,9 @@ msgstr "在此進行的變更將立即對系統生效。 這沒有反悔的機�
 msgid "Checking installation configuration..."
 msgstr "正在檢查安裝組態..."
 
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:481
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:487
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 msgid "Checking storage configuration"
 msgstr "正在檢查儲存組態"
 
@@ -364,13 +365,13 @@ msgstr "清除搜尋"
 msgid "Click 'Next' again to proceed despite these warnings."
 msgstr "請再次點擊「下一步」以繼續，儘管存在這些警告。"
 
-#: src/components/storage/installation-method/InstallationDestination.jsx:376
 #: src/components/storage/installation-method/EncryptedDevices.jsx:193
+#: src/components/storage/installation-method/InstallationDestination.jsx:376
 #: src/components/network/CockpitNetworkConfiguration.jsx:64
 msgid "Close"
 msgstr "關閉"
 
-#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:131
+#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:137
 msgid "Close storage editor"
 msgstr "關閉儲存編輯器"
 
@@ -416,7 +417,7 @@ msgstr "設定網路"
 msgid "Configure specialized & network disks"
 msgstr "特殊磁碟與網路磁碟"
 
-#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:117
+#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:122
 msgid "Configure storage"
 msgstr "正在配置存儲"
 
@@ -445,8 +446,8 @@ msgstr "確認密碼"
 msgid "Continue"
 msgstr "繼續"
 
-#: src/components/AnacondaWizardFooter.jsx:126
 #: src/components/installation/InstallationNonCriticalErrorDialog.jsx:43
+#: src/components/AnacondaWizardFooter.jsx:126
 msgid "Continue installation"
 msgstr "繼續安裝"
 
@@ -494,8 +495,8 @@ msgstr "自訂"
 msgid "Date"
 msgstr "日期"
 
-#: src/components/datetime/DateAndTime.jsx:151
 #: src/components/datetime/index.js:21
+#: src/components/datetime/DateAndTime.jsx:151
 msgid "Date and time"
 msgstr "日期和時間"
 
@@ -527,8 +528,8 @@ msgstr "問題的詳細描述"
 msgid "Detected valid storage layout:"
 msgstr "已偵測到有效的儲存空間佈局："
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
 #: src/components/storage/StorageReview.jsx:246
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
 msgid "Device"
 msgstr "裝置"
 
@@ -754,9 +755,9 @@ msgstr "初始化中..."
 msgid "Initiator name"
 msgstr "iSCSI 初始器名稱(_I)："
 
+#: src/components/storage/scenarios/use-free-space/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:25
 #: src/components/storage/scenarios/use-configured-storage/index.js:39
-#: src/components/storage/scenarios/use-free-space/index.js:27
 msgid "Install"
 msgstr "安裝"
 
@@ -764,8 +765,8 @@ msgstr "安裝"
 msgid "Installation completed"
 msgstr "安裝已完成"
 
-#: src/components/error/Error.jsx:151
 #: src/components/installation/InstallationProgress.jsx:223
+#: src/components/error/Error.jsx:151
 msgid "Installation failed"
 msgstr "安裝失敗"
 
@@ -781,8 +782,8 @@ msgstr "系統安裝失敗"
 msgid "Installation of the system failed: $0"
 msgstr "系統安裝失敗：$0"
 
-#: src/components/review/ReviewConfiguration.jsx:268
 #: src/components/source/index.js:24 src/components/source/index.js:25
+#: src/components/review/ReviewConfiguration.jsx:268
 msgid "Installation source"
 msgstr "安裝來源"
 
@@ -871,9 +872,9 @@ msgstr "位置"
 msgid "Locked devices"
 msgstr "鎖定的裝置"
 
+#: src/components/login/LoginPage.jsx:118
 #: src/components/storage/installation-method/ISCSITarget.jsx:184
 #: src/components/storage/installation-method/ISCSITarget.jsx:306
-#: src/components/login/LoginPage.jsx:118
 msgid "Log in"
 msgstr "登入"
 
@@ -923,14 +924,14 @@ msgstr "父裝置與子裝置的重新格式化選擇不匹配。"
 msgid "Modern storage pooling"
 msgstr "修改儲存配置(_M)"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
 #: src/components/storage/StorageReview.jsx:250
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
 msgid "Mount point"
 msgstr "掛載點"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:611
 #: src/components/storage/scenarios/mount-point-mapping/index.js:23
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:611
 msgid "Mount point assignment"
 msgstr "掛載點分配"
 
@@ -972,8 +973,8 @@ msgstr "最少需要 $0"
 msgid "Network"
 msgstr "網路"
 
-#: src/components/network/CockpitNetworkConfiguration.jsx:46
 #: src/components/network/index.js:20
+#: src/components/network/CockpitNetworkConfiguration.jsx:46
 msgid "Network Configuration"
 msgstr "網路組態"
 
@@ -1087,9 +1088,9 @@ msgid "Partitions (advanced)"
 msgstr "分割區（進階）"
 
 #: src/components/users/Accounts.jsx:205 src/components/users/Accounts.jsx:407
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:93
 #: src/components/storage/installation-method/EncryptedDevices.jsx:161
 #: src/components/storage/installation-method/EncryptedDevices.jsx:169
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:93
 msgid "Passphrase"
 msgstr "密碼"
 
@@ -1207,10 +1208,10 @@ msgstr "真實主機名稱只能包含字母、數字、連字號（不可作為
 msgid "Real hostname must be 64 characters or less"
 msgstr "真實主機名稱長度必須為 64 個或更少個字元"
 
+#: src/components/installation/InstallationProgress.jsx:252
 #: src/components/error/Error.jsx:140
 #: src/components/AnacondaWizardFooter.jsx:84
 #: src/components/AnacondaWizardFooter.jsx:119
-#: src/components/installation/InstallationProgress.jsx:252
 msgid "Reboot"
 msgstr "重新開機"
 
@@ -1413,8 +1414,8 @@ msgid "SSL verification"
 msgstr ""
 
 #: src/components/localization/Keyboard.jsx:279
-#: src/components/review/Hostname.jsx:125
 #: src/components/datetime/CustomNTPModal.jsx:245
+#: src/components/review/Hostname.jsx:125
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
 msgid "Save"
 msgstr "儲存"
@@ -1533,8 +1534,8 @@ msgstr "顯示密碼"
 msgid "Simple and traditional layout"
 msgstr "變更分割區配置"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
 #: src/components/storage/StorageReview.jsx:247
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
 msgid "Size"
 msgstr "大小"
 
@@ -1552,8 +1553,8 @@ msgid ""
 "being installed onto your device."
 msgstr "軟體選擇：儲存空間設定完成。 該軟體正在安裝至您的裝置上。"
 
-#: src/components/review/ReviewConfiguration.jsx:274
 #: src/components/software/index.js:22 src/components/software/index.js:23
+#: src/components/review/ReviewConfiguration.jsx:274
 msgid "Software selection"
 msgstr "軟體選擇"
 
@@ -1591,9 +1592,9 @@ msgstr "開始探查(_S)"
 msgid "Storage"
 msgstr "儲存"
 
+#: src/components/installation/InstallationProgress.jsx:232
 #: src/components/storage/storage-configuration/index.js:20
 #: src/components/storage/storage-configuration/index.js:21
-#: src/components/installation/InstallationProgress.jsx:232
 msgid "Storage configuration"
 msgstr "儲存裝置組態"
 
@@ -1609,7 +1610,7 @@ msgstr "儲存編輯器"
 msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr "儲存空間設定依據「修改儲存空間」中的配置。"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:415
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
 #, fuzzy
 #| msgctxt "GUI|Storage|Error Dialog"
 #| msgid "_Modify Storage Layout"
@@ -1637,7 +1638,7 @@ msgstr "儲存空間外掛失敗"
 msgid "Storage requirements not met"
 msgstr "儲存空間需求不滿足"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:423
 msgid "Storage will be automatically configured using $0."
 msgstr ""
 
@@ -1649,8 +1650,8 @@ msgstr ""
 msgid "Strong"
 msgstr "強"
 
-#: src/components/review/ReviewConfiguration.jsx:261
 #: src/components/subscription/index.js:21
+#: src/components/review/ReviewConfiguration.jsx:261
 #, fuzzy
 #| msgid "Description"
 msgid "Subscription"
@@ -1781,8 +1782,8 @@ msgstr "這會需要一段時間"
 msgid "Time"
 msgstr "時間"
 
-#: src/components/review/ReviewConfiguration.jsx:253
 #: src/components/datetime/Timezone.jsx:139
+#: src/components/review/ReviewConfiguration.jsx:253
 msgid "Timezone"
 msgstr "時區"
 
@@ -1804,8 +1805,8 @@ msgid ""
 "$0."
 msgstr "要使用此選項，請調整大小或移除現有分割區以釋放至少 $0。"
 
-#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
+#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 msgid "Type"
 msgstr "類型"
 
@@ -1984,9 +1985,9 @@ msgstr "完成步驟"
 msgid "current step"
 msgstr "目前步驟"
 
+#: src/components/storage/StorageReview.jsx:168
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:401
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:415
-#: src/components/storage/StorageReview.jsx:168
 msgid "delete"
 msgstr "刪除"
 

@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 08:53+0000\n"
+"POT-Creation-Date: 2026-12-18 08:46+0000\n"
 "PO-Revision-Date: 2023-11-06 12:20+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Malayalam <https://translate.fedoraproject.org/projects/"
@@ -38,8 +38,8 @@ msgstr ""
 msgid "$0 ($1)"
 msgstr ""
 
-#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
 #: src/components/storage/Common.jsx:58
+#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:74
 #, fuzzy
 #| msgid "Error"
 msgid "$0 error"
@@ -67,8 +67,8 @@ msgstr ""
 msgid "$0 is required, but only $1 is available."
 msgstr ""
 
-#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
 #: src/components/storage/Common.jsx:74
+#: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:90
 msgid "$0 warning"
 msgid_plural "$0 warnings"
 msgstr[0] ""
@@ -125,8 +125,8 @@ msgstr ""
 msgid "Account"
 msgstr ""
 
-#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
 #: src/components/storage/StorageReview.jsx:248
+#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
 #, fuzzy
 #| msgid "Action"
 msgid "Actions"
@@ -192,7 +192,7 @@ msgstr ""
 msgid "Anaconda"
 msgstr ""
 
-#: src/login.html:8 src/index.html:20
+#: src/index.html:20 src/login.html:8
 #, fuzzy
 msgid "Anaconda Web UI"
 msgstr "ഇന്‍സ്റ്റലേഷന്‍"
@@ -292,16 +292,17 @@ msgstr "അനുമതികള്‍ ലഭ്യമല്ല (കണ്ടു
 msgid "CHAP discovery authentication"
 msgstr "ആധികാരികത ഉറപ്പാക്കല്‍"
 
+#: src/components/error/Error.jsx:163
 #: src/components/localization/Keyboard.jsx:282
-#: src/components/error/Error.jsx:163 src/components/review/Hostname.jsx:127
 #: src/components/datetime/CustomNTPModal.jsx:252
+#: src/components/review/Hostname.jsx:127
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
 #: src/components/storage/installation-method/ISCSITarget.jsx:208
 #: src/components/storage/installation-method/ISCSITarget.jsx:314
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
-#: src/components/storage/installation-method/FCOETarget.jsx:195
 #: src/components/storage/installation-method/InstallationDestination.jsx:371
+#: src/components/storage/installation-method/FCOETarget.jsx:195
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:72
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
 msgid "Cancel"
 msgstr ""
 
@@ -315,7 +316,7 @@ msgid "Cannot create this layout on the selected disks"
 msgstr "തെരഞ്ഞെടുത്ത ഡിസ്കുകളില്‍ ആവശ്യത്തിനുള്ള സ്ഥലം ലഭ്യമല്ല."
 
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:427
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:432
 msgid "Change"
 msgstr ""
 
@@ -339,7 +340,7 @@ msgstr "വിവരണം"
 msgid "Change system keyboard layout"
 msgstr ""
 
-#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:127
+#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:132
 msgid ""
 "Changes made here will immediately affect the system. There is no 'undo'."
 msgstr ""
@@ -350,9 +351,9 @@ msgstr ""
 msgid "Checking installation configuration..."
 msgstr "സംഭരണ ക്രമീകരണം പരിശോധിയ്ക്കുന്നു.."
 
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:481
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:487
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:39
 #, fuzzy
 msgid "Checking storage configuration"
 msgstr "സംഭരണ ക്രമീകരണം പരിശോധിയ്ക്കുന്നു.."
@@ -365,13 +366,13 @@ msgstr ""
 msgid "Click 'Next' again to proceed despite these warnings."
 msgstr ""
 
-#: src/components/storage/installation-method/InstallationDestination.jsx:376
 #: src/components/storage/installation-method/EncryptedDevices.jsx:193
+#: src/components/storage/installation-method/InstallationDestination.jsx:376
 #: src/components/network/CockpitNetworkConfiguration.jsx:64
 msgid "Close"
 msgstr "അടയ്ക്കുക"
 
-#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:131
+#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:137
 #, fuzzy
 msgid "Close storage editor"
 msgstr "ഇന്‍സ്റ്റലേഷന്‍"
@@ -426,7 +427,7 @@ msgstr "സംഭരണത്തിനായി തെരയുന്നു..."
 msgid "Configure specialized & network disks"
 msgstr "പ്രത്യേക നെറ്റ്‌വര്‍ക്ക് ഡിസ്കുകള്‍"
 
-#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:117
+#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:122
 #, fuzzy
 msgid "Configure storage"
 msgstr "സംഭരണത്തിനായി തെരയുന്നു..."
@@ -458,8 +459,8 @@ msgstr "കാലിയായ രഹസ്യവാക്ക്"
 msgid "Continue"
 msgstr "മുന്നോട്ട് പോവുക"
 
-#: src/components/AnacondaWizardFooter.jsx:126
 #: src/components/installation/InstallationNonCriticalErrorDialog.jsx:43
+#: src/components/AnacondaWizardFooter.jsx:126
 #, fuzzy
 msgid "Continue installation"
 msgstr "ഇന്‍സ്റ്റലേഷന്‍"
@@ -512,8 +513,8 @@ msgstr ""
 msgid "Date"
 msgstr ""
 
-#: src/components/datetime/DateAndTime.jsx:151
 #: src/components/datetime/index.js:21
+#: src/components/datetime/DateAndTime.jsx:151
 msgid "Date and time"
 msgstr ""
 
@@ -551,8 +552,8 @@ msgstr "ഡിവൈസ് വിവരണം"
 msgid "Detected valid storage layout:"
 msgstr ""
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
 #: src/components/storage/StorageReview.jsx:246
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
 msgid "Device"
 msgstr ""
 
@@ -790,9 +791,9 @@ msgstr ""
 msgid "Initiator name"
 msgstr ""
 
+#: src/components/storage/scenarios/use-free-space/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:25
 #: src/components/storage/scenarios/use-configured-storage/index.js:39
-#: src/components/storage/scenarios/use-free-space/index.js:27
 msgid "Install"
 msgstr "ഇന്‍സ്റ്റോള്‍ ചെയ്യുക"
 
@@ -801,8 +802,8 @@ msgstr "ഇന്‍സ്റ്റോള്‍ ചെയ്യുക"
 msgid "Installation completed"
 msgstr "ഇന്‍സ്റ്റലേഷന്‍"
 
-#: src/components/error/Error.jsx:151
 #: src/components/installation/InstallationProgress.jsx:223
+#: src/components/error/Error.jsx:151
 #, fuzzy
 msgid "Installation failed"
 msgstr "ഇന്‍സ്റ്റലേഷന്‍"
@@ -822,8 +823,8 @@ msgstr "ഇന്‍സ്റ്റലേഷന്‍"
 msgid "Installation of the system failed: $0"
 msgstr "ഇന്‍സ്റ്റലേഷന്‍"
 
-#: src/components/review/ReviewConfiguration.jsx:268
 #: src/components/source/index.js:24 src/components/source/index.js:25
+#: src/components/review/ReviewConfiguration.jsx:268
 msgid "Installation source"
 msgstr "ഇന്‍സ്റ്റലേഷന്‍ ശ്രോതസ്സ്"
 
@@ -919,9 +920,9 @@ msgstr "പ്രവര്‍ത്തി"
 msgid "Locked devices"
 msgstr "%s ഡിവൈസ് ക്രമീകരിയ്ക്കുക"
 
+#: src/components/login/LoginPage.jsx:118
 #: src/components/storage/installation-method/ISCSITarget.jsx:184
 #: src/components/storage/installation-method/ISCSITarget.jsx:306
-#: src/components/login/LoginPage.jsx:118
 msgid "Log in"
 msgstr ""
 
@@ -968,14 +969,14 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "സംഭരണത്തിനായി തെരയുന്നു..."
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
 #: src/components/storage/StorageReview.jsx:250
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
 msgid "Mount point"
 msgstr ""
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:611
 #: src/components/storage/scenarios/mount-point-mapping/index.js:23
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:611
 msgid "Mount point assignment"
 msgstr ""
 
@@ -1020,8 +1021,8 @@ msgstr ""
 msgid "Network"
 msgstr "നെറ്റ്‌വര്‍ക്ക്"
 
-#: src/components/network/CockpitNetworkConfiguration.jsx:46
 #: src/components/network/index.js:20
+#: src/components/network/CockpitNetworkConfiguration.jsx:46
 #, fuzzy
 msgid "Network Configuration"
 msgstr "സംഭരണ ക്രമീകരണം സൂക്ഷിയ്ക്കുന്നു..."
@@ -1149,9 +1150,9 @@ msgid "Partitions (advanced)"
 msgstr ""
 
 #: src/components/users/Accounts.jsx:205 src/components/users/Accounts.jsx:407
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:93
 #: src/components/storage/installation-method/EncryptedDevices.jsx:161
 #: src/components/storage/installation-method/EncryptedDevices.jsx:169
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:93
 msgid "Passphrase"
 msgstr ""
 
@@ -1276,10 +1277,10 @@ msgstr ""
 msgid "Real hostname must be 64 characters or less"
 msgstr ""
 
+#: src/components/installation/InstallationProgress.jsx:252
 #: src/components/error/Error.jsx:140
 #: src/components/AnacondaWizardFooter.jsx:84
 #: src/components/AnacondaWizardFooter.jsx:119
-#: src/components/installation/InstallationProgress.jsx:252
 msgid "Reboot"
 msgstr ""
 
@@ -1500,8 +1501,8 @@ msgid "SSL verification"
 msgstr ""
 
 #: src/components/localization/Keyboard.jsx:279
-#: src/components/review/Hostname.jsx:125
 #: src/components/datetime/CustomNTPModal.jsx:245
+#: src/components/review/Hostname.jsx:125
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
 msgid "Save"
 msgstr ""
@@ -1637,8 +1638,8 @@ msgstr "കാലിയായ രഹസ്യവാക്ക്"
 msgid "Simple and traditional layout"
 msgstr "വിവരണം"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
 #: src/components/storage/StorageReview.jsx:247
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
 msgid "Size"
 msgstr ""
 
@@ -1657,8 +1658,8 @@ msgid ""
 "being installed onto your device."
 msgstr ""
 
-#: src/components/review/ReviewConfiguration.jsx:274
 #: src/components/software/index.js:22 src/components/software/index.js:23
+#: src/components/review/ReviewConfiguration.jsx:274
 msgid "Software selection"
 msgstr "സോഫ്റ്റ്‌വെയര്‍ തെരഞ്ഞെടുക്കല്‍"
 
@@ -1695,9 +1696,9 @@ msgstr "VNC ആരംഭിക്കുക"
 msgid "Storage"
 msgstr ""
 
+#: src/components/installation/InstallationProgress.jsx:232
 #: src/components/storage/storage-configuration/index.js:20
 #: src/components/storage/storage-configuration/index.js:21
-#: src/components/installation/InstallationProgress.jsx:232
 #, fuzzy
 msgid "Storage configuration"
 msgstr "സംഭരണ ക്രമീകരണം സൂക്ഷിയ്ക്കുന്നു..."
@@ -1717,7 +1718,7 @@ msgstr "ഇന്‍സ്റ്റലേഷന്‍"
 msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr "ഡിസ്കില്‍ നിന്നും സംഭരണ ക്രമീകരണം വീണ്ടും ലഭ്യമാക്കുക."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:415
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
 #, fuzzy
 msgid "Storage layout"
 msgstr "ഇന്‍സ്റ്റലേഷന്‍"
@@ -1742,7 +1743,7 @@ msgstr "ഇന്‍സ്റ്റലേഷന്‍"
 msgid "Storage requirements not met"
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:423
 msgid "Storage will be automatically configured using $0."
 msgstr ""
 
@@ -1754,8 +1755,8 @@ msgstr ""
 msgid "Strong"
 msgstr "ശക്തം"
 
-#: src/components/review/ReviewConfiguration.jsx:261
 #: src/components/subscription/index.js:21
+#: src/components/review/ReviewConfiguration.jsx:261
 #, fuzzy
 #| msgid "Description"
 msgid "Subscription"
@@ -1892,8 +1893,8 @@ msgstr "ഡിസ്കുകള്‍ പരിശോധിയ്ക്കു�
 msgid "Time"
 msgstr ""
 
-#: src/components/review/ReviewConfiguration.jsx:253
 #: src/components/datetime/Timezone.jsx:139
+#: src/components/review/ReviewConfiguration.jsx:253
 #, fuzzy
 #| msgid "%s timezone"
 msgid "Timezone"
@@ -1920,8 +1921,8 @@ msgid ""
 "$0."
 msgstr ""
 
-#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
+#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 msgid "Type"
 msgstr "ടൈപ്പ്"
 
@@ -2095,9 +2096,9 @@ msgstr "പൂര്‍ത്തിയാക്കി!"
 msgid "current step"
 msgstr ""
 
+#: src/components/storage/StorageReview.jsx:168
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:401
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:415
-#: src/components/storage/StorageReview.jsx:168
 #, fuzzy
 #| msgid "Delete"
 msgid "delete"
