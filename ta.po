@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 08:46+0000\n"
+"POT-Creation-Date: 2026-12-19 08:35+0000\n"
 "PO-Revision-Date: 2023-11-06 12:22+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Tamil <https://translate.fedoraproject.org/projects/anaconda-"
@@ -78,7 +78,7 @@ msgid_plural "$0 warnings"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/components/storage/StorageReview.jsx:290
+#: src/components/storage/StorageReview.jsx:400
 #, fuzzy
 #| msgid "No user will be created"
 msgid "$0 will be deleted"
@@ -130,7 +130,7 @@ msgstr ""
 msgid "Account"
 msgstr "லேயவுட்டைச் சேர்"
 
-#: src/components/storage/StorageReview.jsx:248
+#: src/components/storage/StorageReview.jsx:362
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
 #, fuzzy
 #| msgid "Action"
@@ -312,7 +312,7 @@ msgstr "கண்டுபிடிப்பு அங்கீகார வக�
 #: src/components/localization/Keyboard.jsx:282
 #: src/components/datetime/CustomNTPModal.jsx:252
 #: src/components/review/Hostname.jsx:127
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:363
 #: src/components/storage/installation-method/ISCSITarget.jsx:208
 #: src/components/storage/installation-method/ISCSITarget.jsx:314
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
@@ -323,17 +323,17 @@ msgstr "கண்டுபிடிப்பு அங்கீகார வக�
 msgid "Cancel"
 msgstr "ரத்து (_C)"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:359
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:340
 msgid "Cannot apply this storage layout"
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:199
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:202
 #, fuzzy
 msgid "Cannot create this layout on the selected disks"
 msgstr "தேர்ந்தெடுத்த வட்டுகளில் போதிய காலி இடம் இல்லை."
 
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:432
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:413
 #, fuzzy
 #| msgctxt "GUI|Advanced User"
 #| msgid "_Save Changes"
@@ -548,7 +548,7 @@ msgstr "தேதி & நேரம் அமை"
 msgid "Delete partition"
 msgstr "வழக்கமான பிரிவாக்கம்"
 
-#: src/components/storage/StorageReview.jsx:348
+#: src/components/storage/StorageReview.jsx:458
 msgid "Deletion of certain partitions may prevent $0 from booting: $1"
 msgstr ""
 
@@ -577,7 +577,8 @@ msgstr "சாதன விளக்கம்"
 msgid "Detected valid storage layout:"
 msgstr ""
 
-#: src/components/storage/StorageReview.jsx:246
+#: src/components/storage/StorageReview.jsx:131
+#: src/components/storage/StorageReview.jsx:360
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
 msgid "Device"
 msgstr "சாதனம்"
@@ -613,7 +614,7 @@ msgstr ""
 msgid "Encrypt my data"
 msgstr "குறிமுறையாக்கு"
 
-#: src/components/storage/StorageReview.jsx:249
+#: src/components/storage/StorageReview.jsx:363
 #, fuzzy
 #| msgid "Encrypt"
 msgid "Encrypted"
@@ -685,7 +686,7 @@ msgstr "சேமிப்பக அமைவாக்கத்தை சேம�
 msgid "Fedora linux requires at least $0 of disk space."
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:320
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:301
 #, fuzzy
 #| msgctxt "GUI|Custom Partitioning|Configure"
 #| msgid "File S_ystem:"
@@ -727,7 +728,7 @@ msgstr "முழுப் பெயர் (_F)"
 msgid "Full name cannot contain colon characters"
 msgstr "முழுப் பெயரில் முக்காற்புள்ளி எழுத்துகள் இருக்கக்கூடாது"
 
-#: src/components/storage/StorageReview.jsx:251
+#: src/components/storage/StorageReview.jsx:365
 msgid "Helper text"
 msgstr ""
 
@@ -978,7 +979,7 @@ msgstr ""
 msgid "May contain letters, numbers, and dashes."
 msgstr ""
 
-#: src/components/storage/StorageReview.jsx:86
+#: src/components/storage/StorageReview.jsx:173
 #, fuzzy
 msgid "May need more free space"
 msgstr "மென்பொருளை நிறுவுகிறது"
@@ -1008,8 +1009,8 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "சேமிப்பக லேயவுட்டை மாற்றியமை (_M)"
 
-#: src/components/storage/StorageReview.jsx:250
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
+#: src/components/storage/StorageReview.jsx:134
+#: src/components/storage/StorageReview.jsx:364
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
 msgid "Mount point"
 msgstr "மவுன்ட் புள்ளி"
@@ -1055,7 +1056,7 @@ msgstr "DNS"
 msgid "Name"
 msgstr "பெயர்"
 
-#: src/components/storage/StorageReview.jsx:84
+#: src/components/storage/StorageReview.jsx:171
 msgid "Needs at least $0"
 msgstr ""
 
@@ -1184,7 +1185,7 @@ msgstr "விருப்பங்கள் (_O)"
 msgid "Other keyboards"
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:312
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:293
 #, fuzzy
 #| msgid "Partition Scheme Options"
 msgid "Partitioning scheme"
@@ -1268,7 +1269,7 @@ msgstr ""
 msgid "Prefer to report manually? $0"
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:350
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:331
 #, fuzzy
 #| msgctxt "GUI|Keyboard Layout"
 #| msgid "_Preview layout"
@@ -1483,7 +1484,7 @@ msgstr "சாதனம் %s ஐ அமைவாக்கம் செய்ய
 msgid "Rescanning of the disks failed."
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:344
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:325
 msgid "Reset to defaults"
 msgstr ""
 
@@ -1497,7 +1498,7 @@ msgstr ""
 msgid "Resize partition"
 msgstr "வழக்கமான பிரிவாக்கம்"
 
-#: src/components/storage/StorageReview.jsx:354
+#: src/components/storage/StorageReview.jsx:464
 msgid "Resizing the following partitions from $0: $1"
 msgstr ""
 
@@ -1561,7 +1562,7 @@ msgstr ""
 #: src/components/localization/Keyboard.jsx:279
 #: src/components/datetime/CustomNTPModal.jsx:245
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:355
 #, fuzzy
 #| msgctxt "GUI|Custom Partitioning|Container Dialog"
 #| msgid "_Save"
@@ -1716,8 +1717,8 @@ msgstr "ரூட் கடவுச்சொல்"
 msgid "Simple and traditional layout"
 msgstr "விளக்கம்"
 
-#: src/components/storage/StorageReview.jsx:247
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
+#: src/components/storage/StorageReview.jsx:132
+#: src/components/storage/StorageReview.jsx:361
 msgid "Size"
 msgstr ""
 
@@ -1800,7 +1801,7 @@ msgstr "நிறுவல்"
 msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr "வட்டிலிருந்து சேமிப்பக அமைவாக்கத்தை மீளேற்று."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:400
 #, fuzzy
 #| msgctxt "GUI|Storage|Error Dialog"
 #| msgid "_Modify Storage Layout"
@@ -1813,7 +1814,7 @@ msgid ""
 "layout can be reviewed in the summary step."
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:220
+#: src/components/storage/StorageReview.jsx:128
 #, fuzzy
 #| msgid "Node login failed."
 msgid "Storage layout preview"
@@ -1829,7 +1830,7 @@ msgstr "கனு புகுபதிவு தோல்வியடைந்�
 msgid "Storage requirements not met"
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:423
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:404
 msgid "Storage will be automatically configured using $0."
 msgstr ""
 
@@ -2010,7 +2011,7 @@ msgid ""
 "$0."
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
+#: src/components/storage/StorageReview.jsx:133
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 msgid "Type"
 msgstr "வகை"
@@ -2201,7 +2202,7 @@ msgstr "முடிந்தது!"
 msgid "current step"
 msgstr ""
 
-#: src/components/storage/StorageReview.jsx:168
+#: src/components/storage/StorageReview.jsx:264
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:401
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:415
 #, fuzzy
@@ -2213,13 +2214,13 @@ msgstr "நீக்கு"
 msgid "edit"
 msgstr ""
 
-#: src/components/storage/StorageReview.jsx:135
+#: src/components/storage/StorageReview.jsx:223
 #, fuzzy
 #| msgid "Encrypt"
 msgid "encrypt"
 msgstr "குறிமுறையாக்கு"
 
-#: src/components/storage/StorageReview.jsx:135
+#: src/components/storage/StorageReview.jsx:223
 #, fuzzy
 #| msgid "Encrypt"
 msgid "encrypted"
@@ -2231,7 +2232,7 @@ msgstr "குறிமுறையாக்கு"
 msgid "extended partition"
 msgstr "வழக்கமான பிரிவாக்கம்"
 
-#: src/components/storage/StorageReview.jsx:104
+#: src/components/storage/StorageReview.jsx:192
 msgid "format as $0"
 msgstr ""
 
@@ -2245,7 +2246,7 @@ msgstr ""
 msgid "incomplete"
 msgstr "முடிந்தது!"
 
-#: src/components/storage/StorageReview.jsx:108
+#: src/components/storage/StorageReview.jsx:196
 #, fuzzy
 msgid "mount"
 msgstr "லேயவுட்டைச் சேர்"
@@ -2258,7 +2259,7 @@ msgstr ""
 msgid "report the issue manually"
 msgstr ""
 
-#: src/components/storage/StorageReview.jsx:173
+#: src/components/storage/StorageReview.jsx:269
 msgid "resized from $0"
 msgstr ""
 

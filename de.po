@@ -69,7 +69,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 08:46+0000\n"
+"POT-Creation-Date: 2026-12-19 08:35+0000\n"
 "PO-Revision-Date: 2026-12-18 08:47+0000\n"
 "Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
 "memory@weblate.org>\n"
@@ -128,7 +128,7 @@ msgid_plural "$0 warnings"
 msgstr[0] "$0 Warnung"
 msgstr[1] "$0 Warnungen"
 
-#: src/components/storage/StorageReview.jsx:290
+#: src/components/storage/StorageReview.jsx:400
 msgid "$0 will be deleted"
 msgstr "$0 wird gelöscht"
 
@@ -183,7 +183,7 @@ msgstr "Über"
 msgid "Account"
 msgstr "Konto"
 
-#: src/components/storage/StorageReview.jsx:248
+#: src/components/storage/StorageReview.jsx:362
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
 msgid "Actions"
 msgstr "Aktionen"
@@ -346,7 +346,7 @@ msgstr "CHAP-Erkennungsauthentifizierung"
 #: src/components/localization/Keyboard.jsx:282
 #: src/components/datetime/CustomNTPModal.jsx:252
 #: src/components/review/Hostname.jsx:127
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:363
 #: src/components/storage/installation-method/ISCSITarget.jsx:208
 #: src/components/storage/installation-method/ISCSITarget.jsx:314
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
@@ -356,20 +356,20 @@ msgstr "CHAP-Erkennungsauthentifizierung"
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:359
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:340
 #, fuzzy
 #| msgid "Detected valid storage layout:"
 msgid "Cannot apply this storage layout"
 msgstr "Valide Speicher-Anordnung erkannt:"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:199
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:202
 #, fuzzy
 #| msgid "Not enough free space on the selected disks."
 msgid "Cannot create this layout on the selected disks"
 msgstr "Nicht genügend freier Speicherplatz auf dem gewählten Datenträger."
 
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:432
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:413
 msgid "Change"
 msgstr "Ändern"
 
@@ -558,7 +558,7 @@ msgstr "Datum und Zeit"
 msgid "Delete partition"
 msgstr "Partition löschen"
 
-#: src/components/storage/StorageReview.jsx:348
+#: src/components/storage/StorageReview.jsx:458
 msgid "Deletion of certain partitions may prevent $0 from booting: $1"
 msgstr ""
 "Das entfernen bestimmter Partitionen könnte $0 davon abhalten zu starten: $1"
@@ -583,7 +583,8 @@ msgstr "Ausführliche Beschreibung des Problems"
 msgid "Detected valid storage layout:"
 msgstr "Valide Speicher-Anordnung erkannt:"
 
-#: src/components/storage/StorageReview.jsx:246
+#: src/components/storage/StorageReview.jsx:131
+#: src/components/storage/StorageReview.jsx:360
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
 msgid "Device"
 msgstr "Gerät"
@@ -614,7 +615,7 @@ msgstr "Root-Benutzerkonto aktivieren"
 msgid "Encrypt my data"
 msgstr "Meine Daten verschlüsseln"
 
-#: src/components/storage/StorageReview.jsx:249
+#: src/components/storage/StorageReview.jsx:363
 msgid "Encrypted"
 msgstr "Verschlüsselt"
 
@@ -678,7 +679,7 @@ msgstr "Layouts konnten nicht gespeichert werden"
 msgid "Fedora linux requires at least $0 of disk space."
 msgstr "Fedora Linux benötigt mindestens $0 an Festplattenspeicher."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:320
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:301
 #, fuzzy
 #| msgctxt "GUI|Custom Partitioning|Configure"
 #| msgid "File S_ystem:"
@@ -718,7 +719,7 @@ msgstr "Vollständiger Name"
 msgid "Full name cannot contain colon characters"
 msgstr "Der vollständige Name darf keine Doppelpunkte enthalten"
 
-#: src/components/storage/StorageReview.jsx:251
+#: src/components/storage/StorageReview.jsx:365
 msgid "Helper text"
 msgstr "Hilfetext"
 
@@ -972,7 +973,7 @@ msgstr "Aktuell machen"
 msgid "May contain letters, numbers, and dashes."
 msgstr "Kann Buchstaben, Zahlen und Bindestriche enthalten."
 
-#: src/components/storage/StorageReview.jsx:86
+#: src/components/storage/StorageReview.jsx:173
 msgid "May need more free space"
 msgstr "Möglicherweise wird mehr freier Speicherplatz benötigt"
 
@@ -1003,8 +1004,8 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "Speicher_belegung ändern"
 
-#: src/components/storage/StorageReview.jsx:250
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
+#: src/components/storage/StorageReview.jsx:134
+#: src/components/storage/StorageReview.jsx:364
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
 msgid "Mount point"
 msgstr "Einhängepunkt"
@@ -1044,7 +1045,7 @@ msgstr "NTS"
 msgid "Name"
 msgstr "Name"
 
-#: src/components/storage/StorageReview.jsx:84
+#: src/components/storage/StorageReview.jsx:171
 msgid "Needs at least $0"
 msgstr "Benötigt mindestens $0"
 
@@ -1163,7 +1164,7 @@ msgstr "Optionen"
 msgid "Other keyboards"
 msgstr "Andere Tastaturen"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:312
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:293
 #, fuzzy
 #| msgid "Partitioning Options"
 msgid "Partitioning scheme"
@@ -1242,7 +1243,7 @@ msgstr "Vorabversion"
 msgid "Prefer to report manually? $0"
 msgstr "Sie möchten lieber manuell berichten? $0"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:350
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:331
 #, fuzzy
 #| msgctxt "GUI|Keyboard Layout"
 #| msgid "_Preview layout"
@@ -1453,7 +1454,7 @@ msgstr "Geräte erneut einlesen"
 msgid "Rescanning of the disks failed."
 msgstr "Erneutes Scannen der Datenträger ist fehlgeschlagen."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:344
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:325
 msgid "Reset to defaults"
 msgstr ""
 
@@ -1465,7 +1466,7 @@ msgstr "Größe ändern"
 msgid "Resize partition"
 msgstr "Partition vergrößern"
 
-#: src/components/storage/StorageReview.jsx:354
+#: src/components/storage/StorageReview.jsx:464
 msgid "Resizing the following partitions from $0: $1"
 msgstr "Größe der folgenden Partitionen von $0 ändern: $1"
 
@@ -1521,7 +1522,7 @@ msgstr ""
 #: src/components/localization/Keyboard.jsx:279
 #: src/components/datetime/CustomNTPModal.jsx:245
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:355
 msgid "Save"
 msgstr "Speichern"
 
@@ -1641,8 +1642,8 @@ msgstr "Passwort anzeigen"
 msgid "Simple and traditional layout"
 msgstr "Partitionslayout ändern"
 
-#: src/components/storage/StorageReview.jsx:247
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
+#: src/components/storage/StorageReview.jsx:132
+#: src/components/storage/StorageReview.jsx:361
 msgid "Size"
 msgstr "Größe"
 
@@ -1723,7 +1724,7 @@ msgstr ""
 "Speicherkonfiguration basiert auf der Konfiguration aus 'Speicher "
 "bearbeiten'."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:400
 #, fuzzy
 #| msgctxt "GUI|Storage|Error Dialog"
 #| msgid "_Modify Storage Layout"
@@ -1738,7 +1739,7 @@ msgstr ""
 "Das Speicherlayout wird durch die Kickstart-Datei definiert. Das geplante "
 "Partitionierungslayout kann im Zusammenfassungsschritt eingesehen werden."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:220
+#: src/components/storage/StorageReview.jsx:128
 #, fuzzy
 #| msgid "Storage plugin failed"
 msgid "Storage layout preview"
@@ -1752,7 +1753,7 @@ msgstr "Speicher-Plugin fehlgeschlagen"
 msgid "Storage requirements not met"
 msgstr "Speicheranforderungen nicht erfüllt"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:423
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:404
 msgid "Storage will be automatically configured using $0."
 msgstr ""
 
@@ -1938,7 +1939,7 @@ msgstr ""
 "Um diese Option zu benutzen, entfernen Sie bestehende Partitionen oder "
 "ändern ihre Größe, um mindestens $0 freizugeben."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
+#: src/components/storage/StorageReview.jsx:133
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 msgid "Type"
 msgstr "Typ"
@@ -2132,7 +2133,7 @@ msgstr "Fertiger Schritt"
 msgid "current step"
 msgstr "Aktueller Schritt"
 
-#: src/components/storage/StorageReview.jsx:168
+#: src/components/storage/StorageReview.jsx:264
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:401
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:415
 msgid "delete"
@@ -2142,11 +2143,11 @@ msgstr "löschen"
 msgid "edit"
 msgstr "editieren"
 
-#: src/components/storage/StorageReview.jsx:135
+#: src/components/storage/StorageReview.jsx:223
 msgid "encrypt"
 msgstr "verschlüsseln"
 
-#: src/components/storage/StorageReview.jsx:135
+#: src/components/storage/StorageReview.jsx:223
 msgid "encrypted"
 msgstr "verschlüsselt"
 
@@ -2154,7 +2155,7 @@ msgstr "verschlüsselt"
 msgid "extended partition"
 msgstr "erweiterte Partition"
 
-#: src/components/storage/StorageReview.jsx:104
+#: src/components/storage/StorageReview.jsx:192
 msgid "format as $0"
 msgstr "formatieren als $0"
 
@@ -2167,7 +2168,7 @@ msgstr "hier"
 msgid "incomplete"
 msgstr "unvollständig"
 
-#: src/components/storage/StorageReview.jsx:108
+#: src/components/storage/StorageReview.jsx:196
 msgid "mount"
 msgstr "einhängen"
 
@@ -2179,7 +2180,7 @@ msgstr "anstehender Schritt"
 msgid "report the issue manually"
 msgstr "Melden Sie das Problem manuell"
 
-#: src/components/storage/StorageReview.jsx:173
+#: src/components/storage/StorageReview.jsx:269
 msgid "resized from $0"
 msgstr "Größe geändert von $0"
 

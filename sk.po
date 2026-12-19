@@ -25,7 +25,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 08:46+0000\n"
+"POT-Creation-Date: 2026-12-19 08:35+0000\n"
 "PO-Revision-Date: 2026-09-30 18:10+0000\n"
 "Last-Translator: Ondrej Sulek <feonsu@gmail.com>\n"
 "Language-Team: Slovak <https://translate.fedoraproject.org/projects/anaconda-"
@@ -84,7 +84,7 @@ msgstr[0] "$0 upozornenie"
 msgstr[1] "$0 upozornenia"
 msgstr[2] "$0 upozornení"
 
-#: src/components/storage/StorageReview.jsx:290
+#: src/components/storage/StorageReview.jsx:400
 msgid "$0 will be deleted"
 msgstr "$0 bude odstránené"
 
@@ -137,7 +137,7 @@ msgstr "O aplikácii"
 msgid "Account"
 msgstr "Účet"
 
-#: src/components/storage/StorageReview.jsx:248
+#: src/components/storage/StorageReview.jsx:362
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
 msgid "Actions"
 msgstr "Akcie"
@@ -311,7 +311,7 @@ msgstr "_Typ overenia totožnosti prieskumu:"
 #: src/components/localization/Keyboard.jsx:282
 #: src/components/datetime/CustomNTPModal.jsx:252
 #: src/components/review/Hostname.jsx:127
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:363
 #: src/components/storage/installation-method/ISCSITarget.jsx:208
 #: src/components/storage/installation-method/ISCSITarget.jsx:314
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
@@ -321,20 +321,20 @@ msgstr "_Typ overenia totožnosti prieskumu:"
 msgid "Cancel"
 msgstr "Zrušiť"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:359
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:340
 #, fuzzy
 #| msgid "Detected valid storage layout:"
 msgid "Cannot apply this storage layout"
 msgstr "Zistené platné rozloženie úložiska:"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:199
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:202
 #, fuzzy
 #| msgid "Not enough free space on the selected disks."
 msgid "Cannot create this layout on the selected disks"
 msgstr "Nedostatok voľného miesta na vybraných diskoch."
 
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:432
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:413
 msgid "Change"
 msgstr "Zmeniť"
 
@@ -520,7 +520,7 @@ msgstr "Dátum a čas"
 msgid "Delete partition"
 msgstr "Odstrániť oddiel"
 
-#: src/components/storage/StorageReview.jsx:348
+#: src/components/storage/StorageReview.jsx:458
 msgid "Deletion of certain partitions may prevent $0 from booting: $1"
 msgstr "Odstránenie určitých oddielov môže $0 zabrániť spusteniu: $1"
 
@@ -544,7 +544,8 @@ msgstr "Podrobný popis problému"
 msgid "Detected valid storage layout:"
 msgstr "Zistené platné rozloženie úložiska:"
 
-#: src/components/storage/StorageReview.jsx:246
+#: src/components/storage/StorageReview.jsx:131
+#: src/components/storage/StorageReview.jsx:360
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
 msgid "Device"
 msgstr "Zariadenie"
@@ -576,7 +577,7 @@ msgstr "Povoliť účet root"
 msgid "Encrypt my data"
 msgstr "Zašifrovať moje údaje"
 
-#: src/components/storage/StorageReview.jsx:249
+#: src/components/storage/StorageReview.jsx:363
 msgid "Encrypted"
 msgstr "Šifrované"
 
@@ -639,7 +640,7 @@ msgstr "Nepodarilo sa uložiť rozloženia"
 msgid "Fedora linux requires at least $0 of disk space."
 msgstr "Fedora linux vyžaduje aspoň $0 miesta na disku"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:320
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:301
 #, fuzzy
 #| msgctxt "GUI|Custom Partitioning|Configure"
 #| msgid "File S_ystem:"
@@ -678,7 +679,7 @@ msgstr "Celé meno"
 msgid "Full name cannot contain colon characters"
 msgstr "Celé meno nemôže obsahovať znak dvojbodky"
 
-#: src/components/storage/StorageReview.jsx:251
+#: src/components/storage/StorageReview.jsx:365
 msgid "Helper text"
 msgstr "Pomocný text"
 
@@ -925,7 +926,7 @@ msgstr "Nastaviť ako aktuálne"
 msgid "May contain letters, numbers, and dashes."
 msgstr "Môže obsahovať písmená, číslice a pomlčky."
 
-#: src/components/storage/StorageReview.jsx:86
+#: src/components/storage/StorageReview.jsx:173
 msgid "May need more free space"
 msgstr "Môže byť potrebné viac voľného miesta"
 
@@ -955,8 +956,8 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "_Upraviť rozloženie úložiska"
 
-#: src/components/storage/StorageReview.jsx:250
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
+#: src/components/storage/StorageReview.jsx:134
+#: src/components/storage/StorageReview.jsx:364
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
 msgid "Mount point"
 msgstr "Bod pripojenia"
@@ -996,7 +997,7 @@ msgstr "NTS"
 msgid "Name"
 msgstr "Názov"
 
-#: src/components/storage/StorageReview.jsx:84
+#: src/components/storage/StorageReview.jsx:171
 msgid "Needs at least $0"
 msgstr "Potrebuje minimálne $0"
 
@@ -1114,7 +1115,7 @@ msgstr "Voľby"
 msgid "Other keyboards"
 msgstr "Ďalšie klávesnice"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:312
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:293
 #, fuzzy
 #| msgid "Partitioning Options"
 msgid "Partitioning scheme"
@@ -1193,7 +1194,7 @@ msgstr "Predčasné vydanie"
 msgid "Prefer to report manually? $0"
 msgstr "Preferujete manuálne nahlásenie? $0"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:350
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:331
 #, fuzzy
 #| msgctxt "GUI|Keyboard Layout"
 #| msgid "_Preview layout"
@@ -1399,7 +1400,7 @@ msgstr "Znovu preskúmať zariadenia"
 msgid "Rescanning of the disks failed."
 msgstr "Opätovné preskúmanie diskov zlyhalo."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:344
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:325
 msgid "Reset to defaults"
 msgstr ""
 
@@ -1411,7 +1412,7 @@ msgstr "Zmeniť veľkosť"
 msgid "Resize partition"
 msgstr "Zmeniť veľkosť oddielu"
 
-#: src/components/storage/StorageReview.jsx:354
+#: src/components/storage/StorageReview.jsx:464
 msgid "Resizing the following partitions from $0: $1"
 msgstr "Zmena veľkosti nasledujúcich oddielov z $0: $1"
 
@@ -1467,7 +1468,7 @@ msgstr ""
 #: src/components/localization/Keyboard.jsx:279
 #: src/components/datetime/CustomNTPModal.jsx:245
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:355
 msgid "Save"
 msgstr "Uložiť"
 
@@ -1586,8 +1587,8 @@ msgstr "Zobraziť heslo"
 msgid "Simple and traditional layout"
 msgstr "Zmeniť rozloženie oddielov"
 
-#: src/components/storage/StorageReview.jsx:247
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
+#: src/components/storage/StorageReview.jsx:132
+#: src/components/storage/StorageReview.jsx:361
 msgid "Size"
 msgstr "Veľkosť"
 
@@ -1664,7 +1665,7 @@ msgstr "Editor úložiska"
 msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr "Úložisko je založené na konfigurácii z 'Upraviť úložisko'."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:400
 #, fuzzy
 #| msgctxt "GUI|Storage|Error Dialog"
 #| msgid "_Modify Storage Layout"
@@ -1679,7 +1680,7 @@ msgstr ""
 "Rozloženie úložiska je definované súborom kickstart. Plánované rozloženie "
 "oddielov si môžete prezrieť v kroku s prehľadom."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:220
+#: src/components/storage/StorageReview.jsx:128
 #, fuzzy
 #| msgid "Storage plugin failed"
 msgid "Storage layout preview"
@@ -1693,7 +1694,7 @@ msgstr "Zlyhal plugin úložiska"
 msgid "Storage requirements not met"
 msgstr "Požiadavky na úložisko neboli splnené"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:423
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:404
 msgid "Storage will be automatically configured using $0."
 msgstr ""
 
@@ -1876,7 +1877,7 @@ msgstr ""
 "Aby ste mohli použiť túto možnosť, zmeňte veľkosť alebo odstráňte existujúce "
 "oddiely, aby ste uvoľnili aspoň $0."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
+#: src/components/storage/StorageReview.jsx:133
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 msgid "Type"
 msgstr "Typ"
@@ -2067,7 +2068,7 @@ msgstr "dokončený krok"
 msgid "current step"
 msgstr "aktuálny krok"
 
-#: src/components/storage/StorageReview.jsx:168
+#: src/components/storage/StorageReview.jsx:264
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:401
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:415
 msgid "delete"
@@ -2077,11 +2078,11 @@ msgstr "odstrániť"
 msgid "edit"
 msgstr "upraviť"
 
-#: src/components/storage/StorageReview.jsx:135
+#: src/components/storage/StorageReview.jsx:223
 msgid "encrypt"
 msgstr "šifrovať"
 
-#: src/components/storage/StorageReview.jsx:135
+#: src/components/storage/StorageReview.jsx:223
 msgid "encrypted"
 msgstr "šifrované"
 
@@ -2089,7 +2090,7 @@ msgstr "šifrované"
 msgid "extended partition"
 msgstr "rozšírený oddiel"
 
-#: src/components/storage/StorageReview.jsx:104
+#: src/components/storage/StorageReview.jsx:192
 msgid "format as $0"
 msgstr "naformátovať ako $0"
 
@@ -2102,7 +2103,7 @@ msgstr "tu"
 msgid "incomplete"
 msgstr "nedokončené"
 
-#: src/components/storage/StorageReview.jsx:108
+#: src/components/storage/StorageReview.jsx:196
 msgid "mount"
 msgstr "pripojiť"
 
@@ -2114,7 +2115,7 @@ msgstr "čakajúci krok"
 msgid "report the issue manually"
 msgstr "nahlásiť problém manuálne"
 
-#: src/components/storage/StorageReview.jsx:173
+#: src/components/storage/StorageReview.jsx:269
 msgid "resized from $0"
 msgstr "zmenená veľkosť z $0"
 

@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 08:46+0000\n"
+"POT-Creation-Date: 2026-12-19 08:35+0000\n"
 "PO-Revision-Date: 2026-12-17 08:54+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://translate.fedoraproject.org/projects/"
@@ -68,7 +68,7 @@ msgid "$0 warning"
 msgid_plural "$0 warnings"
 msgstr[0] "$0 გაფრთხილება"
 
-#: src/components/storage/StorageReview.jsx:290
+#: src/components/storage/StorageReview.jsx:400
 msgid "$0 will be deleted"
 msgstr "$0 წაიშლება"
 
@@ -121,7 +121,7 @@ msgstr "შესახებ"
 msgid "Account"
 msgstr "ანგარიში"
 
-#: src/components/storage/StorageReview.jsx:248
+#: src/components/storage/StorageReview.jsx:362
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
 msgid "Actions"
 msgstr "ქმედებები"
@@ -279,7 +279,7 @@ msgstr "CHAP აღმოჩენის ავთენტიკაცია"
 #: src/components/localization/Keyboard.jsx:282
 #: src/components/datetime/CustomNTPModal.jsx:252
 #: src/components/review/Hostname.jsx:127
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:363
 #: src/components/storage/installation-method/ISCSITarget.jsx:208
 #: src/components/storage/installation-method/ISCSITarget.jsx:314
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
@@ -289,16 +289,16 @@ msgstr "CHAP აღმოჩენის ავთენტიკაცია"
 msgid "Cancel"
 msgstr "გაუქმება"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:359
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:340
 msgid "Cannot apply this storage layout"
 msgstr "ამ საცავის განლაგების გადატარება შეუძლებელია"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:199
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:202
 msgid "Cannot create this layout on the selected disks"
 msgstr "მონიშნულ დისკებზე ამ განლაგების შექმნა შეუძლებელია"
 
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:432
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:413
 msgid "Change"
 msgstr "შეცვლა"
 
@@ -475,7 +475,7 @@ msgstr "თარიღი და დრო"
 msgid "Delete partition"
 msgstr "განაყოფის წაშლა"
 
-#: src/components/storage/StorageReview.jsx:348
+#: src/components/storage/StorageReview.jsx:458
 msgid "Deletion of certain partitions may prevent $0 from booting: $1"
 msgstr "ზოგიერთი დანაყოფის წაშლამ, შეიძლება, $0-ს ჩატვირთვას ხელი შეუშალოს: $1"
 
@@ -499,7 +499,8 @@ msgstr "პრობლემის დეტალური აღწერა"
 msgid "Detected valid storage layout:"
 msgstr "აღმოჩენილია სწორი საცავის განლაგება:"
 
-#: src/components/storage/StorageReview.jsx:246
+#: src/components/storage/StorageReview.jsx:131
+#: src/components/storage/StorageReview.jsx:360
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
 msgid "Device"
 msgstr "მოწყობილობა"
@@ -528,7 +529,7 @@ msgstr "Root-ის ანგარიშის ჩართვა"
 msgid "Encrypt my data"
 msgstr "ჩემი მონაცემების დაშიფვრა"
 
-#: src/components/storage/StorageReview.jsx:249
+#: src/components/storage/StorageReview.jsx:363
 msgid "Encrypted"
 msgstr "დაშიფრულია"
 
@@ -589,7 +590,7 @@ msgstr "განლაგებების შენახვის შეც�
 msgid "Fedora linux requires at least $0 of disk space."
 msgstr "Fedora linux-ს დისკზე მინიმუმ $0 ადგილი სჭირდება."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:320
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:301
 msgid "File system"
 msgstr "ფაილური სისტემა"
 
@@ -625,7 +626,7 @@ msgstr "სრული სახელი"
 msgid "Full name cannot contain colon characters"
 msgstr "სრული სახელი არ შეიძლება ორწერტილს შეიცავდეს"
 
-#: src/components/storage/StorageReview.jsx:251
+#: src/components/storage/StorageReview.jsx:365
 msgid "Helper text"
 msgstr "დამხმარე ტექსტი"
 
@@ -866,7 +867,7 @@ msgstr "მიმდინარედ დაყენება"
 msgid "May contain letters, numbers, and dashes."
 msgstr "შეიძლება შეიცავდეს ლათინურ სიმბოლოებს, ციფრებს და ტირეებს."
 
-#: src/components/storage/StorageReview.jsx:86
+#: src/components/storage/StorageReview.jsx:173
 msgid "May need more free space"
 msgstr "შეიძლება, მეტი თავისუფალი ადგილი დაგჭირდეთ"
 
@@ -896,8 +897,8 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "საცავის თანამედროვე პულინგი"
 
-#: src/components/storage/StorageReview.jsx:250
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
+#: src/components/storage/StorageReview.jsx:134
+#: src/components/storage/StorageReview.jsx:364
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
 msgid "Mount point"
 msgstr "მიმაგრების წერტილი"
@@ -937,7 +938,7 @@ msgstr "NTS"
 msgid "Name"
 msgstr "სახელი"
 
-#: src/components/storage/StorageReview.jsx:84
+#: src/components/storage/StorageReview.jsx:171
 msgid "Needs at least $0"
 msgstr "საჭიროა სულ ცოტა $0"
 
@@ -1049,7 +1050,7 @@ msgstr "მორგება"
 msgid "Other keyboards"
 msgstr "სხვა კლავიატურები"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:312
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:293
 msgid "Partitioning scheme"
 msgstr "დაყოფის სქემა"
 
@@ -1123,7 +1124,7 @@ msgstr "პრე-რელიზი"
 msgid "Prefer to report manually? $0"
 msgstr "გირჩევნიათ, ანგარიში ხელით გამოაგზავნოთ? $0"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:350
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:331
 msgid "Preview"
 msgstr "გადახედვა"
 
@@ -1317,7 +1318,7 @@ msgstr "მოწყობილობების თავიდან სკ�
 msgid "Rescanning of the disks failed."
 msgstr "დისკების თავიდან სკანირების შეცდომა."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:344
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:325
 msgid "Reset to defaults"
 msgstr "ნაგულისხმევებზე ჩამოყრა"
 
@@ -1329,7 +1330,7 @@ msgstr "ზომის შეცვლა"
 msgid "Resize partition"
 msgstr "განაყოფის ზომის შეცვლა"
 
-#: src/components/storage/StorageReview.jsx:354
+#: src/components/storage/StorageReview.jsx:464
 msgid "Resizing the following partitions from $0: $1"
 msgstr "ზომის შეცვლა შემდეგი დანაყოფებისთვის $0-დან: $1"
 
@@ -1384,7 +1385,7 @@ msgstr "SSL-ის გადამოწმება"
 #: src/components/localization/Keyboard.jsx:279
 #: src/components/datetime/CustomNTPModal.jsx:245
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:355
 msgid "Save"
 msgstr "შენახვა"
 
@@ -1503,8 +1504,8 @@ msgstr "პაროლის ჩვენება"
 msgid "Simple and traditional layout"
 msgstr "მარტივი და ტრადიციული განლაგება"
 
-#: src/components/storage/StorageReview.jsx:247
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
+#: src/components/storage/StorageReview.jsx:132
+#: src/components/storage/StorageReview.jsx:361
 msgid "Size"
 msgstr "ზომა"
 
@@ -1577,7 +1578,7 @@ msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr ""
 "საცავი ეყრდნობა კონფიგურაციას, რომელიც მივიღეთ ფანჯრიდან 'საცავის ჩასწორება'."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:400
 msgid "Storage layout"
 msgstr "საცავის განლაგება"
 
@@ -1589,7 +1590,7 @@ msgstr ""
 "საცავის განლაგება აღწერილია ფაილში kickstart. დაგეგმილი დაყოფის განლაგების "
 "გადახედვა შეჯამების ნაბიჯზე შეგეძლებათ."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:220
+#: src/components/storage/StorageReview.jsx:128
 msgid "Storage layout preview"
 msgstr "საცავის განლაგების მიმოხილვა"
 
@@ -1601,7 +1602,7 @@ msgstr "საცავის დამატება ჩავარდა"
 msgid "Storage requirements not met"
 msgstr "საცავის მოთხოვნები დაყენებული არაა"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:423
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:404
 msgid "Storage will be automatically configured using $0."
 msgstr "საცავის მორგება ავტომატურად, $0-ით მოხდება."
 
@@ -1781,7 +1782,7 @@ msgstr ""
 "ამ პარამეტრის გამოსაყენებლად არსებული დანაყოფების ზომა შეცვალეთ ან წაშალეთ "
 "ისინი, სანამ თავისუფალი ადგილი $0 მაინც არ იქნება."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
+#: src/components/storage/StorageReview.jsx:133
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 msgid "Type"
 msgstr "ტიპი"
@@ -1957,7 +1958,7 @@ msgstr "ნაბიჯი დასრულდა"
 msgid "current step"
 msgstr "მიმდინარე ბიჯი"
 
-#: src/components/storage/StorageReview.jsx:168
+#: src/components/storage/StorageReview.jsx:264
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:401
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:415
 msgid "delete"
@@ -1967,11 +1968,11 @@ msgstr "წაშლა"
 msgid "edit"
 msgstr "ჩასწორება"
 
-#: src/components/storage/StorageReview.jsx:135
+#: src/components/storage/StorageReview.jsx:223
 msgid "encrypt"
 msgstr "დაშიფრვა"
 
-#: src/components/storage/StorageReview.jsx:135
+#: src/components/storage/StorageReview.jsx:223
 msgid "encrypted"
 msgstr "დაშიფრულია"
 
@@ -1979,7 +1980,7 @@ msgstr "დაშიფრულია"
 msgid "extended partition"
 msgstr "გაფართოებული განაყოფი"
 
-#: src/components/storage/StorageReview.jsx:104
+#: src/components/storage/StorageReview.jsx:192
 msgid "format as $0"
 msgstr "დაფორმატება, როგორც $0"
 
@@ -1992,7 +1993,7 @@ msgstr "აქ"
 msgid "incomplete"
 msgstr "დაუსრულებელია"
 
-#: src/components/storage/StorageReview.jsx:108
+#: src/components/storage/StorageReview.jsx:196
 msgid "mount"
 msgstr "მიმაგრება"
 
@@ -2004,7 +2005,7 @@ msgstr "დარჩენილი ბიჯები"
 msgid "report the issue manually"
 msgstr "შეცდომის ანგარიშის ხელით გაგზავნა"
 
-#: src/components/storage/StorageReview.jsx:173
+#: src/components/storage/StorageReview.jsx:269
 msgid "resized from $0"
 msgstr "ზომა შეცვლილია $0-დან"
 

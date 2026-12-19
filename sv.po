@@ -29,7 +29,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 08:46+0000\n"
+"POT-Creation-Date: 2026-12-19 08:35+0000\n"
 "PO-Revision-Date: 2026-12-16 13:44+0000\n"
 "Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/"
@@ -87,7 +87,7 @@ msgid_plural "$0 warnings"
 msgstr[0] "$0 varning"
 msgstr[1] "$0 varningar"
 
-#: src/components/storage/StorageReview.jsx:290
+#: src/components/storage/StorageReview.jsx:400
 msgid "$0 will be deleted"
 msgstr "$0 kommer att raderas"
 
@@ -140,7 +140,7 @@ msgstr "Om"
 msgid "Account"
 msgstr "Konto"
 
-#: src/components/storage/StorageReview.jsx:248
+#: src/components/storage/StorageReview.jsx:362
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
 msgid "Actions"
 msgstr "Åtgärder"
@@ -298,7 +298,7 @@ msgstr "CHAP-identifieringsautentisering"
 #: src/components/localization/Keyboard.jsx:282
 #: src/components/datetime/CustomNTPModal.jsx:252
 #: src/components/review/Hostname.jsx:127
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:363
 #: src/components/storage/installation-method/ISCSITarget.jsx:208
 #: src/components/storage/installation-method/ISCSITarget.jsx:314
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
@@ -308,16 +308,16 @@ msgstr "CHAP-identifieringsautentisering"
 msgid "Cancel"
 msgstr "Avbryt"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:359
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:340
 msgid "Cannot apply this storage layout"
 msgstr "Det går inte att tillämpa denna lagringslayout"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:199
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:202
 msgid "Cannot create this layout on the selected disks"
 msgstr "Det går inte att skapa denna layout på de valda diskarna"
 
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:432
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:413
 msgid "Change"
 msgstr "Ändra"
 
@@ -491,7 +491,7 @@ msgstr "Datum och tid"
 msgid "Delete partition"
 msgstr "Ta bort partition"
 
-#: src/components/storage/StorageReview.jsx:348
+#: src/components/storage/StorageReview.jsx:458
 msgid "Deletion of certain partitions may prevent $0 from booting: $1"
 msgstr "Att radera vissa partitioner kan hindra $0 från att starta: $1"
 
@@ -515,7 +515,8 @@ msgstr "Detaljerad beskrivning av problemet"
 msgid "Detected valid storage layout:"
 msgstr "Upptäckt giltig lagringslayout:"
 
-#: src/components/storage/StorageReview.jsx:246
+#: src/components/storage/StorageReview.jsx:131
+#: src/components/storage/StorageReview.jsx:360
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
 msgid "Device"
 msgstr "Enhet"
@@ -544,7 +545,7 @@ msgstr "Aktivera root-konto"
 msgid "Encrypt my data"
 msgstr "Kryptera min data"
 
-#: src/components/storage/StorageReview.jsx:249
+#: src/components/storage/StorageReview.jsx:363
 msgid "Encrypted"
 msgstr "Krypterad"
 
@@ -605,7 +606,7 @@ msgstr "Misslyckades med att spara layouterna"
 msgid "Fedora linux requires at least $0 of disk space."
 msgstr "Fedora linux kräver minst $0 diskutrymme."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:320
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:301
 msgid "File system"
 msgstr "Filsystem"
 
@@ -641,7 +642,7 @@ msgstr "Fullständigt namn"
 msgid "Full name cannot contain colon characters"
 msgstr "Det fullständiga namnet får inte innehålla kolontecken"
 
-#: src/components/storage/StorageReview.jsx:251
+#: src/components/storage/StorageReview.jsx:365
 msgid "Helper text"
 msgstr "Hjälptext"
 
@@ -881,7 +882,7 @@ msgstr "Gör nuvarande"
 msgid "May contain letters, numbers, and dashes."
 msgstr "Kan innehålla bokstäver, siffror och bindestreck."
 
-#: src/components/storage/StorageReview.jsx:86
+#: src/components/storage/StorageReview.jsx:173
 msgid "May need more free space"
 msgstr "Kan behöva mer ledigt utrymme"
 
@@ -911,8 +912,8 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "Modern lagringspoolning"
 
-#: src/components/storage/StorageReview.jsx:250
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
+#: src/components/storage/StorageReview.jsx:134
+#: src/components/storage/StorageReview.jsx:364
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
 msgid "Mount point"
 msgstr "Monteringspunkt"
@@ -952,7 +953,7 @@ msgstr "NTS"
 msgid "Name"
 msgstr "Namn"
 
-#: src/components/storage/StorageReview.jsx:84
+#: src/components/storage/StorageReview.jsx:171
 msgid "Needs at least $0"
 msgstr "Kräver åtminstone $0"
 
@@ -1066,7 +1067,7 @@ msgstr "Alternativ"
 msgid "Other keyboards"
 msgstr "Andra tangentbord"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:312
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:293
 msgid "Partitioning scheme"
 msgstr "Partitioneringsschema"
 
@@ -1139,7 +1140,7 @@ msgstr "Förhandsutgåva"
 msgid "Prefer to report manually? $0"
 msgstr "Föredrar du att rapportera manuellt? $0"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:350
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:331
 msgid "Preview"
 msgstr "Förhandsgranskning"
 
@@ -1331,7 +1332,7 @@ msgstr "Skanna enheter på nytt"
 msgid "Rescanning of the disks failed."
 msgstr "Omsökning av diskarna misslyckades."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:344
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:325
 msgid "Reset to defaults"
 msgstr "Återställ till standardinställningarna"
 
@@ -1343,7 +1344,7 @@ msgstr "Ändra storlek"
 msgid "Resize partition"
 msgstr "Ändra storlek på partition"
 
-#: src/components/storage/StorageReview.jsx:354
+#: src/components/storage/StorageReview.jsx:464
 msgid "Resizing the following partitions from $0: $1"
 msgstr "Ändrar storlek på följande partitioner från $0: $1"
 
@@ -1398,7 +1399,7 @@ msgstr "SSL verifiering"
 #: src/components/localization/Keyboard.jsx:279
 #: src/components/datetime/CustomNTPModal.jsx:245
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:355
 msgid "Save"
 msgstr "Spara"
 
@@ -1518,8 +1519,8 @@ msgstr "Visa lösenord"
 msgid "Simple and traditional layout"
 msgstr "Enkel och traditionell layout"
 
-#: src/components/storage/StorageReview.jsx:247
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
+#: src/components/storage/StorageReview.jsx:132
+#: src/components/storage/StorageReview.jsx:361
 msgid "Size"
 msgstr "Storlek"
 
@@ -1592,7 +1593,7 @@ msgstr "Lagringsredigerare"
 msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr "Lagring baseras på konfigurationen från \"Modifera lagring\"."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:400
 msgid "Storage layout"
 msgstr "Lagringslayout"
 
@@ -1604,7 +1605,7 @@ msgstr ""
 "Lagringslayout definieras av Kickstart fil. Den planerade "
 "partitioneringslayouten kan granskas i sammanfattningssteget."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:220
+#: src/components/storage/StorageReview.jsx:128
 msgid "Storage layout preview"
 msgstr "Förhandsgranskning av lagringslayout"
 
@@ -1616,7 +1617,7 @@ msgstr "Lagringsinsticksmodul misslyckades"
 msgid "Storage requirements not met"
 msgstr "Lagringskraven uppfylls inte"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:423
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:404
 msgid "Storage will be automatically configured using $0."
 msgstr "Lagringen konfigureras automatiskt med $0."
 
@@ -1797,7 +1798,7 @@ msgstr ""
 "För att använda det här alternativet, ändra storlek på eller ta bort "
 "befintliga partitioner för att frigöra minst $0."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
+#: src/components/storage/StorageReview.jsx:133
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 msgid "Type"
 msgstr "Typ"
@@ -1974,7 +1975,7 @@ msgstr "färdigt steg"
 msgid "current step"
 msgstr "aktuellt steg"
 
-#: src/components/storage/StorageReview.jsx:168
+#: src/components/storage/StorageReview.jsx:264
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:401
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:415
 msgid "delete"
@@ -1984,11 +1985,11 @@ msgstr "ta bort"
 msgid "edit"
 msgstr "redigera"
 
-#: src/components/storage/StorageReview.jsx:135
+#: src/components/storage/StorageReview.jsx:223
 msgid "encrypt"
 msgstr "kryptera"
 
-#: src/components/storage/StorageReview.jsx:135
+#: src/components/storage/StorageReview.jsx:223
 msgid "encrypted"
 msgstr "krypterad"
 
@@ -1996,7 +1997,7 @@ msgstr "krypterad"
 msgid "extended partition"
 msgstr "utökad partition"
 
-#: src/components/storage/StorageReview.jsx:104
+#: src/components/storage/StorageReview.jsx:192
 msgid "format as $0"
 msgstr "Formatera som $0"
 
@@ -2009,7 +2010,7 @@ msgstr "här"
 msgid "incomplete"
 msgstr "ofullständig"
 
-#: src/components/storage/StorageReview.jsx:108
+#: src/components/storage/StorageReview.jsx:196
 msgid "mount"
 msgstr "montering"
 
@@ -2021,7 +2022,7 @@ msgstr "väntande steg"
 msgid "report the issue manually"
 msgstr "rapportera problemet manuellt"
 
-#: src/components/storage/StorageReview.jsx:173
+#: src/components/storage/StorageReview.jsx:269
 msgid "resized from $0"
 msgstr "storleksändrad från $0"
 

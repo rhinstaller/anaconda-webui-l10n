@@ -52,7 +52,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 08:46+0000\n"
+"POT-Creation-Date: 2026-12-19 08:35+0000\n"
 "PO-Revision-Date: 2026-11-29 10:58+0000\n"
 "Last-Translator: Artyom Grabliuk <vidskix@gmail.com>\n"
 "Language-Team: Russian <https://translate.fedoraproject.org/projects/"
@@ -112,7 +112,7 @@ msgstr[0] "$0 предупреждение"
 msgstr[1] "$0 предупреждения"
 msgstr[2] "$0 предупреждений"
 
-#: src/components/storage/StorageReview.jsx:290
+#: src/components/storage/StorageReview.jsx:400
 msgid "$0 will be deleted"
 msgstr "$0 будет удалён"
 
@@ -166,7 +166,7 @@ msgstr "О программе"
 msgid "Account"
 msgstr "Учётная запись"
 
-#: src/components/storage/StorageReview.jsx:248
+#: src/components/storage/StorageReview.jsx:362
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
 msgid "Actions"
 msgstr "Действия"
@@ -340,7 +340,7 @@ msgstr "_Тип проверки подлинности при поиске:"
 #: src/components/localization/Keyboard.jsx:282
 #: src/components/datetime/CustomNTPModal.jsx:252
 #: src/components/review/Hostname.jsx:127
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:363
 #: src/components/storage/installation-method/ISCSITarget.jsx:208
 #: src/components/storage/installation-method/ISCSITarget.jsx:314
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
@@ -350,16 +350,16 @@ msgstr "_Тип проверки подлинности при поиске:"
 msgid "Cancel"
 msgstr "Отмена"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:359
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:340
 msgid "Cannot apply this storage layout"
 msgstr "Не удаётся применить эту схему хранения"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:199
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:202
 msgid "Cannot create this layout on the selected disks"
 msgstr "Не удаётся создать эту схему на выбранных дисках"
 
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:432
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:413
 msgid "Change"
 msgstr "Изменить"
 
@@ -538,7 +538,7 @@ msgstr "Дата и время"
 msgid "Delete partition"
 msgstr "Удалить раздел"
 
-#: src/components/storage/StorageReview.jsx:348
+#: src/components/storage/StorageReview.jsx:458
 msgid "Deletion of certain partitions may prevent $0 from booting: $1"
 msgstr "Удаление некоторых разделов может помешать загрузке $0: $1"
 
@@ -562,7 +562,8 @@ msgstr "Подробное описание проблемы"
 msgid "Detected valid storage layout:"
 msgstr "Обнаруженая действительная схема хранения:"
 
-#: src/components/storage/StorageReview.jsx:246
+#: src/components/storage/StorageReview.jsx:131
+#: src/components/storage/StorageReview.jsx:360
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
 msgid "Device"
 msgstr "Устройство"
@@ -593,7 +594,7 @@ msgstr "Включить учётную запись root"
 msgid "Encrypt my data"
 msgstr "Зашифровать данные"
 
-#: src/components/storage/StorageReview.jsx:249
+#: src/components/storage/StorageReview.jsx:363
 msgid "Encrypted"
 msgstr "Зашифровано"
 
@@ -654,7 +655,7 @@ msgstr "Не удалось сохранить схему разбиения р�
 msgid "Fedora linux requires at least $0 of disk space."
 msgstr "Fedora linux требует не менее $0 дискового пространства."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:320
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:301
 msgid "File system"
 msgstr "Файловая система"
 
@@ -691,7 +692,7 @@ msgstr "Полное имя"
 msgid "Full name cannot contain colon characters"
 msgstr "Полное имя не может содержать двоеточий"
 
-#: src/components/storage/StorageReview.jsx:251
+#: src/components/storage/StorageReview.jsx:365
 msgid "Helper text"
 msgstr "Текст справки"
 
@@ -937,7 +938,7 @@ msgstr "Сделать текущим"
 msgid "May contain letters, numbers, and dashes."
 msgstr "Может содержать буквы, цифры и тире."
 
-#: src/components/storage/StorageReview.jsx:86
+#: src/components/storage/StorageReview.jsx:173
 msgid "May need more free space"
 msgstr "Может потребоваться больше свободного места"
 
@@ -967,8 +968,8 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "Современное объединение устройств хранения в пулы"
 
-#: src/components/storage/StorageReview.jsx:250
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
+#: src/components/storage/StorageReview.jsx:134
+#: src/components/storage/StorageReview.jsx:364
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
 msgid "Mount point"
 msgstr "Точка монтирования"
@@ -1008,7 +1009,7 @@ msgstr "NTS"
 msgid "Name"
 msgstr "Имя"
 
-#: src/components/storage/StorageReview.jsx:84
+#: src/components/storage/StorageReview.jsx:171
 msgid "Needs at least $0"
 msgstr "Требуется как минимум $0"
 
@@ -1124,7 +1125,7 @@ msgstr "Параметры"
 msgid "Other keyboards"
 msgstr "Другие клавиатуры"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:312
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:293
 msgid "Partitioning scheme"
 msgstr "Схема разбиения"
 
@@ -1197,7 +1198,7 @@ msgstr "Предварительный выпуск"
 msgid "Prefer to report manually? $0"
 msgstr "Предпочитаете ручные отчёты? $0"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:350
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:331
 msgid "Preview"
 msgstr "Предпросмотр"
 
@@ -1390,7 +1391,7 @@ msgstr "Повторно сканировать устройства"
 msgid "Rescanning of the disks failed."
 msgstr "Повторное сканирование дисков не удалось."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:344
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:325
 msgid "Reset to defaults"
 msgstr "Сбросить к значениям по умолчанию"
 
@@ -1402,7 +1403,7 @@ msgstr "Изменить размер"
 msgid "Resize partition"
 msgstr "Изм. размер раздела"
 
-#: src/components/storage/StorageReview.jsx:354
+#: src/components/storage/StorageReview.jsx:464
 msgid "Resizing the following partitions from $0: $1"
 msgstr "Изменение размера следующих разделов с $0: $1"
 
@@ -1457,7 +1458,7 @@ msgstr "Проверка SSL"
 #: src/components/localization/Keyboard.jsx:279
 #: src/components/datetime/CustomNTPModal.jsx:245
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:355
 msgid "Save"
 msgstr "Сохранить"
 
@@ -1577,8 +1578,8 @@ msgstr "Показать пароль"
 msgid "Simple and traditional layout"
 msgstr "Простая и традиционная схема"
 
-#: src/components/storage/StorageReview.jsx:247
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
+#: src/components/storage/StorageReview.jsx:132
+#: src/components/storage/StorageReview.jsx:361
 msgid "Size"
 msgstr "Размер"
 
@@ -1653,7 +1654,7 @@ msgstr "Редактор хранилища"
 msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr "Хранилище основано на конфигурации из раздела \"Изменить хранилище\"."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:400
 msgid "Storage layout"
 msgstr "Схема хранения"
 
@@ -1665,7 +1666,7 @@ msgstr ""
 "Схема разбиения диска определяется файлом Kickstart. Запланированную схему "
 "разбиения диска можно просмотреть на этапе обзора итогов."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:220
+#: src/components/storage/StorageReview.jsx:128
 msgid "Storage layout preview"
 msgstr "Предпросмотр схемы хранения"
 
@@ -1677,7 +1678,7 @@ msgstr "Сбой плагина хранилища"
 msgid "Storage requirements not met"
 msgstr "Не соблюдены требования к хранилищу"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:423
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:404
 msgid "Storage will be automatically configured using $0."
 msgstr "Хранилище будет настроено автоматически с помощью $0."
 
@@ -1861,7 +1862,7 @@ msgstr ""
 "Чтобы воспользоваться этой опцией, измените размер или удалите существующие "
 "разделы, чтобы освободить хотя бы $0."
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
+#: src/components/storage/StorageReview.jsx:133
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 msgid "Type"
 msgstr "Тип"
@@ -2043,7 +2044,7 @@ msgstr "завершённый шаг"
 msgid "current step"
 msgstr "текущий шаг"
 
-#: src/components/storage/StorageReview.jsx:168
+#: src/components/storage/StorageReview.jsx:264
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:401
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:415
 msgid "delete"
@@ -2053,11 +2054,11 @@ msgstr "удалить"
 msgid "edit"
 msgstr "изменить"
 
-#: src/components/storage/StorageReview.jsx:135
+#: src/components/storage/StorageReview.jsx:223
 msgid "encrypt"
 msgstr "зашифровать"
 
-#: src/components/storage/StorageReview.jsx:135
+#: src/components/storage/StorageReview.jsx:223
 msgid "encrypted"
 msgstr "зашифровано"
 
@@ -2065,7 +2066,7 @@ msgstr "зашифровано"
 msgid "extended partition"
 msgstr "расширенный раздел"
 
-#: src/components/storage/StorageReview.jsx:104
+#: src/components/storage/StorageReview.jsx:192
 msgid "format as $0"
 msgstr "форматировать как $0"
 
@@ -2078,7 +2079,7 @@ msgstr "здесь"
 msgid "incomplete"
 msgstr "неполный"
 
-#: src/components/storage/StorageReview.jsx:108
+#: src/components/storage/StorageReview.jsx:196
 msgid "mount"
 msgstr "монтировать"
 
@@ -2090,7 +2091,7 @@ msgstr "предстоящий шаг"
 msgid "report the issue manually"
 msgstr "ручной отчёт о проблеме"
 
-#: src/components/storage/StorageReview.jsx:173
+#: src/components/storage/StorageReview.jsx:269
 msgid "resized from $0"
 msgstr "изменен размер с $0"
 

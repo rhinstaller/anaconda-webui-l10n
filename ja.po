@@ -63,7 +63,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 08:46+0000\n"
+"POT-Creation-Date: 2026-12-19 08:35+0000\n"
 "PO-Revision-Date: 2026-02-03 04:28+0000\n"
 "Last-Translator: Yoshiaki Ishii "
 "<zouforestyoppy@users.noreply.translate.fedoraproject.org>\n"
@@ -121,7 +121,7 @@ msgid "$0 warning"
 msgid_plural "$0 warnings"
 msgstr[0] ""
 
-#: src/components/storage/StorageReview.jsx:290
+#: src/components/storage/StorageReview.jsx:400
 msgid "$0 will be deleted"
 msgstr "$0 は削除されます"
 
@@ -172,7 +172,7 @@ msgstr "About"
 msgid "Account"
 msgstr "アカウント"
 
-#: src/components/storage/StorageReview.jsx:248
+#: src/components/storage/StorageReview.jsx:362
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
 msgid "Actions"
 msgstr "アクション"
@@ -357,7 +357,7 @@ msgstr "検索認証のタイプ(_D):"
 #: src/components/localization/Keyboard.jsx:282
 #: src/components/datetime/CustomNTPModal.jsx:252
 #: src/components/review/Hostname.jsx:127
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:382
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:363
 #: src/components/storage/installation-method/ISCSITarget.jsx:208
 #: src/components/storage/installation-method/ISCSITarget.jsx:314
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
@@ -367,20 +367,20 @@ msgstr "検索認証のタイプ(_D):"
 msgid "Cancel"
 msgstr "取り消し"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:359
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:340
 #, fuzzy
 #| msgid "Detected valid storage layout:"
 msgid "Cannot apply this storage layout"
 msgstr "有効なストレージ構成が見つかりました:"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:199
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:202
 #, fuzzy
 #| msgid "Not enough free space on the selected disks."
 msgid "Cannot create this layout on the selected disks"
 msgstr "選択したディスクには十分な空き領域がありません。"
 
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:432
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:413
 msgid "Change"
 msgstr "変更"
 
@@ -581,7 +581,7 @@ msgstr "日付と時刻"
 msgid "Delete partition"
 msgstr "推奨されるパーティション:"
 
-#: src/components/storage/StorageReview.jsx:348
+#: src/components/storage/StorageReview.jsx:458
 msgid "Deletion of certain partitions may prevent $0 from booting: $1"
 msgstr ""
 
@@ -607,7 +607,8 @@ msgstr "デバイスの説明"
 msgid "Detected valid storage layout:"
 msgstr "有効なストレージ構成が見つかりました:"
 
-#: src/components/storage/StorageReview.jsx:246
+#: src/components/storage/StorageReview.jsx:131
+#: src/components/storage/StorageReview.jsx:360
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
 msgid "Device"
 msgstr "デバイス"
@@ -638,7 +639,7 @@ msgstr "rootアカウントを有効化"
 msgid "Encrypt my data"
 msgstr "データを暗号化する"
 
-#: src/components/storage/StorageReview.jsx:249
+#: src/components/storage/StorageReview.jsx:363
 msgid "Encrypted"
 msgstr "暗号化済み"
 
@@ -699,7 +700,7 @@ msgstr "レイアウトの保存に失敗しました"
 msgid "Fedora linux requires at least $0 of disk space."
 msgstr "Fedora Linux は最低でも $0 のディスク領域を必要とします。"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:320
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:301
 #, fuzzy
 #| msgctxt "GUI|Custom Partitioning|Configure"
 #| msgid "File S_ystem:"
@@ -738,7 +739,7 @@ msgstr "フルネーム"
 msgid "Full name cannot contain colon characters"
 msgstr "フルネームにはコロン ':' を使用できません"
 
-#: src/components/storage/StorageReview.jsx:251
+#: src/components/storage/StorageReview.jsx:365
 msgid "Helper text"
 msgstr ""
 
@@ -981,7 +982,7 @@ msgstr ""
 msgid "May contain letters, numbers, and dashes."
 msgstr ""
 
-#: src/components/storage/StorageReview.jsx:86
+#: src/components/storage/StorageReview.jsx:173
 msgid "May need more free space"
 msgstr "より多くの空き容量が必要かもしれません"
 
@@ -1011,8 +1012,8 @@ msgstr "親デバイスと子デバイスの再フォーマットの選択が一
 msgid "Modern storage pooling"
 msgstr "変更されたストレージ"
 
-#: src/components/storage/StorageReview.jsx:250
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:222
+#: src/components/storage/StorageReview.jsx:134
+#: src/components/storage/StorageReview.jsx:364
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
 msgid "Mount point"
 msgstr "マウントポイント"
@@ -1052,7 +1053,7 @@ msgstr "NTS"
 msgid "Name"
 msgstr "名前"
 
-#: src/components/storage/StorageReview.jsx:84
+#: src/components/storage/StorageReview.jsx:171
 msgid "Needs at least $0"
 msgstr ""
 
@@ -1174,7 +1175,7 @@ msgstr "オプション"
 msgid "Other keyboards"
 msgstr "他のキーボード"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:312
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:293
 #, fuzzy
 #| msgid "Partitioning Options"
 msgid "Partitioning scheme"
@@ -1255,7 +1256,7 @@ msgstr "プレリリース"
 msgid "Prefer to report manually? $0"
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:350
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:331
 #, fuzzy
 #| msgid "Review"
 msgid "Preview"
@@ -1451,7 +1452,7 @@ msgstr "デバイスの再スキャン"
 msgid "Rescanning of the disks failed."
 msgstr "ディスクの再スキャンに失敗しました。"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:344
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:325
 msgid "Reset to defaults"
 msgstr ""
 
@@ -1465,7 +1466,7 @@ msgstr "サイズの変更"
 msgid "Resize partition"
 msgstr "拡張パーティション"
 
-#: src/components/storage/StorageReview.jsx:354
+#: src/components/storage/StorageReview.jsx:464
 msgid "Resizing the following partitions from $0: $1"
 msgstr ""
 
@@ -1522,7 +1523,7 @@ msgstr ""
 #: src/components/localization/Keyboard.jsx:279
 #: src/components/datetime/CustomNTPModal.jsx:245
 #: src/components/review/Hostname.jsx:125
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:374
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:355
 msgid "Save"
 msgstr "保存"
 
@@ -1659,8 +1660,8 @@ msgstr "パスワードを表示する"
 msgid "Simple and traditional layout"
 msgstr "インストール先を変更"
 
-#: src/components/storage/StorageReview.jsx:247
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:223
+#: src/components/storage/StorageReview.jsx:132
+#: src/components/storage/StorageReview.jsx:361
 msgid "Size"
 msgstr ""
 
@@ -1737,7 +1738,7 @@ msgstr "ストレージエディター"
 msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr "ストレージは「ストレージの変更」の設定に基づいています。"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:419
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:400
 #, fuzzy
 #| msgctxt "GUI|Storage|Error Dialog"
 #| msgid "_Modify Storage Layout"
@@ -1750,7 +1751,7 @@ msgid ""
 "layout can be reviewed in the summary step."
 msgstr ""
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:220
+#: src/components/storage/StorageReview.jsx:128
 #, fuzzy
 #| msgid "Node login failed."
 msgid "Storage layout preview"
@@ -1766,7 +1767,7 @@ msgstr "ストレージプラグインが失敗しました"
 msgid "Storage requirements not met"
 msgstr "ストレージ要件が満たされていません"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:423
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:404
 msgid "Storage will be automatically configured using $0."
 msgstr ""
 
@@ -1943,7 +1944,7 @@ msgstr ""
 "このオプションを使用するには、既存のパーティションをリサイズ・削除して、少な"
 "くとも $0 の容量を解放してください。"
 
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:224
+#: src/components/storage/StorageReview.jsx:133
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 msgid "Type"
 msgstr "タイプ"
@@ -2144,7 +2145,7 @@ msgstr "完了した手順"
 msgid "current step"
 msgstr "現在の手順"
 
-#: src/components/storage/StorageReview.jsx:168
+#: src/components/storage/StorageReview.jsx:264
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:401
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:415
 #, fuzzy
@@ -2156,11 +2157,11 @@ msgstr "削除"
 msgid "edit"
 msgstr ""
 
-#: src/components/storage/StorageReview.jsx:135
+#: src/components/storage/StorageReview.jsx:223
 msgid "encrypt"
 msgstr "暗号化"
 
-#: src/components/storage/StorageReview.jsx:135
+#: src/components/storage/StorageReview.jsx:223
 msgid "encrypted"
 msgstr "暗号化済み"
 
@@ -2170,7 +2171,7 @@ msgstr "暗号化済み"
 msgid "extended partition"
 msgstr "推奨されるパーティション:"
 
-#: src/components/storage/StorageReview.jsx:104
+#: src/components/storage/StorageReview.jsx:192
 msgid "format as $0"
 msgstr "$0 としてフォーマットする"
 
@@ -2185,7 +2186,7 @@ msgstr ""
 msgid "incomplete"
 msgstr "完了しました"
 
-#: src/components/storage/StorageReview.jsx:108
+#: src/components/storage/StorageReview.jsx:196
 msgid "mount"
 msgstr "マウント"
 
@@ -2197,7 +2198,7 @@ msgstr "保留中の手順"
 msgid "report the issue manually"
 msgstr ""
 
-#: src/components/storage/StorageReview.jsx:173
+#: src/components/storage/StorageReview.jsx:269
 msgid "resized from $0"
 msgstr ""
 
