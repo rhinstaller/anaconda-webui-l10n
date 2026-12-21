@@ -37,7 +37,7 @@ msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-20 08:44+0000\n"
-"PO-Revision-Date: 2026-12-17 08:54+0000\n"
+"PO-Revision-Date: 2026-12-21 09:40+0000\n"
 "Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/anaconda-webui/anaconda-webui/zh_TW/>\n"
@@ -113,8 +113,8 @@ msgid ""
 "filesystem, but is not marked as an ESP. Set the partition type to EFI "
 "System and enable the esp flag."
 msgstr ""
-"‘$0’必須位於EFI系統分區，所選擇的分區為FAT文件系統，但是沒有被標記為ESP，將分"
-"區類型設置為EFI系統並啟用ESP標識"
+"'$0' 必須位於 EFI 系統分割區上。所選的分割區使用 FAT 檔案系統，但未標記為 ESP"
+"。請將分割區類型設定為 EFI 系統，並啟用 esp 標記。"
 
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:280
 msgid ""
@@ -287,11 +287,8 @@ msgid "CHAP credentials for initiator authentication by target"
 msgstr "用於目標端對發起者進行驗證的 CHAP 憑證"
 
 #: src/components/storage/installation-method/ISCSITarget.jsx:140
-#, fuzzy
-#| msgctxt "GUI|Advanced Storage|iSCSI|Configure"
-#| msgid "_Discovery Authentication Type:"
 msgid "CHAP discovery authentication"
-msgstr "探查用身份核對類型(_D)："
+msgstr "CHAP 發現式驗證"
 
 #: src/components/error/Error.jsx:163
 #: src/components/localization/Keyboard.jsx:282
@@ -308,16 +305,12 @@ msgid "Cancel"
 msgstr "取消"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:340
-#, fuzzy
-#| msgid "Detected valid storage layout:"
 msgid "Cannot apply this storage layout"
-msgstr "已偵測到有效的儲存空間佈局："
+msgstr "無法套用此儲存佈局"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:202
-#, fuzzy
-#| msgid "Not enough free space on the selected disks."
 msgid "Cannot create this layout on the selected disks"
-msgstr "所選取的磁碟上的可用空間不足。"
+msgstr "無法在選定的磁碟上建立此佈局"
 
 #: src/components/review/Hostname.jsx:125
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:413
@@ -381,10 +374,8 @@ msgid "Closest mirror"
 msgstr "最近的鏡像站"
 
 #: src/components/source/InstallationSource.jsx:286
-#, fuzzy
-#| msgid "Closest mirror"
 msgid "Closest public mirror"
-msgstr "最近的鏡像站"
+msgstr "最近的公共鏡像站"
 
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:336
 msgid ""
@@ -412,10 +403,8 @@ msgid "Configure network"
 msgstr "設定網路"
 
 #: src/components/storage/installation-method/SpecializedDisksSelect.jsx:37
-#, fuzzy
-#| msgid "Specialized & Network Disks"
 msgid "Configure specialized & network disks"
-msgstr "特殊磁碟與網路磁碟"
+msgstr "設定專用磁碟與網路磁碟"
 
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:122
 msgid "Configure storage"
@@ -426,14 +415,10 @@ msgid "Configure storage again"
 msgstr "重新設定儲存裝置"
 
 #: src/components/source/InstallationSource.jsx:140
-#, fuzzy
-#| msgid "Configuring installed system"
 msgid "Configuring installation source"
-msgstr "正在設定已安裝的系統"
+msgstr "正在設定安裝來源"
 
 #: src/components/source/InstallationSource.jsx:141
-#, fuzzy
-#| msgid "Setting up installation source..."
 msgid "Configuring installation source..."
 msgstr "正在設定安裝來源..."
 
@@ -461,23 +446,19 @@ msgstr "繼續以繼續安裝"
 
 #: src/components/storage/Common.jsx:40
 msgid "Correct these issues before continuing."
-msgstr "請在繼續之前改正這些問題"
+msgstr "請先修正這些問題，然後再繼續。"
 
 #: src/components/users/index.js:20
 msgid "Create Account"
 msgstr "建立帳號"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:83
-#, fuzzy
-#| msgid "Your %s must be on a separate partition or LV."
 msgid "Create a separate $0 partition"
-msgstr "您的 %s 必須在獨立的分割區或 LV 上。"
+msgstr "建立一個獨立的 $0 分區"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:82
-#, fuzzy
-#| msgid "Delete partition"
 msgid "Create a swap partition"
-msgstr "刪除分區"
+msgstr "建立交換分區"
 
 #: src/components/users/Accounts.jsx:318
 msgid "Create account"
@@ -539,10 +520,8 @@ msgid "Disabled"
 msgstr "停用"
 
 #: src/components/storage/installation-method/ISCSITarget.jsx:117
-#, fuzzy
-#| msgid "Discover disks"
 msgid "Discover iSCSI targets"
-msgstr "掃描磁碟"
+msgstr "探索 iSCSI 目標"
 
 #: src/components/storage/mount-point-mapping/MountPointMapping.jsx:382
 msgid "Duplicate device."
@@ -606,10 +585,8 @@ msgid "Extended partition"
 msgstr "延伸分割區"
 
 #: src/components/source/InstallationSource.jsx:222
-#, fuzzy
-#| msgid "Failed to set up installation source"
 msgid "Failed to configure installation source"
-msgstr "設定安裝來源失敗"
+msgstr "無法設定安裝來源"
 
 #: src/components/error/BugzillaReport.jsx:573
 msgid "Failed to report issue"
@@ -624,11 +601,8 @@ msgid "Fedora linux requires at least $0 of disk space."
 msgstr "Fedora linux 需要至少 $0 的硬碟空間。"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:301
-#, fuzzy
-#| msgctxt "GUI|Custom Partitioning|Configure"
-#| msgid "File S_ystem:"
 msgid "File system"
-msgstr "檔案系統(_Y)："
+msgstr "檔案系統(_Y)"
 
 #: src/components/installation/InstallationProgress.jsx:247
 msgid "Finalization"
@@ -713,7 +687,7 @@ msgstr "如果留空，主機名稱將為臨時名稱並由網路資訊設定。
 msgid ""
 "If none of the options above apply, use the storage editor to create a "
 "custom partitioning before proceeding."
-msgstr "如果以上選項都不適用,請使用存儲編輯器一以創建自定義分區"
+msgstr "如果上述選項均不適用，請在繼續之前使用儲存空間編輯器建立自訂分割區。"
 
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegrationSidebar.jsx:56
 msgid "If you are configuring partitions the following are required:"
@@ -738,8 +712,8 @@ msgid ""
 "If your issue matches one of the bugs above, you can open it and add your "
 "information there instead of creating a duplicate report."
 msgstr ""
-"如果你的問題與以上的某個bug相符,你可以打開這個bug然後添加你的信息而不是新建一"
-"個重複的報告"
+"若您的問題與上述其中一個錯誤相符，您可以開啟該錯誤報告並在其中補充相關資訊，"
+"無需另行提交重複的報告。"
 
 #: src/components/installation/InstallationProgress.jsx:288
 msgid "In progress"
@@ -750,11 +724,8 @@ msgid "Initializing..."
 msgstr "初始化中..."
 
 #: src/components/storage/installation-method/ISCSITarget.jsx:121
-#, fuzzy
-#| msgctxt "GUI|Advanced Storage|iSCSI|Configure"
-#| msgid "iSCSI _Initiator Name:"
 msgid "Initiator name"
-msgstr "iSCSI 初始器名稱(_I)："
+msgstr "初始器名稱"
 
 #: src/components/storage/scenarios/use-free-space/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:25
@@ -802,7 +773,7 @@ msgstr "磁碟空間不足"
 
 #: src/components/login/LoginPage.jsx:68
 msgid "Invalid PIN. Please try again."
-msgstr "無效的PIN密鑰，請重新輸入"
+msgstr "無效的 PIN 。 請重新嘗試。"
 
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:263
 msgid ""
@@ -843,8 +814,6 @@ msgid "LVM"
 msgstr "LVM"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:54
-#, fuzzy
-#| msgid "LVM Thin Provisioning"
 msgid "LVM thin provisioning"
 msgstr "LVM 限縮供應"
 
@@ -863,7 +832,7 @@ msgstr "知曉更多關於配置中的首先訪問信息"
 
 #: src/components/users/Accounts.jsx:209
 msgid "Leave both passphrase fields empty to use an empty password."
-msgstr "留空所有密碼字段,以使用空密碼"
+msgstr "若要使用空白密碼，請將兩個密碼短語欄位均留空白。"
 
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:156
 msgid "Location"
@@ -881,7 +850,7 @@ msgstr "登入"
 
 #: src/components/storage/installation-method/ISCSITarget.jsx:268
 msgid "Log in to iSCSI target $0"
-msgstr ""
+msgstr "記錄至 iSCSI 目標 $0"
 
 #: src/components/localization/Keyboard.jsx:124
 #: src/components/localization/Keyboard.jsx:128
@@ -901,8 +870,6 @@ msgid "Medium"
 msgstr "中等"
 
 #: src/components/source/InstallationSource.jsx:49
-#, fuzzy
-#| msgid "metalink"
 msgid "Metalink"
 msgstr "中介連結"
 
@@ -911,8 +878,6 @@ msgid "Minimum of $0 required"
 msgstr "最少需要 $0"
 
 #: src/components/source/InstallationSource.jsx:48
-#, fuzzy
-#| msgid "mirrorlist"
 msgid "Mirrorlist"
 msgstr "鏡像列表"
 
@@ -921,9 +886,8 @@ msgid "Mismatch between parent device and child device reformat selection."
 msgstr "父裝置與子裝置的重新格式化選擇不匹配。"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:61
-#, fuzzy
 msgid "Modern storage pooling"
-msgstr "修改儲存配置(_M)"
+msgstr "現代儲存池化"
 
 #: src/components/storage/StorageReview.jsx:134
 #: src/components/storage/StorageReview.jsx:364
@@ -980,10 +944,8 @@ msgid "Network Configuration"
 msgstr "網路組態"
 
 #: src/components/storage/installation-method/FCOETarget.jsx:159
-#, fuzzy
-#| msgid "Network Name"
 msgid "Network interface"
-msgstr "網路名稱"
+msgstr "網路介面"
 
 #: src/components/error/Error.jsx:59
 msgid ""
@@ -1048,10 +1010,8 @@ msgid "Not enough space on selected disks."
 msgstr "所選取的磁碟上的空間不足。"
 
 #: src/components/subscription/SubscriptionEmbed.jsx:26
-#, fuzzy
-#| msgid "Not registered."
 msgid "Not registered"
-msgstr "未註冊。"
+msgstr "未註冊"
 
 #: src/components/AnacondaHeader.jsx:70
 msgid ""
@@ -1079,10 +1039,8 @@ msgid "Other keyboards"
 msgstr "其他鍵盤"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:293
-#, fuzzy
-#| msgid "Partitioning Options"
 msgid "Partitioning scheme"
-msgstr "分割區設定"
+msgstr "分割區結構"
 
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegrationSidebar.jsx:88
 msgid "Partitions (advanced)"
@@ -1118,13 +1076,11 @@ msgstr "請將日誌文件 $0 附加到問題中。"
 
 #: src/components/login/LoginPage.jsx:44
 msgid "Please enter a PIN"
-msgstr "請輸入有效的 PIN 密鑰。"
+msgstr "請輸入有效的 PIN 密鑰"
 
 #: src/components/error/GenericReport.jsx:67
-#, fuzzy
-#| msgid "report the issue manually"
 msgid "Please report this issue at $0."
-msgstr "手動回報問題"
+msgstr "請在 $0 處回報此問題。"
 
 #: src/components/storage/installation-method/InstallationDestination.jsx:318
 msgid "Please select at least one disk to continue"
@@ -1156,22 +1112,16 @@ msgid "Prefer to report manually? $0"
 msgstr "偏好手動回報？$0"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:331
-#, fuzzy
-#| msgctxt "GUI|Keyboard Layout"
-#| msgid "_Preview layout"
 msgid "Preview"
-msgstr "預覽配置(_P)"
+msgstr "預覽(_P)"
 
 #: src/components/storage/cockpit-storage-integration/CheckStorageDialog.jsx:694
 msgid "Proceed with installation"
 msgstr "繼續安裝"
 
 #: src/components/source/InstallationSource.jsx:182
-#, fuzzy
-#| msgctxt "GUI|Network|Proxy"
-#| msgid "_FTP Proxy"
 msgid "Proxy"
-msgstr "_FTP 代理"
+msgstr "_代理"
 
 #: src/components/error/Error.jsx:140
 #: src/components/AnacondaWizardFooter.jsx:84
@@ -1256,10 +1206,8 @@ msgid "Reformat"
 msgstr "重新格式化"
 
 #: src/components/subscription/SubscriptionEmbed.jsx:24
-#, fuzzy
-#| msgid "Registered."
 msgid "Registered"
-msgstr "已註冊。"
+msgstr "已註冊"
 
 #: src/components/storage/scenarios/reinstall-fedora/index.js:21
 #: src/components/storage/scenarios/reinstall-fedora/index.js:23
@@ -1306,12 +1254,8 @@ msgid "Report Issue"
 msgstr "回報問題"
 
 #: src/components/error/GenericReport.jsx:39
-#, fuzzy
-#| msgid ""
-#| "Report an issue or provide feedback by opening the Bugzilla bug entry "
-#| "form $0."
 msgid "Report an issue or provide feedback at $0."
-msgstr "透過開啟 Bugzilla 錯誤回報表單來回報問題或提供回饋。$0。"
+msgstr "以 $0 回報問題或提供意見回饋。"
 
 #: src/components/error/BugzillaReport.jsx:141
 msgid ""
@@ -1329,8 +1273,6 @@ msgid "Reporting issue..."
 msgstr "回報問題中..."
 
 #: src/components/source/InstallationSource.jsx:47
-#, fuzzy
-#| msgid "repository URL"
 msgid "Repository URL"
 msgstr "軟體庫 URL"
 
@@ -1352,7 +1294,7 @@ msgstr "重新掃描磁碟失敗。"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:325
 msgid "Reset to defaults"
-msgstr ""
+msgstr "還原為預設值"
 
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:557
 msgid "Resize"
@@ -1404,15 +1346,15 @@ msgstr "已設定 Root 密碼。"
 
 #: src/components/source/InstallationSource.jsx:188
 msgid "SSL CA certificate"
-msgstr ""
+msgstr "SSL CA 憑證"
 
 #: src/components/source/InstallationSource.jsx:189
 msgid "SSL client certificate"
-msgstr ""
+msgstr "SSL 客戶端憑證"
 
 #: src/components/source/InstallationSource.jsx:185
 msgid "SSL verification"
-msgstr ""
+msgstr "SSL 驗證"
 
 #: src/components/localization/Keyboard.jsx:279
 #: src/components/datetime/CustomNTPModal.jsx:245
@@ -1492,6 +1434,8 @@ msgid ""
 "Set by the kickstart file. Remove source selection from kickstart to be able "
 "to configure interactively."
 msgstr ""
+"由 Kickstart 檔案設定。若要能夠以互動方式進行設定，請從 Kickstart 中移除來源"
+"選項。"
 
 #: src/components/review/Hostname.jsx:87
 msgid "Set custom hostname"
@@ -1530,10 +1474,8 @@ msgid "Show password"
 msgstr "顯示密碼"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:57
-#, fuzzy
-#| msgid "Change partition layout"
 msgid "Simple and traditional layout"
-msgstr "變更分割區配置"
+msgstr "簡約且傳統的版面配置"
 
 #: src/components/storage/StorageReview.jsx:132
 #: src/components/storage/StorageReview.jsx:361
@@ -1542,7 +1484,7 @@ msgstr "大小"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:45
 msgid "Snapshots and compression, with volumes sharing one pool"
-msgstr ""
+msgstr "快照與壓縮，且各卷共用同一個池"
 
 #: src/components/installation/InstallationProgress.jsx:237
 msgid "Software installation"
@@ -1562,7 +1504,7 @@ msgstr "軟體選擇"
 #: src/components/review/ReviewConfiguration.jsx:227
 msgid ""
 "Some installation steps still need to be completed before you can continue."
-msgstr "繼續前尚有一些安装步骤需要完成"
+msgstr "在繼續之前，仍需完成一些安裝步驟。"
 
 #: src/components/storage/scenarios/mount-point-mapping/MountPointMapping.jsx:52
 msgid "Some required partitions are missing: $0"
@@ -1577,15 +1519,10 @@ msgid "Stacktrace"
 msgstr "堆疊追蹤"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:58
-#, fuzzy
-#| msgid "Extended partition"
 msgid "Standard partitions"
-msgstr "延伸分割區"
+msgstr "標準分割區"
 
 #: src/components/storage/installation-method/ISCSITarget.jsx:200
-#, fuzzy
-#| msgctxt "GUI|Advanced Storage|DASD|Configure"
-#| msgid "_Start Discovery"
 msgid "Start discovery"
 msgstr "開始探查(_S)"
 
@@ -1612,11 +1549,8 @@ msgid "Storage is based on the configuration from 'Modify storage'."
 msgstr "儲存空間設定依據「修改儲存空間」中的配置。"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:400
-#, fuzzy
-#| msgctxt "GUI|Storage|Error Dialog"
-#| msgid "_Modify Storage Layout"
 msgid "Storage layout"
-msgstr "修改儲存配置(_M)"
+msgstr "儲存佈局"
 
 #: src/components/storage/scenarios/use-configured-storage/index.js:40
 msgid ""
@@ -1626,10 +1560,8 @@ msgstr ""
 "存儲佈局是由 kickstart 文件定義的。可以在摘要步驟中查看計劃的分區佈局。"
 
 #: src/components/storage/StorageReview.jsx:128
-#, fuzzy
-#| msgid "Storage plugin failed"
 msgid "Storage layout preview"
-msgstr "儲存空間外掛失敗"
+msgstr "儲存佈局預覽"
 
 #: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:94
 msgid "Storage plugin failed"
@@ -1641,11 +1573,11 @@ msgstr "儲存空間需求不滿足"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:404
 msgid "Storage will be automatically configured using $0."
-msgstr ""
+msgstr "儲存空間將使用 $0 自動進行設定。"
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:62
 msgid "Stratis"
-msgstr ""
+msgstr "Stratis"
 
 #: src/components/Password.jsx:67
 msgid "Strong"
@@ -1653,10 +1585,8 @@ msgstr "強"
 
 #: src/components/subscription/index.js:21
 #: src/components/review/ReviewConfiguration.jsx:261
-#, fuzzy
-#| msgid "Description"
 msgid "Subscription"
-msgstr "細節"
+msgstr "訂閱"
 
 #: src/components/installation/InstallationProgress.jsx:220
 msgid "Successfully installed"
@@ -1689,11 +1619,8 @@ msgid ""
 msgstr "系統組態：軟體安裝完成。 現在正在設定系統。"
 
 #: src/components/storage/installation-method/ISCSITarget.jsx:129
-#, fuzzy
-#| msgctxt "GUI|Advanced Storage|iSCSI|Configure"
-#| msgid "_Target IP Address:"
 msgid "Target IP address"
-msgstr "目標 IP 位址(_T)："
+msgstr "目標 IP 位址(_T)"
 
 #: src/components/app.jsx:177
 msgid "The Anaconda installation has stopped unexpectedly."
@@ -1812,18 +1739,12 @@ msgid "Type"
 msgstr "類型"
 
 #: src/components/source/InstallationSource.jsx:263
-#, fuzzy
-#| msgctxt "GUI|Software Source"
-#| msgid "Pro_xy URL:"
 msgid "URL"
-msgstr "代理伺服器 URL(_X)："
+msgstr "URL"
 
 #: src/components/source/InstallationSource.jsx:293
-#, fuzzy
-#| msgctxt "GUI|Software Source"
-#| msgid "URL type:"
 msgid "URL type"
-msgstr "URL 類型："
+msgstr "URL 類型"
 
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:89
 msgid "Unable to schedule deletion of $0"
@@ -1853,18 +1774,12 @@ msgid ""
 msgstr "解鎖加密分割區以保留現有資料並顯示更多安裝方式。"
 
 #: src/components/storage/installation-method/FCOETarget.jsx:168
-#, fuzzy
-#| msgctxt "GUI|Advanced Storage|FCoE"
-#| msgid "Use _DCB"
 msgid "Use DCB"
 msgstr "使用 _DCB"
 
 #: src/components/storage/installation-method/FCOETarget.jsx:175
-#, fuzzy
-#| msgctxt "GUI|Advanced Storage|FCoE"
-#| msgid "Use auto _VLAN"
 msgid "Use auto VLAN"
-msgstr "使用自動 _VLAN"
+msgstr "使用自動 VLAN"
 
 #: src/components/storage/scenarios/use-configured-storage/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:41
@@ -1918,11 +1833,8 @@ msgid "Validating..."
 msgstr "驗證中..."
 
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:49
-#, fuzzy
-#| msgid ""
-#| "You need to configure the network to use a network installation source."
 msgid "Volumes that can be resized after installation"
-msgstr "您必需配置網路以使用網路上的安裝來源。"
+msgstr "安裝後可調整大小的磁碟區"
 
 #: src/components/Password.jsx:45
 msgid "Weak"
