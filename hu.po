@@ -35,7 +35,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 09:53+0000\n"
+"POT-Creation-Date: 2026-12-31 09:51+0000\n"
 "PO-Revision-Date: 2026-03-30 05:13+0000\n"
 "Last-Translator: Balázs Meskó <meskobalazs@mailbox.org>\n"
 "Language-Team: Hungarian <https://translate.fedoraproject.org/projects/"
@@ -149,8 +149,8 @@ msgstr "Névjegy"
 msgid "Account"
 msgstr "Fiók"
 
-#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
 #: src/components/storage/StorageReview.jsx:362
+#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:160
 msgid "Actions"
 msgstr "Műveletek"
 
@@ -320,17 +320,17 @@ msgstr "Nincsenek hitelesítő adatok (felfedezés hitelesítés letiltva)"
 msgid "CHAP discovery authentication"
 msgstr "Felfe_dezési hitelesítés típusa:"
 
-#: src/components/review/Hostname.jsx:127
+#: src/components/error/Error.jsx:163
 #: src/components/localization/Keyboard.jsx:282
+#: src/components/datetime/CustomNTPModal.jsx:252
+#: src/components/review/Hostname.jsx:127
 #: src/components/storage/storage-configuration/PartitioningScheme.jsx:363
-#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:72
-#: src/components/storage/installation-method/FCOETarget.jsx:195
-#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
 #: src/components/storage/installation-method/ISCSITarget.jsx:208
 #: src/components/storage/installation-method/ISCSITarget.jsx:314
+#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:229
 #: src/components/storage/installation-method/InstallationDestination.jsx:371
-#: src/components/error/Error.jsx:163
-#: src/components/datetime/CustomNTPModal.jsx:252
+#: src/components/storage/installation-method/FCOETarget.jsx:195
+#: src/components/storage/cockpit-storage-integration/CockpitStorageIntegration.jsx:72
 msgid "Cancel"
 msgstr "Mégse"
 
@@ -405,8 +405,8 @@ msgstr "Bezárás"
 msgid "Close storage editor"
 msgstr "Tárolószerkesztő bezárása"
 
-#: src/components/source/InstallationSource.jsx:41
 #: src/components/source/SourceReviewDescription.jsx:34
+#: src/components/source/InstallationSource.jsx:41
 msgid "Closest mirror"
 msgstr "Legközelebbi tükör"
 
@@ -471,8 +471,8 @@ msgstr "Telepített rendszer beállítása"
 msgid "Configuring installation source..."
 msgstr "Telepítési források beállítása…"
 
-#: src/components/storage/storage-configuration/DiskEncryption.jsx:96
 #: src/components/users/Accounts.jsx:208 src/components/users/Accounts.jsx:411
+#: src/components/storage/storage-configuration/DiskEncryption.jsx:96
 msgid "Confirm passphrase"
 msgstr "Erősítse meg a jelszavát"
 
@@ -480,8 +480,8 @@ msgstr "Erősítse meg a jelszavát"
 msgid "Continue"
 msgstr "Folytatás"
 
-#: src/components/AnacondaWizardFooter.jsx:126
 #: src/components/installation/InstallationNonCriticalErrorDialog.jsx:43
+#: src/components/AnacondaWizardFooter.jsx:126
 msgid "Continue installation"
 msgstr "Telepítés folytatása"
 
@@ -533,8 +533,8 @@ msgstr "Egyéni"
 msgid "Date"
 msgstr "Dátum"
 
-#: src/components/datetime/DateAndTime.jsx:151
 #: src/components/datetime/index.js:21
+#: src/components/datetime/DateAndTime.jsx:151
 msgid "Date and time"
 msgstr "Dátum és idő"
 
@@ -568,9 +568,9 @@ msgstr "A probléma részletes leírása"
 msgid "Detected valid storage layout:"
 msgstr "Érvényes tárolóelrendezés észlelve:"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
 #: src/components/storage/StorageReview.jsx:131
 #: src/components/storage/StorageReview.jsx:360
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:614
 msgid "Device"
 msgstr "Eszköz"
 
@@ -807,9 +807,9 @@ msgstr "Előkészítés…"
 msgid "Initiator name"
 msgstr "iSCSI _kezdeményező neve:"
 
+#: src/components/storage/scenarios/use-free-space/index.js:27
 #: src/components/storage/scenarios/use-configured-storage/index.js:25
 #: src/components/storage/scenarios/use-configured-storage/index.js:39
-#: src/components/storage/scenarios/use-free-space/index.js:27
 msgid "Install"
 msgstr "Telepítés"
 
@@ -819,8 +819,8 @@ msgstr "Telepítés"
 msgid "Installation completed"
 msgstr "Telepítés kész"
 
-#: src/components/error/Error.jsx:151
 #: src/components/installation/InstallationProgress.jsx:223
+#: src/components/error/Error.jsx:151
 msgid "Installation failed"
 msgstr "A telepítés sikertelen"
 
@@ -836,8 +836,8 @@ msgstr "Nem sikerült a rendszer telepítése"
 msgid "Installation of the system failed: $0"
 msgstr "Nem sikerült a rendszer telepítése: $0"
 
-#: src/components/review/ReviewConfiguration.jsx:268
 #: src/components/source/index.js:24 src/components/source/index.js:25
+#: src/components/review/ReviewConfiguration.jsx:268
 msgid "Installation source"
 msgstr "Telepítési forrás"
 
@@ -907,8 +907,8 @@ msgstr "LVM"
 msgid "LVM thin provisioning"
 msgstr "LVM Thin Provisioning"
 
-#: src/components/review/ReviewConfiguration.jsx:246
 #: src/components/localization/InstallationLanguage.jsx:240
+#: src/components/review/ReviewConfiguration.jsx:246
 msgid "Language"
 msgstr "Nyelv"
 
@@ -932,9 +932,9 @@ msgstr "Hely"
 msgid "Locked devices"
 msgstr "Lezárt eszközök"
 
+#: src/components/login/LoginPage.jsx:118
 #: src/components/storage/installation-method/ISCSITarget.jsx:184
 #: src/components/storage/installation-method/ISCSITarget.jsx:306
-#: src/components/login/LoginPage.jsx:118
 #, fuzzy
 #| msgctxt "GUI|Advanced Storage|iSCSI|Login|Login"
 #| msgid "_Log In"
@@ -985,9 +985,9 @@ msgstr ""
 msgid "Modern storage pooling"
 msgstr "Módosított tárhely"
 
-#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
 #: src/components/storage/StorageReview.jsx:134
 #: src/components/storage/StorageReview.jsx:364
+#: src/components/storage/mount-point-mapping/MountPointMapping.jsx:613
 msgid "Mount point"
 msgstr "Csatolási pont"
 
@@ -1156,10 +1156,10 @@ msgstr "Particionálási beállítások"
 msgid "Partitions (advanced)"
 msgstr "Partíciók (speciális)"
 
+#: src/components/users/Accounts.jsx:205 src/components/users/Accounts.jsx:407
 #: src/components/storage/storage-configuration/DiskEncryption.jsx:93
 #: src/components/storage/installation-method/EncryptedDevices.jsx:161
 #: src/components/storage/installation-method/EncryptedDevices.jsx:169
-#: src/components/users/Accounts.jsx:205 src/components/users/Accounts.jsx:407
 msgid "Passphrase"
 msgstr "Jelmondat"
 
@@ -1285,10 +1285,10 @@ msgstr ""
 msgid "Real hostname must be 64 characters or less"
 msgstr "A valódi gépnév 64 vagy kevesebb karakter hosszú lehet"
 
+#: src/components/installation/InstallationProgress.jsx:252
 #: src/components/error/Error.jsx:140
 #: src/components/AnacondaWizardFooter.jsx:84
 #: src/components/AnacondaWizardFooter.jsx:119
-#: src/components/installation/InstallationProgress.jsx:252
 msgid "Reboot"
 msgstr "Újraindítás"
 
@@ -1505,10 +1505,10 @@ msgstr ""
 msgid "SSL verification"
 msgstr ""
 
-#: src/components/review/Hostname.jsx:125
 #: src/components/localization/Keyboard.jsx:279
-#: src/components/storage/storage-configuration/PartitioningScheme.jsx:355
 #: src/components/datetime/CustomNTPModal.jsx:245
+#: src/components/review/Hostname.jsx:125
+#: src/components/storage/storage-configuration/PartitioningScheme.jsx:355
 msgid "Save"
 msgstr "Mentés"
 
@@ -1690,9 +1690,9 @@ msgstr "Felfedezés indítá_sa"
 msgid "Storage"
 msgstr "Tárhely"
 
+#: src/components/installation/InstallationProgress.jsx:232
 #: src/components/storage/storage-configuration/index.js:20
 #: src/components/storage/storage-configuration/index.js:21
-#: src/components/installation/InstallationProgress.jsx:232
 msgid "Storage configuration"
 msgstr "Tároló-összeállítás"
 
@@ -1747,8 +1747,8 @@ msgstr ""
 msgid "Strong"
 msgstr "Erős"
 
-#: src/components/review/ReviewConfiguration.jsx:261
 #: src/components/subscription/index.js:21
+#: src/components/review/ReviewConfiguration.jsx:261
 #, fuzzy
 #| msgid "Description"
 msgid "Subscription"
@@ -1891,8 +1891,8 @@ msgstr "Ez el fog tartani egy ideig"
 msgid "Time"
 msgstr "Idő"
 
-#: src/components/review/ReviewConfiguration.jsx:253
 #: src/components/datetime/Timezone.jsx:139
+#: src/components/review/ReviewConfiguration.jsx:253
 msgid "Timezone"
 msgstr "Időzóna"
 
@@ -1916,8 +1916,8 @@ msgstr ""
 "Ennek az opciónak a használatához méretezze át vagy távolítsa el a meglévő "
 "partíciókat, hogy legalább $0 szabadítson fel."
 
-#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 #: src/components/storage/StorageReview.jsx:133
+#: src/components/storage/installation-method/ReclaimSpaceModal.jsx:158
 msgid "Type"
 msgstr "Típus"
 
@@ -2010,9 +2010,9 @@ msgstr "A RAID-eszköz használata az automatikus particionáláshoz"
 msgid "User creation"
 msgstr "Felhasználó létrehozása"
 
+#: src/components/users/Accounts.jsx:289
 #: src/components/storage/installation-method/ISCSITarget.jsx:144
 #: src/components/storage/installation-method/ISCSITarget.jsx:279
-#: src/components/users/Accounts.jsx:289
 msgid "User name"
 msgstr "Felhasználónév"
 
@@ -2114,9 +2114,9 @@ msgstr "befejezett lépés"
 msgid "current step"
 msgstr "jelenlegi lépés"
 
+#: src/components/storage/StorageReview.jsx:264
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:401
 #: src/components/storage/installation-method/ReclaimSpaceModal.jsx:415
-#: src/components/storage/StorageReview.jsx:264
 msgid "delete"
 msgstr "törlés"
 
